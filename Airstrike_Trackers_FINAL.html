@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Airstrike Trackers</title>
+<style>
+  :root {
+    --ink:       #0f1923;
+    --ink-mid:   #1e2d3d;
+    --ink-muted: #334455;
+    --ink-faint: #5a6a7a;
+    --rule:      #a0aab4;
+    --rule-soft: #c8d0d8;
+    --bg:        #f4f6f8;
+    --paper:     #ffffff;
+    --stripe:    #f0f3f6;
+    --red:       #8b1c1c;
+    --red-light: #c0392b;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  @page { size: landscape; margin: 1.4cm 1.6cm; }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--ink);
+    background: var(--bg);
+    padding: 32px 24px 56px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 1360px;
+    margin: 0 auto;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    box-shadow: 0 4px 24px rgba(15,25,35,.07);
+  }
+
+  /* ── HEADER ── */
+  .hd {
+    background: var(--ink);
+    padding: 28px 44px 26px;
+    border-bottom: 3px solid var(--red);
+  }
+
+  .hd h1 {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+  }
+
+  /* ── BODY ── */
+  .bd {
+    padding: 36px 44px 48px;
+  }
+
+  /* ── SECTION TITLE ── */
+  .sec-title {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    border-bottom: 1.5px solid var(--ink);
+  }
+
+  /* ── NOTE HEAD (label above card groups) ── */
+  .note-head {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 8px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  /* ── TRACKER CARDS ── */
+  .cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .card {
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+
+  .card-hd {
+    background: var(--stripe);
+    border-bottom: 1px solid var(--rule);
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .card-hd h2 {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+
+  .card-body {
+    padding: 16px 18px 14px;
+  }
+
+  /* description paragraphs */
+  .cdesc {
+    font-size: 0.85rem;
+    line-height: 1.75;
+    color: var(--ink);
+    margin-bottom: 10px;
+  }
+
+  .cdesc p {
+    margin-bottom: 6px;
+  }
+
+  .cdesc p:last-child {
+    margin-bottom: 0;
+  }
+
+  .cdesc strong {
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .cdesc ul {
+    margin: 4px 0 8px 18px;
+  }
+
+  .cdesc ul li {
+    font-size: 0.85rem;
+    line-height: 1.7;
+    color: var(--ink);
+  }
+
+  /* links section within card */
+  .card-links {
+    border-top: 1px solid var(--rule-soft);
+    padding-top: 10px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .link-row {
+    font-size: 0.82rem;
+    line-height: 1.6;
+    color: var(--ink);
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+  }
+
+  .link-row strong {
+    font-weight: 700;
+    color: var(--ink-mid);
+    white-space: nowrap;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .link-row a {
+    color: var(--red);
+    text-decoration: none;
+    word-break: break-all;
+  }
+
+  .link-row a:hover {
+    text-decoration: underline;
+  }
+
+  /* ── PRINT ── */
+  @media print {
+    body { background: #fff; padding: 0; }
+    .page { border: none; box-shadow: none; max-width: 100%; }
+    .hd { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .card-hd { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .card { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="hd">
+    <h1>Airstrike Trackers</h1>
+  </div>
+
+  <div class="bd">
+
+    <div class="cards">
+
+      <div class="card">
+        <div class="card-hd">
+          <h2>IISS Myanmar Conflict Map</h2>
+        </div>
+        <div class="card-body">
+          <div class="cdesc">
+            <p>The Myanmar Conflict Map is an interactive dashboard developed by the International Institute for Strategic Studies (IISS) that visualizes Armed Conflict Location &amp; Event Data Project (ACLED) data adapted to the Myanmar context. Users can map reports of violence across six distinct warscapes and access accompanying in-depth explainers on key conflict dynamics.</p>
+            <p><strong>Filter categories</strong></p>
+            <ul>
+              <li>Event type (attack/armed clash, remote explosives/IEDs, air/drone strike, crackdowns, infrastructure destruction)</li>
+              <li>Date</li>
+              <li>Actor (State Administration Council forces, anti-SAC forces, ethnic armed organizations, civilians)</li>
+              <li>Warscape/geographic region</li>
+            </ul>
+            <p>The dashboard does not provide individual casualty details (names, ages, etc.).</p>
+          </div>
+          <div class="card-links">
+            <div class="link-row"><strong>Website</strong> <a href="https://myanmar.iiss.org/dashboard" target="_blank">https://myanmar.iiss.org/dashboard</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h2>NUG Aerial Attacks by the Military Junta Database</h2>
+        </div>
+        <div class="card-body">
+          <div class="cdesc">
+            <p>The National Unity Government (NUG) Human Rights Ministry's "Aerial Attacks by the Military Junta" database tracks aerial attacks since the coup. The dashboard displays total cases, civilians killed, civilians injured, and infrastructure destroyed.</p>
+            <p><strong>Filter categories</strong></p>
+            <ul>
+              <li>Year</li>
+              <li>Month</li>
+              <li>Attack type (airstrike, drone, paramotor, gyrocopter)</li>
+              <li>Severity (dead or injured)</li>
+              <li>Age (under 18, above 18, unknown)</li>
+              <li>Destroyed building (medical, school, religious building)</li>
+            </ul>
+            <p>The database provides aggregate figures but does not provide individual details (names, specific type of religious building, etc.).</p>
+          </div>
+          <div class="card-links">
+            <div class="link-row"><strong>Website</strong> <a href="https://mohr.nugmyanmar.org/en/data-dashboards/aerialattacksbymilitaryjunta/" target="_blank">https://mohr.nugmyanmar.org/en/data-dashboards/aerialattacksbymilitaryjunta/</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h2>Myanmar Peace Monitor Military Junta's Airstrikes in Myanmar Dashboard</h2>
+        </div>
+        <div class="card-body">
+          <div class="cdesc">
+            <p>The Myanmar Peace Monitor Military Junta's Airstrikes in Myanmar Dashboard tracks airstrikes since 1 February 2021. Published by Burma News International (BNI), the platform displays total airstrike events, civilian deaths, and total People's Defence Force (PDF) deaths.</p>
+            <p><strong>Filter categories</strong></p>
+            <ul>
+              <li>Actor (ABSDF, BGF, Civilians, CNF, DKBA, KIO/KIA, KNPLF, KNPP/KA, KNU, MA, MNDAA, NA-B, PDF, PNLO, SSPP/SSA, TNLA, ULA/AA)</li>
+              <li>Date (month and year)</li>
+              <li>Location (state and region)</li>
+            </ul>
+            <p>The dashboard does not provide individual casualty details (names, ages, etc.).</p>
+          </div>
+          <div class="card-links">
+            <div class="link-row"><strong>Website</strong> <a href="https://mmpeacemonitor.org/en/ongoing-dashboard/military-regimes-airstrikes-in-myanmar-1-feb-2021-current/" target="_blank">https://mmpeacemonitor.org/en/ongoing-dashboard/military-regimes-airstrikes-in-myanmar-1-feb-2021-current/</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h2>Nyan Lynn Thit Analytica Dashboard</h2>
+        </div>
+        <div class="card-body">
+          <div class="cdesc">
+            <p>Nyan Lynn Thit Analytica Dashboard The Nyan Lynn Thit Analytica Dashboard tracks conflict incidents and displays total deaths and injuries.</p>
+            <p><strong>Filter categories</strong></p>
+            <ul>
+              <li>State/region</li>
+              <li>Township</li>
+              <li>Actor type (military, ethnic armed organization/People's Defence Force, unknown)</li>
+              <li>Date range</li>
+              <li>Attack type (combat engagement, airstrike, artillery, drone, arrest, raided and seized, landmine, column, shooting, arson, bomb, mine, assassinate, arrest and kill, unknown)</li>
+            </ul>
+            <p>The dashboard provides aggregate casualty figures but does not provide individual casualty details (names, ages, etc.).</p>
+          </div>
+          <div class="card-links">
+            <div class="link-row"><strong>Website</strong> <a href="https://www.nyanlynnthitanalytica.org/dashboard" target="_blank">https://www.nyanlynnthitanalytica.org/dashboard</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h2>AAPP Coup Data Explorer</h2>
+        </div>
+        <div class="card-body">
+          <div class="cdesc">
+            <p>The Assistance Association for Political Prisoners (AAPP) Dashboard for People Killed Since the Coup tracks all people killed since the coup with daily verified updates. Users can identify airstrike fatalities and cross-reference with demographic and geographic data. The dashboard shows details for each person killed including detailed explanations of their cause of death.</p>
+            <p><strong>Filter categories</strong></p>
+            <ul>
+              <li>Gender (male, female, LGBT, prefer not to say)</li>
+              <li>State/region</li>
+              <li>Township</li>
+              <li>Sector (Activist, Civilian, Education, Entertainer, Government, Military, Media, Medic, Member of Parliament, NGO, Parties, Public Service, Religious, Resistance Group, Security Forces, UEC)</li>
+              <li>Age group (18-35, 36-44, 45-64, 65+, Unknown)</li>
+              <li>Deceased year</li>
+              <li>Deceased month</li>
+              <li>Cause of death (Unknown, Airstrike, Artillery, Bomb explosion, Execution, Health issues, Landmine, Set fire alive, Shot, Shot in head, Torture, Vehicle ramming)</li>
+            </ul>
+            <p>The tracker provides individual casualty details including names, ages, and detailed explanations of cause of death.</p>
+          </div>
+          <div class="card-links">
+            <div class="link-row"><strong>Website</strong> <a href="https://coup.aappb.org/data-explorer" target="_blank">https://coup.aappb.org/data-explorer</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h2>Myanmar Witness</h2>
+        </div>
+        <div class="card-body">
+          <div class="cdesc">
+            <p>Myanmar Witness conducts open-source investigations documenting airstrikes through geolocation, satellite imagery, and user-generated content analysis. Part of the Centre for Information Resilience (CIR), they publish regular verified incident reports suitable for accountability, legal documentation, and countering junta disinformation.</p>
+            <p>Resources include</p>
+            <ul>
+              <li>Filterable reports database (includes airstrike category filter)</li>
+              <li>Aircraft identification guides (images, capabilities, procurement, tail numbers, significant airstrike events)</li>
+              <li>Interactive map of Myanmar Air Force (MAF) airbases</li>
+            </ul>
+            <p>Reports provide verified incident details but do not systematically track individual casualty information (names, ages, etc.).</p>
+          </div>
+          <div class="card-links">
+            <div class="link-row"><strong>Reports</strong> <a href="https://www.info-res.org/myanmar-witness/reports/" target="_blank">https://www.info-res.org/myanmar-witness/reports/</a></div>
+            <div class="link-row"><strong>Aircraft Guides and Incidents</strong> <a href="https://www.info-res.org/myanmar-witness/guides/aircraft/" target="_blank">https://www.info-res.org/myanmar-witness/guides/aircraft/</a></div>
+            <div class="link-row"><strong>Map of MAF Airbases in Myanmar</strong> <a href="https://www.info-res.org/myanmar-witness/maps/map-of-maf-airbases-in-myanmar/" target="_blank">https://www.info-res.org/myanmar-witness/maps/map-of-maf-airbases-in-myanmar/</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h2>Wai Hin Scout Airstrike Alert (Early Warning App)</h2>
+        </div>
+        <div class="card-body">
+          <div class="cdesc">
+            <p>The Wai Hin Scout Airstrike Alert is an early warning progressive web app (PWA) published by Wai Hin Scout, a community resistance network that has been sharing aerial attack alerts via social media since 2022 using information submitted by residents across Burma. Released in February 2025, the app provides live incoming aircraft alerts. It is not a database of past airstrike events.</p>
+            <p>A user is required to select their current location, or the region, state and township they want to monitor, as well as the distance range. At a 62 mile (100 km) radius, the app alerts them that they will have about eight minutes to take shelter when an aircraft enters the selected area. Users can add the website to their device home screen to function like a mobile app.</p>
+            <p><strong>Alert coverage</strong></p>
+            <ul>
+              <li>Burma Air Force aircraft</li>
+              <li>Motorized paragliders</li>
+              <li>Gyrocopters</li>
+            </ul>
+            <p>The app does not track historical airstrike data, casualties or individual incident records.</p>
+          </div>
+          <div class="card-links">
+            <div class="link-row"><strong>About it in English</strong> <a href="https://www.facebook.com/DVBEnglish/posts/a-resistance-group-calling-itself-wai-hin-scout-on-social-media-shared-a-progres/1262524522638965/" target="_blank">https://www.facebook.com/DVBEnglish/posts/a-resistance-group-calling-itself-wai-hin-scout-on-social-media-shared-a-progres/1262524522638965/</a></div>
+            <div class="link-row"><strong>The app in Burmese</strong> <a href="https://waihinscout.com/?fbclid=IwY2xjawQctwBleHRuA2FlbQIxMABicmlkETEwcXVyWmNqQ01aVU9xSFBBc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHivRDQZSoarE_03xOwzY89jrjevPEJ2rfINJazhQzGVS9ghEprkL9rgJjIrf_aem_Nc2sANzAU-ev1DsP48z7PQ" target="_blank">https://waihinscout.com/?fbclid=IwY2xjawQctwBleHRuA2FlbQIxMABicmlkETEwcXVyWmNqQ01aVU9xSFBBc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHivRDQZSoarE_03xOwzY89jrjevPEJ2rfINJazhQzGVS9ghEprkL9rgJjIrf_aem_Nc2sANzAU-ev1DsP48z7PQ</a></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+</body>
+</html>
