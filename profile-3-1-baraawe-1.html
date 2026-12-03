@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 3.1: BARAAWE 1 (formerly HUITONG 78)</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Profile 3.1 &bull; Group 3: Shadow Fleet Vessels, Ship Owners and Maritime Managers</span>
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">BARAAWE 1</h1>
+    <div class="entity-aka">Formerly HUITONG 78 and ZHOU HAI YOU 78 (IMO 9646479)</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>The oil products tanker BARAAWE 1 (IMO 9646479), operating under its former name HUITONG 78, carried <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">nine confirmed</a> Jet A-1 aviation fuel shipments and one additional likely aviation fuel shipment to Myanmar between May 2023 and July 2024. Eight confirmed cargoes loaded at the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Cai Mep</a> Petroleum Terminal in Vietnam, while the final confirmed delivery staged at the <a href="https://www.amnestyusa.org/press-releases/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-from-ghost-ships-with-suspected-links-to-iran/">Fujairah Offshore</a> Anchorage Area in the United Arab Emirates. Chinese flagged throughout those deliveries, the vessel continued transporting aviation fuel to the Myanmar military after being <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">publicly named</a> in January 2024. During the deliveries, the vessel was owned by an affiliate of the Chinese state owned defense company China Aerospace Science and Industry Corp and insured by the West of England P&amp;I Club, which stated that no cover applied to Myanmar jet fuel trades. Following public exposure in January 2024, the vessel deactivated its Automatic Identification System during subsequent offloading at <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Thilawa Port</a> in Yangon, and in November 2024 it was <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">renamed BARAAWE 1</a> and reflagged to St Kitts and Nevis. Registered to Abu Marine Co. Ltd. and managed by Pacific Light Operation and Ship Management, BARAAWE 1 remains <a href="https://magicport.ai/vessels/tanker/baraawe-1-mmsi-341987001">commercially active</a> in the Arabian Sea and Indian Ocean and has not been sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>BARAAWE 1 (formerly HUITONG 78 and ZHOU HAI YOU 78)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Oil products tanker (Tanker / Small / Epoxy. 126 meters length overall, 20 meters beam, 12,476 metric tons deadweight, 7,544 gross tonnage, built in 2012)</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>IMO 9646479, MMSI 341987001, callsign V4NF6. Flagged in St Kitts and Nevis since November 2024 (flagged in China during all Myanmar deliveries between May 2023 and July 2024)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Abu Marine Co. Ltd., Marshall Islands (registered owner and commercial manager). Pacific Light Operation and Ship Management, United Arab Emirates (ISM manager). Previously owned by Shanghai Huitong Shipping Co. Ltd. and an affiliate of China Aerospace Science and Industry Corp during the 2023 and 2024 Myanmar deliveries</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>BARAAWE 1, sailing under its prior name HUITONG 78, served as the primary maritime carrier delivering aviation fuel to the Myanmar military across <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">2023</a> and <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">2024</a>. The tanker transported nine confirmed shipments of Jet A-1 aviation fuel and one additional likely shipment to Yangon between May 2023 and July 2024, supplying fuel used by the Myanmar Air Force to conduct <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">deadly airstrikes</a> against civilians.</p>
+      <p>Throughout 2023 and early 2024, HUITONG 78 anchored the Vietnamese transit supply chain, carrying six of the seven documented 2023 shipments and both confirmed early 2024 shipments. Each of those eight cargoes loaded at the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Cai Mep</a> Petroleum Terminal in southern Vietnam, operated by Hai Linh Co. Ltd., frequently following intermediate storage stops in Malaysia, Singapore, or China designed to obscure the fuel origin and diffuse corporate accountability. All ten voyages discharged at the <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Thilawa terminal</a> in Yangon, where the first nine voyages discharged while the facility operated under Shoon Energy and Myanma Petrochemical Enterprise management and the tenth discharged after it was renamed Myan Oil Terminal Company Limited.</p>
+      <p>After public exposure in January 2024, HUITONG 78 continued supplying Myanmar and transitioned to <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">shadow fleet</a> tactics. In May and July 2024, the vessel loaded in the United Arab Emirates at Hamriyah Port and the Fujairah Offshore Anchorage Area, deactivating its Automatic Identification System transponder before entering Thilawa Port. In November 2024, the tanker was <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">renamed BARAAWE 1</a> and reflagged from China to St Kitts and Nevis. Through November 2026, the vessel has continued operating commercially across ports in Oman, the United Arab Emirates, Pakistan, India, and the Maldives without facing <a href="https://magicport.ai/vessels/tanker/baraawe-1-mmsi-341987001">international sanctions</a>.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+      <h3>Shadow Fleet Evasion and Reflagging (July 2024 to November 2026)</h3>
+      <p>Following public exposure at the end of January 2024, HUITONG 78 completed <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">three additional voyages</a> to Yangon before shifting out of the Myanmar trade. During its May 2024 and July 2024 deliveries, the vessel deactivated its Automatic Identification System transponder prior to entering Thilawa Port to conceal offloading operations. Between 13 and 26 June 2024, satellite imagery and maritime tracking placed the vessel at the <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Fujairah Offshore</a> Anchorage Area in the United Arab Emirates, where it staged prior to arriving at Myan Oil Terminal in Yangon on 12 July 2024. In November 2024, the tanker was <a href="https://www.vesselfinder.com/vessels/details/9646479">renamed BARAAWE 1</a> and reflagged from China to St Kitts and Nevis while retaining its permanent IMO number 9646479. Maritime tracking records confirm that BARAAWE 1 has continued operating across the Arabian Sea, Persian Gulf, and Indian Ocean through November 2026, calling at ports in Oman, the United Arab Emirates, Pakistan, India, and the Maldives without experiencing <a href="https://magicport.ai/vessels/tanker/baraawe-1-mmsi-341987001">port state detentions</a>.</p>
+
+      <h3>Ownership Structure and Insurance Withdrawal</h3>
+      <p>During the 2023 and 2024 deliveries to Myanmar, the tanker operated under Chinese ownership and Western marine insurance. Corporate and maritime records identify <a href="https://www.irrawaddy.com/news/myanmars-crisis-the-world/delivering-death-chinese-jet-fuel-tanker-sailing-into-myanmar.html">Shanghai Huitong</a> Shipping Co. Ltd. as the registered owner prior to November 2024, while the West of England P&amp;I Club confirmed in July 2024 that the vessel was owned by an affiliate of <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">China Aerospace Science</a> and Industry Corp, a Chinese state owned defense conglomerate. In response to inquiries regarding the Myanmar shipments, the West of England P&amp;I Club stated that <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">no insurance cover</a> applied to trades involving the carriage of jet fuel to Myanmar. Following the November 2024 renaming and reflagging, Marshall Islands registered <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">Abu Marine Co. Ltd.</a> became the registered owner and commercial manager, and United Arab Emirates based Pacific Light Operation and Ship Management became the ISM manager. Pacific Light Operation and Ship Management <a href="https://www.business-humanrights.org/en/latest-news/pacific-light-operation-and-ship-managements-non-response-to-fuel-supply-allegations-dated-23-february-2026/">failed to respond</a> to human rights due diligence inquiries regarding its management of BARAAWE 1, and public corporate records have not established whether Abu Marine Co. Ltd. remains linked to China Aerospace Science and Industry Corp.</p>
+
+      <h3>Documented Myanmar Delivery Record (May 2023 to July 2024)</h3>
+      <p>Ten voyages by HUITONG 78 to Myanmar are documented between May 2023 and July 2024, comprising nine confirmed Jet A-1 aviation fuel deliveries and one likely aviation fuel delivery. The six confirmed 2023 shipments totaled <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">54.81 kilotonnes</a> of Jet A-1 aviation fuel, while the two confirmed early 2024 shipments each carried a commercial value of approximately <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">USD 8 million</a> according to Vietnamese customs records. For the 12 May 2024 voyage from Hamriyah Port in the United Arab Emirates, satellite imagery confirmed the vessel arrival and draught change at Thilawa Port, establishing the cargo as <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">quite likely</a> aviation fuel despite the absence of customs manifests.</p>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Arrival Date</th>
+            <th>Vessel Name</th>
+            <th>Load Port / Staging</th>
+            <th>Offloading Terminal</th>
+            <th>Volume / Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>12 July 2024</td>
+            <td>HUITONG 78 (now BARAAWE 1)</td>
+            <td>Fujairah Offshore Anchorage Area, UAE (13 to 26 June 2024)</td>
+            <td>Myan Oil Terminal, Yangon</td>
+            <td>Confirmed Jet A-1 (volume unconfirmed)</td>
+          </tr>
+          <tr>
+            <td>12 May 2024 (approx.)</td>
+            <td>HUITONG 78</td>
+            <td>Hamriyah Port, Sharjah, UAE</td>
+            <td>Former Puma Energy terminal, Thilawa</td>
+            <td>Likely aviation fuel (unconfirmed)</td>
+          </tr>
+          <tr>
+            <td>29 February 2024</td>
+            <td>HUITONG 78</td>
+            <td>Hai Linh terminal, Cai Mep, Vietnam (via BP Hua Dong terminal, Ningbo, China)</td>
+            <td>Shoon Energy terminal, Thilawa</td>
+            <td>Confirmed Jet A-1 (approx. USD 8 million)</td>
+          </tr>
+          <tr>
+            <td>14 January 2024</td>
+            <td>HUITONG 78</td>
+            <td>Hai Linh terminal, Cai Mep, Vietnam (via Vopak Singapore Banyan Terminal)</td>
+            <td>Shoon Energy terminal, Thilawa</td>
+            <td>Confirmed Jet A-1 (approx. USD 8 million)</td>
+          </tr>
+          <tr>
+            <td>20 December 2023</td>
+            <td>HUITONG 78</td>
+            <td>Hai Linh terminal, Cai Mep, Vietnam</td>
+            <td>Shoon Energy terminal, Thilawa</td>
+            <td>Confirmed Jet A-1 (9.81 kilotonnes)</td>
+          </tr>
+          <tr>
+            <td>15 August 2023</td>
+            <td>HUITONG 78</td>
+            <td>Hai Linh terminal, Cai Mep, Vietnam (via CNOOC terminal, Huizhou, China)</td>
+            <td>Shoon Energy terminal, Thilawa</td>
+            <td>Confirmed Jet A-1 (9.91 kilotonnes)</td>
+          </tr>
+          <tr>
+            <td>7 July 2023</td>
+            <td>HUITONG 78</td>
+            <td>Hai Linh terminal, Cai Mep, Vietnam</td>
+            <td>Shoon Energy terminal, Thilawa</td>
+            <td>Confirmed Jet A-1 (10.09 kilotonnes)</td>
+          </tr>
+          <tr>
+            <td>16 June 2023</td>
+            <td>HUITONG 78</td>
+            <td>Hai Linh terminal, Cai Mep, Vietnam</td>
+            <td>Shoon Energy terminal, Thilawa</td>
+            <td>Confirmed Jet A-1 (5.01 kilotonnes)</td>
+          </tr>
+          <tr>
+            <td>26 May 2023</td>
+            <td>HUITONG 78</td>
+            <td>Hai Linh terminal, Cai Mep, Vietnam (via Pengerang, Malaysia)</td>
+            <td>Shoon Energy terminal, Thilawa</td>
+            <td>Confirmed Jet A-1 (9.99 kilotonnes)</td>
+          </tr>
+          <tr>
+            <td>4 May 2023</td>
+            <td>HUITONG 78</td>
+            <td>Hai Linh terminal, Cai Mep, Vietnam</td>
+            <td>Shoon Energy terminal, Thilawa</td>
+            <td>Confirmed Jet A-1 (10.00 kilotonnes)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Abu Marine Co. Ltd. (Marshall Islands) and Pacific Light Operation and Ship Management (United Arab Emirates):</strong> Registered owner and commercial manager (Abu Marine Co. Ltd.) and ISM manager (Pacific Light Operation and Ship Management) of BARAAWE 1 following its November 2024 <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">renaming and reflagging</a> from China to St Kitts and Nevis. Pacific Light Operation and Ship Management <a href="https://www.business-humanrights.org/en/latest-news/pacific-light-operation-and-ship-managements-non-response-to-fuel-supply-allegations-dated-23-february-2026/">failed to respond</a> to public human rights due diligence inquiries regarding the vessel.</li>
+        <li><strong>China Aerospace Science and Industry Corp (CASIC) and Shanghai Huitong Shipping Co. Ltd. (China):</strong> Shanghai Huitong Shipping Co. Ltd. served as <a href="https://www.irrawaddy.com/news/myanmars-crisis-the-world/delivering-death-chinese-jet-fuel-tanker-sailing-into-myanmar.html">registered owner</a> prior to November 2024, while the West of England P&amp;I Club confirmed in July 2024 that an affiliate of the Chinese state owned defense enterprise China Aerospace Science and Industry Corp <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">owned the vessel</a> during its Myanmar deliveries.</li>
+        <li><strong>West of England P&amp;I Club (United Kingdom):</strong> Protection and Indemnity insurer of HUITONG 78 during its 2024 deliveries. In July 2024, the insurer disclosed the vessel's ownership by a China Aerospace Science and Industry Corp affiliate and stated that <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">no cover applied</a> to trades carrying aviation fuel to Myanmar.</li>
+        <li><strong>Myan Oil Terminal Company Limited (Thilawa Port, Myanmar):</strong> Receiving terminal in Yangon for all <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">ten documented voyages</a> between May 2023 and July 2024. The first nine shipments discharged while the terminal operated under joint Shoon Energy and Myanma Petrochemical Enterprise management, and the tenth discharged after it was renamed Myan Oil Terminal Company Limited.</li>
+        <li><strong>Hai Linh Co. Ltd. and Cai Mep Petroleum Terminal (Vietnam):</strong> Operator and loading facility in southern Vietnam for <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">eight of the nine</a> confirmed Jet A-1 shipments delivered by HUITONG 78 between May 2023 and February 2024.</li>
+        <li><strong>Sahara Energy International Pte. Ltd. (Singapore):</strong> Commodity trading company that sold the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">January 2024 cargo</a> (valued at approximately USD 8 million) to a Vietnamese intermediary, despite customs indicators showing the fuel entered Vietnam strictly for transit to Myanmar.</li>
+        <li><strong>CNOOC Trading (Singapore) Pte. Ltd.:</strong> Commodity trading subsidiary that sold the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">February 2024 cargo</a> (valued at approximately USD 8 million) to a Vietnamese intermediary, despite customs indicators showing the fuel entered Vietnam strictly for transit to Myanmar.</li>
+        <li><strong>Regional Storage and Offshore Staging Hubs:</strong> <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Fujairah Offshore</a> Anchorage Area and Hamriyah Port in the United Arab Emirates served as staging and loading locations for the May and July 2024 voyages, while Pengerang Independent Terminals in Malaysia, Vopak Singapore Banyan Terminal in Singapore, BP Hua Dong Terminal in Ningbo, China, and CNOOC Terminal Huizhou in China served as <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">intermediate storage hubs</a> prior to loading at Cai Mep.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>BARAAWE 1 (IMO 9646479)</strong>
+              <span class="sd">Oil products tanker formerly named HUITONG 78 that delivered aviation fuel shipments to Myanmar before reflagging to St Kitts and Nevis</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Abu Marine Co. Ltd.</strong>
+              <span class="sd">Marshall Islands registered owner and commercial manager of BARAAWE 1</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Pacific Light Operation and Ship Management</strong>
+              <span class="sd">United Arab Emirates ISM manager of BARAAWE 1</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> Neither <a href="https://magicport.ai/vessels/tanker/baraawe-1-mmsi-341987001">BARAAWE 1</a> (IMO 9646479), its registered owner Abu Marine Co. Ltd., nor its ISM manager Pacific Light Operation and Ship Management has been designated by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026. Although the United States Department of the Treasury issued a jet fuel sector determination under <a href="https://sanctions-finder.com/sanction/842f0701-af1d-4090-b054-307abb0f8ba0/Myanmar?from=%2Fsearch">Executive Order 14014</a> on 23 August 2023 authorizing sanctions against persons operating in Myanmar's jet fuel sector, Washington has not designated BARAAWE 1 or its current corporate operators.</p>
+        <p>Across the five jurisdictions, only Canada maintains a <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">comprehensive ban</a> prohibiting the export, sale, supply, shipment, and shipping insurance of aviation fuel to Myanmar. On 23 November 2026, following the International Court of Justice ruling that Myanmar committed genocide against the Rohingya, the United Kingdom announced plans to introduce <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">new legislation</a> targeting the export and supply of aviation fuel to Myanmar. Because BARAAWE 1 remains undesignated and continues trading under a St Kitts and Nevis flag, port authorities, insurers, and maritime service providers outside Canada face no binding designation blocking transactions with the vessel.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>23 November 2026:</strong> Following the International Court of Justice genocide ruling, the United Kingdom government announced plans to introduce legislation <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">targeting aviation fuel</a> exports and supply to Myanmar, while The Sentry urged all five jurisdictions to enact <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/">comprehensive prohibitions</a> and sanction the full maritime supply network.</li>
+        <li><strong>26 October 2026:</strong> Justice For Myanmar exposed <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> across the Myanmar military's aviation fuel supply chain and urged the United States, United Kingdom, European Union, and Australia to adopt comprehensive bans on aviation fuel shipments and marine insurance.</li>
+        <li><strong>23 February 2026:</strong> Justice For Myanmar formally called on the United States, United Kingdom, European Union, Canada, and Australia to impose <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> on BARAAWE 1, Abu Marine Co. Ltd., and Pacific Light Operation and Ship Management, and submitted detailed evidence to the <a href="https://www.aph.gov.au/DocumentStore.ashx?id=402712ec-446b-4841-96b3-b8660ce02999&subId=785564">Parliament of Australia</a> Joint Standing Committee on Foreign Affairs, Defence and Trade. On the same date, the Business and Human Rights Resource Centre recorded that Pacific Light Operation and Ship Management <a href="https://www.business-humanrights.org/en/latest-news/pacific-light-operation-and-ship-managements-non-response-to-fuel-supply-allegations-dated-23-february-2026/">failed to respond</a> to due diligence inquiries.</li>
+        <li><strong>25 January 2026:</strong> Amnesty International published its <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Ghost Ships</a> investigation confirming the 12 July 2024 delivery to Myan Oil Terminal as the tenth documented shipment, exposing the vessel's staging at the Fujairah Offshore Anchorage Area, and documenting its Automatic Identification System blackouts and renaming to BARAAWE 1.</li>
+        <li><strong>8 July 2024:</strong> Amnesty International published <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Reckless Shipments</a>, documenting the January 2024 and February 2024 deliveries, identifying the likely May 2024 delivery, disclosing ownership by a China Aerospace Science and Industry Corp affiliate via the West of England P&amp;I Club, and naming Sahara Energy International and CNOOC Trading as fuel traders.</li>
+        <li><strong>31 January 2024:</strong> Amnesty International <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">publicly named</a> HUITONG 78 as the primary vessel in Myanmar's 2023 aviation fuel supply chain after documenting six confirmed Jet A-1 shipments delivered from Vietnam between May and December 2023.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Designate BARAAWE 1, Abu Marine Co. Ltd., and Pacific Light Operation and Ship Management:</strong> The United States, United Kingdom, European Union, Canada, and Australia should impose <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> designating BARAAWE 1 (IMO 9646479) as blocked property and designating its registered owner Abu Marine Co. Ltd. and ISM manager Pacific Light Operation and Ship Management, including under the United States jet fuel sector determination pursuant to <a href="https://sanctions-finder.com/sanction/842f0701-af1d-4090-b054-307abb0f8ba0/Myanmar?from=%2Fsearch">Executive Order 14014</a>.</li>
+        <li><strong>Enact Comprehensive Aviation Fuel and Maritime Insurance Bans:</strong> The United States, United Kingdom, European Union, and Australia should enact <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">comprehensive prohibitions</a> modeled on Canada's sanctions framework banning the export, sale, supply, shipment, bunkering, classification, and marine insurance of aviation fuel destined for Myanmar.</li>
+        <li><strong>Investigate Beneficial Ownership Links to China Aerospace Science and Industry Corp:</strong> Sanctions enforcement authorities and maritime regulators should investigate whether Abu Marine Co. Ltd. or Pacific Light Operation and Ship Management remains affiliated with <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">China Aerospace Science</a> and Industry Corp, and pursue diplomatic engagement with China regarding state linked defense entities facilitating military fuel transfers.</li>
+        <li><strong>Alert the St Kitts and Nevis Ship Registry and Port State Control Authorities:</strong> Governments and maritime regulators should notify the St Kitts and Nevis International Ship Registry of BARAAWE 1's documented history of Automatic Identification System deactivation and sanctions evasion, request deregistration if due diligence standards were breached, and alert regional port state control regimes across the Indian Ocean and Persian Gulf to inspect and detain <a href="https://magicport.ai/vessels/tanker/baraawe-1-mmsi-341987001">IMO 9646479</a> regardless of future name or flag changes.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>23 November 2026</td>
+            <td>Following the International Court of Justice genocide judgment, the United Kingdom government announces plans to introduce <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">new legislation</a> targeting aviation fuel exports and supply to Myanmar. BARAAWE 1 remains <a href="https://magicport.ai/vessels/tanker/baraawe-1-mmsi-341987001">undesignated</a> across the United States, United Kingdom, European Union, Canada, and Australia.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Justice For Myanmar publishes an investigation exposing <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> in the Myanmar military's aviation fuel imports and calls for comprehensive aviation fuel and shipping insurance bans.</td>
+          </tr>
+          <tr>
+            <td>23 February 2026</td>
+            <td>Justice For Myanmar calls for <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> on BARAAWE 1, Abu Marine Co. Ltd., and Pacific Light Operation and Ship Management across the United States, United Kingdom, European Union, Canada, and Australia, and submits evidence to the <a href="https://www.aph.gov.au/DocumentStore.ashx?id=402712ec-446b-4841-96b3-b8660ce02999&subId=785564">Parliament of Australia</a>. Business and Human Rights Resource Centre records Pacific Light Operation and Ship Management's <a href="https://www.business-humanrights.org/en/latest-news/pacific-light-operation-and-ship-managements-non-response-to-fuel-supply-allegations-dated-23-february-2026/">non response</a> to due diligence inquiries.</td>
+          </tr>
+          <tr>
+            <td>25 January 2026</td>
+            <td>Amnesty International publishes <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Ghost Ships</a>, confirming the 12 July 2024 delivery to Myan Oil Terminal as the tenth documented shipment and documenting the vessel's renaming to BARAAWE 1 and Automatic Identification System blackouts.</td>
+          </tr>
+          <tr>
+            <td>November 2024</td>
+            <td>The tanker is <a href="https://www.vesselfinder.com/vessels/details/9646479">renamed BARAAWE 1</a>, reflagged from China to St Kitts and Nevis, and placed under registered owner Abu Marine Co. Ltd. and ISM manager Pacific Light Operation and Ship Management.</td>
+          </tr>
+          <tr>
+            <td>12 July 2024</td>
+            <td>HUITONG 78 completes its <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">tenth documented delivery</a> to Yangon, discharging at Myan Oil Terminal after staging at the Fujairah Offshore Anchorage Area in the United Arab Emirates between 13 and 26 June 2024 with its Automatic Identification System deactivated.</td>
+          </tr>
+          <tr>
+            <td>8 July 2024</td>
+            <td>Amnesty International publishes <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Reckless Shipments</a>, documenting the January and February 2024 deliveries, identifying the likely May 2024 voyage, disclosing China Aerospace Science and Industry Corp affiliate ownership via the West of England P&amp;I Club, and naming Sahara Energy International and CNOOC Trading as traders.</td>
+          </tr>
+          <tr>
+            <td>12 May 2024 (approx.)</td>
+            <td>HUITONG 78 completes its <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">ninth documented voyage</a> to Yangon, loading at Hamriyah Port in Sharjah, United Arab Emirates, and arriving at Thilawa Port with its Automatic Identification System deactivated. Satellite imagery and draught change confirm a cargo assessed as quite likely aviation fuel.</td>
+          </tr>
+          <tr>
+            <td>29 February 2024</td>
+            <td>HUITONG 78 completes its <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">eighth documented delivery</a> (approximately USD 8 million value), loading at Cai Mep Petroleum Terminal in Vietnam after stopping at BP Hua Dong Terminal in Ningbo, China, for a cargo sold by CNOOC Trading (Singapore) Pte. Ltd.</td>
+          </tr>
+          <tr>
+            <td>31 January 2024</td>
+            <td>Amnesty International <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">publicly names</a> Chinese flagged HUITONG 78 as the primary vessel in Myanmar's 2023 aviation fuel supply chain.</td>
+          </tr>
+          <tr>
+            <td>14 January 2024</td>
+            <td>HUITONG 78 completes its <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">seventh documented delivery</a> (approximately USD 8 million value), loading at Cai Mep Petroleum Terminal in Vietnam after stopping at Vopak Singapore Banyan Terminal, for a cargo sold by Sahara Energy International Pte. Ltd.</td>
+          </tr>
+          <tr>
+            <td>20 December 2023</td>
+            <td>HUITONG 78 completes its <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">sixth documented delivery</a> (9.81 kilotonnes of Jet A-1), loading at Cai Mep Petroleum Terminal in Vietnam and discharging at Thilawa Port in Yangon.</td>
+          </tr>
+          <tr>
+            <td>23 August 2023</td>
+            <td>The United States Department of the Treasury issues a jet fuel sector determination under <a href="https://sanctions-finder.com/sanction/842f0701-af1d-4090-b054-307abb0f8ba0/Myanmar?from=%2Fsearch">Executive Order 14014</a> authorizing sanctions in Myanmar's jet fuel sector. HUITONG 78 is not designated.</td>
+          </tr>
+          <tr>
+            <td>15 August 2023</td>
+            <td>HUITONG 78 completes its <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">fifth documented delivery</a> (9.91 kilotonnes of Jet A-1), loading at Cai Mep Petroleum Terminal in Vietnam after stopping at CNOOC Terminal Huizhou in China.</td>
+          </tr>
+          <tr>
+            <td>7 July 2023</td>
+            <td>HUITONG 78 completes its <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">fourth documented delivery</a> (10.09 kilotonnes of Jet A-1), loading at Cai Mep Petroleum Terminal in Vietnam and discharging at Thilawa Port in Yangon.</td>
+          </tr>
+          <tr>
+            <td>16 June 2023</td>
+            <td>HUITONG 78 completes its <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">third documented delivery</a> (5.01 kilotonnes of Jet A-1), loading at Cai Mep Petroleum Terminal in Vietnam and discharging at Thilawa Port in Yangon.</td>
+          </tr>
+          <tr>
+            <td>26 May 2023</td>
+            <td>HUITONG 78 completes its <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">second documented delivery</a> (9.99 kilotonnes of Jet A-1), loading at Cai Mep Petroleum Terminal in Vietnam after stopping at Pengerang Independent Terminals in Malaysia.</td>
+          </tr>
+          <tr>
+            <td>4 May 2023</td>
+            <td>HUITONG 78 completes its <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">first documented delivery</a> (10.00 kilotonnes of Jet A-1), loading at Cai Mep Petroleum Terminal in Vietnam and discharging at the Thilawa terminal in Yangon.</td>
+          </tr>
+          <tr>
+            <td>September 2022</td>
+            <td>The vessel is <a href="https://www.vesselfinder.com/vessels/details/9646479">renamed HUITONG 78</a> while registered under the Chinese flag.</td>
+          </tr>
+          <tr>
+            <td>May 2012</td>
+            <td>The oil products tanker is built as <a href="https://www.vesselfinder.com/vessels/details/9646479">ZHOU HAI YOU 78</a> (IMO 9646479).</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>MagicPort Maritime Intelligence, <a href="https://magicport.ai/vessels/tanker/baraawe-1-mmsi-341987001"><em>BARAAWE 1 (IMO 9646479) Position, Specs and Sanctions</em></a>, 30 November 2026.</li>
+        <li>VesselFinder, <a href="https://www.vesselfinder.com/vessels/details/9646479"><em>BARAAWE 1, Oil Products Tanker, IMO 9646479</em></a>, 30 November 2026.</li>
+        <li>United Kingdom Foreign, Commonwealth and Development Office, <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment"><em>UK Leads Global Action With Major New Measures Against Myanmar Military Following Landmark Genocide Judgment</em></a>, 23 November 2026.</li>
+        <li>The Sentry, <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/"><em>The Sentry Welcomes UK Action Following ICJ Genocide Judgment, Calls for Stronger Sanctions to Cut Aviation Fuel Supplies to Myanmar Junta</em></a>, November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar Junta's Aviation Fuel Trade Fraud Exposed</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice For Myanmar Calls for New and Coordinated Sanctions on Junta's Aviation Fuel Supply Chain</em></a>, 23 February 2026.</li>
+        <li>Business and Human Rights Resource Centre, <a href="https://www.business-humanrights.org/en/latest-news/pacific-light-operation-and-ship-managements-non-response-to-fuel-supply-allegations-dated-23-february-2026/"><em>Pacific Light Operation and Ship Management Non Response to Fuel Supply Allegations</em></a>, 23 February 2026.</li>
+        <li>Parliament of Australia Joint Standing Committee on Foreign Affairs, Defence and Trade, <a href="https://www.aph.gov.au/DocumentStore.ashx?id=402712ec-446b-4841-96b3-b8660ce02999&subId=785564"><em>Submission 26 by Justice For Myanmar</em></a>, 23 February 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet Fuel Used in Deadly Air Strikes Flowing in on Ghost Ships With Suspected Links to Iran</em></a>, 25 January 2026.</li>
+        <li>The Irrawaddy, <a href="https://www.irrawaddy.com/news/myanmars-crisis-the-world/delivering-death-chinese-jet-fuel-tanker-sailing-into-myanmar.html"><em>Delivering Death: Chinese Jet Fuel Tanker Sailing Into Myanmar</em></a>, 10 July 2024.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/"><em>Myanmar: Reckless Shipments of Jet Fuel Continue as Air Strikes Multiply</em></a>, 8 July 2024.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/"><em>Myanmar: New Data Suggests Military Still Importing Fuel for Deadly Air Strikes Despite Sanctions</em></a>, 31 January 2024.</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <footer class="dossier-footer">
+    <span>Myanmar Aviation Fuel Supply Chain Audit</span>
+    <span>Profile 3.1 &bull; Verified Through 1 December 2026</span>
+  </footer>
+
+</article>
+</body>
+</html>

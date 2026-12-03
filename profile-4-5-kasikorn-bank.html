@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 4.5: Kasikorn Bank Public Company Limited</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Profile 4.5 &bull; Group 4: Financial Facilitators and Junta Authorization Bodies</span>
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Kasikorn Bank Public Company Limited</h1>
+    <div class="entity-aka">Also known as KBank and Kasikornbank</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Kasikorn Bank Public Company Limited is a publicly listed Thai commercial bank that processed <a href="https://www.ohchr.org/en/press-releases/2024/06/myanmar-report-un-expert-spotlights-role-foreign-banks-facilitating-probable">aviation fuel payments</a> for Myanmar military procurement networks in 2023. Accounts held at Kasikorn Bank by Thailand registered seller Tawan-Oil Trading received <a href="https://www.ohchr.org/en/press-releases/2024/06/myanmar-report-un-expert-spotlights-role-foreign-banks-facilitating-probable">more than USD 25 million</a> from National Energy Prime Aviation Services proxy Intraco and a share of over USD 15 million from Asia Sun Group proxy Rich Ray Trading, routed through United Amara Bank. Basic due diligence on publicly available Myanmar corporate records would have revealed the buyers links to the aviation fuel trade. Kasikorn Bank also held <a href="https://www.ohchr.org/en/press-releases/2024/06/myanmar-report-un-expert-spotlights-role-foreign-banks-facilitating-probable">nostro accounts</a> for state owned Myanma Foreign Trade Bank and Myanma Investment and Commercial Bank, facilitating over USD 35 million in military procurement in fiscal year 2022 before terminating both relationships after June 2023 United States sanctions. Later aviation fuel trade fraud shipments by Tawan-Oil Trading in 2024 and 2025 directed payments to <a href="https://prachataienglish.com/node/11342">Siam Commercial Bank</a> rather than Kasikorn Bank, and Kasikorn Bank has not confirmed whether its Tawan-Oil Trading accounts remain open. Kasikorn Bank is not sanctioned by any government as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Kasikorn Bank Public Company Limited (also known as KBank and Kasikornbank, SWIFT/BIC: KASITHBK, GIIN: SLDLT7.00000.LE.764)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Publicly listed Thai commercial bank (SET: KBANK)</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>No. 1 Soi Rat Burana 27/1, Rat Burana Road, Rat Burana Sub-District, Rat Burana District, Bangkok 10140, Thailand (with a Yangon Representative Office at M Tower Building, Kamayut Township, Yangon, Myanmar)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Ms. Kobkarn Wattanavrangkul (Chairperson of the Board)</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>Kasikorn Bank served as a primary Thai receiving bank for international payments funding aviation fuel imports into Myanmar during calendar year 2023. Tawan-Oil Trading Co., Ltd., one of two Thailand registered suppliers supplying aviation fuel to Myanmar military linked procurement networks, maintained corporate accounts at Kasikorn Bank through which it received <a href="https://www.ohchr.org/en/press-releases/2024/06/myanmar-report-un-expert-spotlights-role-foreign-banks-facilitating-probable">two major payment streams</a> originated via United Amara Bank in Myanmar. These inflows consisted of more than USD 25 million from Intraco, a Myanmar proxy established for National Energy Prime Aviation Services Co. Ltd., and an undisclosed share of more than USD 15 million paid collectively by three proxies of the sanctioned Asia Sun Group, specifically via Rich Ray Trading Company Limited.</p>
+      <p>Together with Krung Thai Bank, Kasikorn Bank processed the entirety of the approximately <a href="https://www.ohchr.org/en/press-releases/2024/06/myanmar-report-un-expert-spotlights-role-foreign-banks-facilitating-probable">USD 80 million</a> in documented aviation fuel payments moving through the formal international banking system to Myanmar in 2023, a volume representing a nearly 30 percent increase over 2022 as the military junta escalated indiscriminate airstrikes against civilians. Although the military junta exercised effective control over Myanmar aviation fuel distribution and prioritized jet fuel for military aircraft, Kasikorn Bank failed to detect or block Tawan-Oil Trading receipts despite publicly accessible corporate records linking the Myanmar counterparties to the aviation fuel sector, including Swan Energy Company Limited openly advertising a 100 percent share of Myanmar jet fuel supply on its corporate website. Kasikorn Bank also operates a representative office in Yangon and previously maintained <a href="https://www.banktrack.org/article/banking_on_terror_asean_banks_fuelling_myanmar_junta_s_international_crimes">correspondent banking accounts</a> for state owned Myanma Foreign Trade Bank and Myanma Investment and Commercial Bank until terminating those relationships following June 2023 United States sanctions.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>Aviation Fuel Trade Fraud Shift and Unconfirmed Account Status (2024 to 2026)</h3>
+      <p>Between December 2024 and November 2025, Myanmar military linked procurement networks imported six cargoes totaling <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">over 843,000 barrels</a> of aviation fuel valued at USD 109.5 million by misclassifying jet fuel as high speed diesel. <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Tawan-Oil Trading</a> acted as the seller in three of those disguised shipments to Myanmar proxy Dynamic Wave, including a May 2025 contract worth <a href="https://www.nationthailand.com/news/asean/40072756">USD 26 million</a> and a late 2025 contract worth <a href="https://www.nationthailand.com/business/banking-finance/40072777">USD 15.8 million</a>. Those 2025 contracts specified payment to an account at Siam Commercial Bank rather than Kasikorn Bank, although Siam Commercial Bank subsequently stated in October and November 2026 that Tawan-Oil Trading had never held an account with it. Kasikorn Bank did not respond to questions from <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Justice For Myanmar</a> in 2026 regarding the status of the Tawan-Oil Trading accounts it operated in 2023, leaving open whether those accounts were closed or restricted.</p>
+
+      <h3>Calendar Year 2023 Aviation Fuel Payment Flows</h3>
+      <p>Corporate and trade records reviewed by the UN Special Rapporteur establish that Kasikorn Bank received <a href="https://www.ohchr.org/en/documents/thematic-reports/ahrc5621-banking-death-trade-how-banks-and-governments-enable-military">two of the five</a> documented international payment streams for Myanmar aviation fuel imports in calendar year 2023 through accounts held by Thailand registered seller Tawan-Oil Trading. All five payment streams originated from United Amara Bank in Myanmar on behalf of proxies controlled by National Energy Prime Aviation Services and the sanctioned Asia Sun Group. Basic customer due diligence on publicly accessible Myanmar corporate records, including Swan Energy openly claiming 100 percent of Myanmar jet fuel market share on its website, would have revealed the Myanmar counterparties links to the military controlled aviation fuel supply chain.</p>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Myanmar Parent</th>
+            <th>Myanmar Purchaser</th>
+            <th>Myanmar Bank</th>
+            <th>Amount (Approx.)</th>
+            <th>Thai Fuel Seller</th>
+            <th>Receiving Bank (Thailand)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>NEPAS</td>
+            <td>NEPAS Direct</td>
+            <td>United Amara Bank</td>
+            <td>More than USD 40 million</td>
+            <td>CB Energy</td>
+            <td>Krung Thai Bank</td>
+          </tr>
+          <tr>
+            <td>NEPAS</td>
+            <td>Intraco (NEPAS proxy)</td>
+            <td>United Amara Bank</td>
+            <td>More than USD 25 million</td>
+            <td>Tawan-Oil Trading</td>
+            <td><strong>Kasikorn Bank</strong></td>
+          </tr>
+          <tr>
+            <td>Asia Sun Group</td>
+            <td>Swan Energy, Myan-Oil, and Rich Ray Trading</td>
+            <td>United Amara Bank</td>
+            <td>More than USD 15 million (combined across all three proxies)</td>
+            <td>CB Energy and Tawan-Oil Trading</td>
+            <td>Krung Thai Bank and <strong>Kasikorn Bank</strong></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Nostro Accounts for State Owned Myanmar Banks (2022 to 2023)</h3>
+      <p>Following the February 2021 military coup, Kasikorn Bank provided foreign currency <a href="https://www.ohchr.org/en/documents/thematic-reports/ahrc5621-banking-death-trade-how-banks-and-governments-enable-military">nostro accounts</a> to Myanmar state owned banks Myanma Foreign Trade Bank and Myanma Investment and Commercial Bank. Through these correspondent relationships, Kasikorn Bank facilitated <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">over USD 35 million</a> in Myanmar military procurement in fiscal year 2022 (April 2022 to March 2023), declining to under USD 5 million in the first quarter of fiscal year 2023 (April to June 2023). After the United States sanctioned Myanma Foreign Trade Bank and Myanma Investment and Commercial Bank in June 2023, Kasikorn Bank confirmed to the UN Special Rapporteur that it had <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">terminated both relationships</a> and stated that it prohibits military arms procurement through its accounts. Kasikorn Bank was the only Thai bank named in the UN report to confirm proactive termination of those correspondent accounts.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Tawan-Oil Trading Co., Ltd.:</strong> The Thailand registered company incorporated in 2020 as Gryfan Group Asia Company Limited whose accounts at Kasikorn Bank received more than USD 25 million from Intraco and an undisclosed portion of over USD 15 million from Asia Sun Group proxies in 2023. <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Justice For Myanmar</a> identified Tawan-Oil Trading as an Asia Sun Group shelf company using nominee shareholders and shared infrastructure, and documented its continued role in disguised jet fuel sales to Dynamic Wave in 2024 and 2025.</li>
+        <li><strong>Myanma Foreign Trade Bank and Myanma Investment and Commercial Bank:</strong> The two Myanmar state owned banks for which Kasikorn Bank maintained foreign currency nostro accounts after the 2021 coup, facilitating over USD 35 million in military procurement in fiscal year 2022. Kasikorn Bank confirmed <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">terminating both relationships</a> following June 2023 United States sanctions.</li>
+        <li><strong>United Amara Bank:</strong> The private Myanmar commercial bank through which NEPAS proxy Intraco and Asia Sun Group proxy Rich Ray Trading originated aviation fuel payments that settled into Tawan-Oil Trading accounts at Kasikorn Bank in 2023.</li>
+        <li><strong>Krung Thai Bank:</strong> The second Thai commercial bank documented in the 2023 aviation fuel payment network, which received payments for Thailand registered seller CB Energy from NEPAS, Swan Energy, and Myan-Oil. Together, Krung Thai Bank and Kasikorn Bank processed the entirety of the approximately <a href="https://www.ohchr.org/en/documents/thematic-reports/ahrc5621-banking-death-trade-how-banks-and-governments-enable-military">USD 80 million</a> in documented 2023 aviation fuel payments.</li>
+        <li><strong>NEPAS and Asia Sun Group:</strong> The two dominant Myanmar aviation fuel procurement networks whose proxies Intraco and Rich Ray Trading transferred aviation fuel payments through United Amara Bank into Tawan-Oil Trading accounts at Kasikorn Bank.</li>
+        <li><strong>Siam Commercial Bank:</strong> The Thai bank named as the designated receiving bank in 2025 contracts between Tawan-Oil Trading and Myanmar proxy Dynamic Wave after Tawan-Oil Trading shifted away from Kasikorn Bank, although Siam Commercial Bank <a href="https://www.bangkokbiznews.com/finance/1257999">denied holding accounts</a> for Tawan-Oil Trading in October and November 2026.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Kasikorn Bank Public Company Limited</strong>
+              <span class="sd">Thai commercial bank that received Tawan-Oil Trading aviation fuel payments in 2023 and held MFTB and MICB nostro accounts until June 2023.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Tawan-Oil Trading Co., Ltd.</strong>
+              <span class="sd">Thailand registered shelf company linked to Asia Sun Group whose Kasikorn Bank accounts received Myanmar aviation fuel payments in 2023.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>United Amara Bank</strong>
+              <span class="sd">Private Myanmar commercial bank that originated aviation fuel payments to Tawan-Oil Trading accounts at Kasikorn Bank.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Foreign Trade Bank and Myanma Investment and Commercial Bank</strong>
+              <span class="sd">Myanmar state owned banks whose correspondent accounts at Kasikorn Bank were terminated following June 2023 United States sanctions.</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> Kasikorn Bank is not designated by any jurisdiction as of 1 December 2026. Although the United States, United Kingdom, European Union, Canada, and Australia have sanctioned core entities and individuals in the Asia Sun Group network, none of those governments has designated Thailand registered intermediary Tawan-Oil Trading Co., Ltd. or Myanmar originating bank United Amara Bank. Under United States, United Kingdom, European Union, and Canadian ownership and control rules, entities owned 50 percent or more or controlled by designated Asia Sun Group figures are legally subject to sanctions restrictions, yet Kasikorn Bank failed to apply beneficial ownership screening to Tawan-Oil Trading and its Myanmar counterparties in 2023. Thailand enforces no autonomous sanctions against the Myanmar military junta, and the December 2024 Bank of Thailand and Anti-Money Laundering Office task force review addressed arms procurement broadly without resolving whether Thai banks adequately screened aviation fuel payments.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>26 October 2026:</strong> <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">Justice For Myanmar</a> and Reuters exposed how Tawan-Oil Trading and Myanmar proxies disguised six aviation fuel shipments as high speed diesel in 2024 and 2025, noting that Kasikorn Bank did not respond to questions regarding its earlier 2023 accounts for Tawan-Oil Trading.</li>
+        <li><strong>20 March 2025:</strong> <a href="https://prachataienglish.com/node/11342">Prachatai English</a> reported on ongoing civil society scrutiny of Thai commercial banks named in the UN Special Rapporteur report, noting that Kasikorn Bank was the only Thai bank to confirm closing its correspondent accounts with sanctioned Myanmar state owned banks while leaving its Tawan-Oil Trading account status unconfirmed.</li>
+        <li><strong>30 December 2024:</strong> The <a href="https://www.bot.or.th/en/news-and-media/news/news-20241230.html">Bank of Thailand</a> and the Anti-Money Laundering Office issued a joint statement concluding that their task force found no direct evidence of Thai banks financing Myanmar arms deals, while introducing enhanced due diligence and beneficial ownership verification rules that did not specifically address aviation fuel payment flows.</li>
+        <li><strong>17 July 2024:</strong> <a href="https://fairfinancethailand.org/en/news/2024/call-to-action-for-five-thai-financial-institutions-named-in-the-un-special-rapporteur-s-report/">Fair Finance Thailand</a> published a call to action urging Kasikorn Bank and four other Thai financial institutions named by the UN Special Rapporteur to end all transactions linked to Myanmar military procurement, conduct human rights due diligence under the UN Guiding Principles on Business and Human Rights, and publicly disclose compliance findings.</li>
+        <li><strong>26 June 2024:</strong> The <a href="https://www.ohchr.org/en/press-releases/2024/06/myanmar-report-un-expert-spotlights-role-foreign-banks-facilitating-probable">UN Special Rapporteur</a> published Banking on the Death Trade, identifying Kasikorn Bank as the receiving bank for Tawan-Oil Trading aviation fuel receipts in 2023 and finding that basic customer due diligence on public Myanmar corporate records would have revealed the buyers links to the aviation fuel trade.</li>
+        <li><strong>June 2023:</strong> Following United States sanctions on Myanma Foreign Trade Bank and Myanma Investment and Commercial Bank, Kasikorn Bank <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">terminated both</a> correspondent banking relationships, making it the only Thai bank in the UN Special Rapporteur review to confirm proactive account closures.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Publicly Disclose Tawan-Oil Trading Account Status:</strong> Kasikorn Bank should immediately confirm in writing whether it has terminated all accounts and credit facilities held by Tawan-Oil Trading Co., Ltd. and disclose the results of its enhanced due diligence review under the December 2024 Bank of Thailand and Anti-Money Laundering Office guidelines.</li>
+        <li><strong>Enforce Enhanced Aviation Fuel Due Diligence:</strong> Kasikorn Bank should implement mandatory beneficial ownership, ultimate end user, and cargo verification screening across all Myanmar linked cross border transactions and its Yangon Representative Office operations to ensure no aviation fuel or dual use military imports are financed directly or through regional intermediaries.</li>
+        <li><strong>Audit Aviation Fuel Payment Flows at Thai Banks:</strong> The Bank of Thailand and the Anti-Money Laundering Office should open a dedicated supervisory investigation into the 2023 aviation fuel receipts processed through Kasikorn Bank and verify whether Tawan-Oil Trading shifted its Myanmar jet fuel proceeds to other Thai or regional financial institutions.</li>
+        <li><strong>Designate Remaining Aviation Fuel Intermediaries:</strong> The United States, United Kingdom, European Union, Canada, and Australia should impose coordinated sanctions on Tawan-Oil Trading Co., Ltd., United Amara Bank, and remaining Asia Sun Group and NEPAS front companies while issuing joint financial advisories warning regional banks against processing Myanmar aviation fuel payments.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>26 November 2026</td>
+            <td>Siam Commercial Bank issues a <a href="https://www.bangkokbiznews.com/finance/1257999">public clarification</a> confirming that Tawan-Oil Trading never held an account with it, following 2025 contracts listing Siam Commercial Bank instead of Kasikorn Bank.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td><a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Justice For Myanmar</a> and Reuters expose how Tawan-Oil Trading sold disguised aviation fuel to Myanmar proxy Dynamic Wave in 2024 and 2025, noting Kasikorn Bank did not respond to questions on its 2023 Tawan-Oil Trading accounts.</td>
+          </tr>
+          <tr>
+            <td>31 July 2026</td>
+            <td>Kasikorn Bank relocates its <a href="https://www.set.or.th/en/market/product/stock/quote/KBANK/company-profile/information">registered head office</a> from Phahon Yothin Road to Rat Burana Road in Bangkok.</td>
+          </tr>
+          <tr>
+            <td>20 March 2025</td>
+            <td><a href="https://prachataienglish.com/node/11342">Prachatai English</a> highlights civil society scrutiny of Thai commercial banks named by the UN Special Rapporteur, noting Kasikorn Bank left its Tawan-Oil Trading account status unconfirmed.</td>
+          </tr>
+          <tr>
+            <td>30 December 2024</td>
+            <td>The <a href="https://www.bot.or.th/en/news-and-media/news/news-20241230.html">Bank of Thailand</a> and Anti-Money Laundering Office conclude their task force review without addressing aviation fuel payments specifically, while issuing enhanced Myanmar due diligence guidelines.</td>
+          </tr>
+          <tr>
+            <td>17 July 2024</td>
+            <td><a href="https://fairfinancethailand.org/en/news/2024/call-to-action-for-five-thai-financial-institutions-named-in-the-un-special-rapporteur-s-report/">Fair Finance Thailand</a> calls on Kasikorn Bank and four other Thai financial institutions to terminate all Myanmar military linked transactions and disclose human rights due diligence findings.</td>
+          </tr>
+          <tr>
+            <td>26 June 2024</td>
+            <td>The <a href="https://www.ohchr.org/en/press-releases/2024/06/myanmar-report-un-expert-spotlights-role-foreign-banks-facilitating-probable">UN Special Rapporteur</a> publishes Banking on the Death Trade, documenting Kasikorn Bank receipt of 2023 aviation fuel payments via Tawan-Oil Trading and its termination of state owned Myanmar bank accounts.</td>
+          </tr>
+          <tr>
+            <td>June 2023</td>
+            <td>Following United States sanctions on Myanma Foreign Trade Bank and Myanma Investment and Commercial Bank, Kasikorn Bank <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">terminates both</a> correspondent nostro accounts.</td>
+          </tr>
+          <tr>
+            <td>Calendar Year 2023</td>
+            <td>Tawan-Oil Trading accounts at Kasikorn Bank receive <a href="https://www.ohchr.org/en/documents/thematic-reports/ahrc5621-banking-death-trade-how-banks-and-governments-enable-military">more than USD 25 million</a> from NEPAS proxy Intraco and a share of over USD 15 million from Asia Sun Group proxies via United Amara Bank.</td>
+          </tr>
+          <tr>
+            <td>April 2022 to March 2023</td>
+            <td>Kasikorn Bank facilitates <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">over USD 35 million</a> in Myanmar military procurement via correspondent accounts held for Myanma Foreign Trade Bank and Myanma Investment and Commercial Bank during fiscal year 2022.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Stock Exchange of Thailand, <a href="https://www.set.or.th/en/market/product/stock/quote/KBANK/company-profile/information"><em>KBANK Company Profile and Information</em></a>, 2 December 2026.</li>
+        <li>Bangkok Biz News, <a href="https://www.bangkokbiznews.com/finance/1257999"><em>SCB Confirms Tawan-Oil Trading Never Opened an Account or Conducted Transactions</em></a>, 26 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar Junta's Aviation Fuel Trade Fraud Exposed</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify"><em>Myanmar Junta Exposed Using Trade Fraud to Conceal Aviation Fuel Imports as Airstrikes Intensify</em></a>, 26 October 2026.</li>
+        <li>The Nation Thailand, <a href="https://www.nationthailand.com/business/banking-finance/40072777"><em>SCB Disputes Account Reference in Reuters Report</em></a>, 26 October 2026.</li>
+        <li>BankTrack, <a href="https://www.banktrack.org/article/banking_on_terror_asean_banks_fuelling_myanmar_junta_s_international_crimes"><em>Banking on Terror: ASEAN Banks Fuelling Myanmar Junta's International Crimes</em></a>, 24 May 2025.</li>
+        <li>Prachatai English, <a href="https://prachataienglish.com/node/11342"><em>Thai Banks Under Fire for Complicity in Myanmar Arms Trade</em></a>, 20 March 2025.</li>
+        <li>Bank of Thailand and Anti-Money Laundering Office, <a href="https://www.bot.or.th/en/news-and-media/news/news-20241230.html"><em>Joint Statement on Enhancing Policies and Operational Guidelines for Financial Institutions</em></a>, 30 December 2024.</li>
+        <li>Fair Finance Thailand, <a href="https://fairfinancethailand.org/en/news/2024/call-to-action-for-five-thai-financial-institutions-named-in-the-un-special-rapporteur-s-report/"><em>Call to Action for Five Thai Financial Institutions Named in the UN Special Rapporteur's Report</em></a>, 17 July 2024.</li>
+        <li>United Nations Special Rapporteur on the Situation of Human Rights in Myanmar, <a href="https://www.ohchr.org/en/documents/thematic-reports/ahrc5621-banking-death-trade-how-banks-and-governments-enable-military"><em>Banking on the Death Trade: How Banks and Governments Enable the Military Junta in Myanmar (A/HRC/56/CRP.7)</em></a>, 26 June 2024.</li>
+        <li>Nikkei Asia, <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore"><em>Myanmar Military Shifts Arms Financing to Thai Banks from Singapore</em></a>, 26 June 2024.</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <footer class="dossier-footer">
+    <span>Myanmar Aviation Fuel Supply Chain Audit</span>
+    <span>Profile 4.5 &bull; Verified Through 1 December 2026</span>
+  </footer>
+
+</article>
+</body>
+</html>

@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 5.2: CNOOC Trading (Singapore) Pte. Ltd.</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Profile 5.2 &bull; Group 5: Upstream State Exporters and Commodity Traders</span>
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">CNOOC Trading (Singapore) Pte. Ltd.</h1>
+    <div class="entity-aka">Singapore Trading Subsidiary of China National Offshore Oil Corporation (CNOOC)</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>CNOOC Trading (Singapore) Pte. Ltd. is the Singapore trading subsidiary of China National Offshore Oil Corporation, a state enterprise wholly owned by the Government of the People's Republic of China. In February 2024, the company acted as the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">penultimate seller</a> in an aviation fuel shipment valued at approximately <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">USD 8 million</a> that transited Vietnam's Cai Mep Petroleum Terminal aboard the tanker HUITONG 78 before arriving at Thilawa Port in Yangon, Myanmar. Customs records demonstrate that CNOOC Trading (Singapore) Pte. Ltd. <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">should have known</a> the cargo entered Vietnam solely for onward transit to Myanmar. Separately, a CNOOC terminal in Huizhou, China served as the <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">upstream loading point</a> for an August 2023 aviation fuel shipment delivered along the same corridor. Despite human rights due diligence obligations and the Myanmar military's reliance on imported jet fuel to conduct <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">deadly air strikes</a> against civilians, CNOOC Trading (Singapore) Pte. Ltd. remains unsanctioned by the United States, United Kingdom, European Union, Canada, and Australia as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>CNOOC Trading (Singapore) Pte. Ltd.</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Private company limited by shares, Singapore trading subsidiary of state enterprise China National Offshore Oil Corporation</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Singapore, ACRA UEN 200412252W, LEI 254900EOZVNHATC7W917, incorporated 24 September 2004, paid-up capital SGD 5,000,000, registered at 12 Marina Boulevard #34-02, Marina Bay Financial Centre, Singapore 018982</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Wholly owned subsidiary of China National Offshore Oil Corporation (CNOOC), ultimately owned by the Government of the People's Republic of China through the State-Owned Assets Supervision and Administration Commission of the State Council (SASAC)</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>CNOOC Trading (Singapore) Pte. Ltd. operated as an international commodity trader in the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">transit supply chain</a> that supplied aviation fuel to the Myanmar military junta during 2023 and early 2024. Registered in Singapore for the wholesale marketing and trading of crude oil, petroleum, and chemical products, the company bridged upstream storage in China with Southeast Asian intermediary buyers who routed fuel into junta-controlled infrastructure in Yangon.</p>
+      <p>In February 2024, CNOOC Trading (Singapore) Pte. Ltd. traded aviation fuel originating from the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">BP Hua Dong</a> terminal in Ningbo, China and sold the consignment to a Vietnamese intermediary company. The Vietnamese buyer discharged the cargo into temporary storage at the Cai Mep Petroleum Terminal in Vietnam before reselling and loading it onto the tanker HUITONG 78 for delivery to Thilawa Port in Myanmar on 29 February 2024. The transaction mirrored an immediately preceding <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">January 2024 shipment</a> brokered by Sahara Energy International Pte. Ltd., establishing a recurring pattern in which Singapore commodity traders supplied Vietnamese transit intermediaries despite clear commercial indicators of Myanmar end use.</p>
+      <p>CNOOC group infrastructure also participated directly at the upstream loading stage in an earlier iteration of the same route. In August 2023, a CNOOC terminal in <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Huizhou, China</a> loaded 9.91 kilotonnes of aviation fuel that moved through Cai Mep Petroleum Terminal in Vietnam and reached Thilawa Port aboard HUITONG 78 on 15 August 2023. Following international scrutiny of the Vietnam transit corridor in 2024, Myanmar's military procurement network shifted toward direct <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">shadow fleet</a> tankers from Iran and the United Arab Emirates alongside deceptive <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> schemes, and no subsequent deliveries involving CNOOC Trading (Singapore) Pte. Ltd. have been recorded through 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+      <h3>Shift Away From Vietnam Transit Corridor (2024 to 2026)</h3>
+      <p>Following public scrutiny of the Vietnam transit corridor in 2024, Myanmar's military procurement network shifted toward direct <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">shadow fleet</a> tankers originating in Iran and the United Arab Emirates alongside deceptive <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> operations using misclassified customs declarations. Neither CNOOC Trading (Singapore) Pte. Ltd. nor its parent state enterprise has been linked to subsequent Myanmar aviation fuel deliveries after February 2024 through 1 December 2026.</p>
+
+      <h3>February 2024 Aviation Fuel Shipment via Vietnam</h3>
+      <p>Vietnamese customs records show that in February 2024, CNOOC Trading (Singapore) Pte. Ltd. sold an aviation fuel cargo valued at approximately <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">USD 8 million</a> to an unnamed Vietnamese intermediary company. The consignment originated at the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">BP Hua Dong</a> storage terminal in Ningbo, China, entered temporary storage at the Cai Mep Petroleum Terminal in Vietnam, and was loaded onto the tanker HUITONG 78 (IMO 9646479), arriving at the Shoon Energy Thilawa terminal in Yangon on <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">29 February 2024</a>. Customs documentation confirms that CNOOC Trading (Singapore) Pte. Ltd. <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">should have known</a> the fuel entered Vietnam strictly for onward transit to Myanmar, matching the identical constructive awareness standard applied to Sahara Energy International Pte. Ltd. for the January 2024 shipment. CNOOC Trading (Singapore) Pte. Ltd. <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">failed to respond</a> to written inquiries regarding its due diligence controls.</p>
+
+      <h3>August 2023 Upstream Loading at CNOOC Huizhou Terminal</h3>
+      <p>Trade and maritime records establish that a CNOOC terminal in Huizhou, China served as the upstream loading point for an August 2023 shipment of <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">9.91 kilotonnes</a> of aviation fuel. That cargo moved from Huizhou to the Cai Mep Petroleum Terminal in Vietnam before HUITONG 78 delivered it to Thilawa Port on <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">15 August 2023</a>, demonstrating repeated CNOOC group infrastructure involvement across consecutive iterations of the Vietnam transit supply chain. Parent CNOOC likewise failed to respond to requests for comment regarding its human rights due diligence under the UN Guiding Principles on Business and Human Rights.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>China National Offshore Oil Corporation (CNOOC):</strong> State-owned parent enterprise wholly controlled by the Chinese government via SASAC, which owns CNOOC Trading (Singapore) Pte. Ltd. and operates the <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Huizhou terminal</a> used in the August 2023 shipment.</li>
+        <li><strong>BP Hua Dong Terminal (Ningbo, China):</strong> Upstream storage facility in Ningbo from which the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">February 2024</a> consignment originated prior to CNOOC Trading (Singapore) Pte. Ltd.'s onward sale.</li>
+        <li><strong>CNOOC Terminal Huizhou (Guangdong, China):</strong> Parent group terminal that served as the <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">upstream load point</a> for the 9.91 kilotonne August 2023 shipment to Myanmar.</li>
+        <li><strong>Hai Linh Co. Ltd. (Cai Mep Petroleum Terminal, Vietnam):</strong> Vietnamese terminal operator that received the February 2024 cargo from the Vietnamese buyer and handled <a href="https://www.aph.gov.au/DocumentStore.ashx?id=402712ec-446b-4841-96b3-b8660ce02999&subId=785564">all nine</a> documented Vietnam-transited shipments to Myanmar in 2023 and early 2024.</li>
+        <li><strong>BARAAWE 1 (formerly HUITONG 78, IMO 9646479):</strong> Tanker owned by an affiliate of Chinese state defense enterprise <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">China Aerospace Science</a> and Industry Corp (CASIC) that transported both the August 2023 and February 2024 cargoes from Cai Mep to Thilawa Port.</li>
+        <li><strong>Myan Oil Terminal Company Limited and Myanma Petrochemical Enterprise (MPE):</strong> Joint venture operators of the <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Thilawa aviation fuel</a> terminal in Yangon, operating as Shoon Energy Thilawa Terminal Company Limited in early 2024, where the February 2024 cargo discharged.</li>
+        <li><strong>Sahara Energy International Pte. Ltd.:</strong> Singapore commodity trader that acted as penultimate seller in the immediately preceding <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">January 2024</a> shipment under identical constructive awareness findings.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>CNOOC Trading (Singapore) Pte. Ltd.</strong>
+              <span class="sd">Singapore trading subsidiary of Chinese state enterprise CNOOC and penultimate seller in the February 2024 aviation fuel shipment to Myanmar</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>China National Offshore Oil Corporation (CNOOC)</strong>
+              <span class="sd">Parent Chinese state enterprise listed on the US OFAC Non-SDN CMIC List and operator of the Huizhou loading terminal used in August 2023</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Sahara Energy International Pte. Ltd.</strong>
+              <span class="sd">Singapore commodity trader that acted as penultimate seller in the parallel January 2024 Vietnam-transited shipment to Myanmar</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> CNOOC Trading (Singapore) Pte. Ltd. remains unsanctioned by the United States, United Kingdom, European Union, Canada, and Australia as of 1 December 2026 despite customs evidence establishing that it should have known its February 2024 fuel sale was destined for Myanmar. In the United States, the August 2023 <a href="https://home.treasury.gov/news/press-releases/jy1701">sector determination</a> under Executive Order 14014 authorizes blocking sanctions against any person operating in Myanmar's jet fuel sector without requiring proof of actual knowledge, while UK, EU, Canadian, and Australian frameworks similarly permit asset freezes against entities supplying economic resources to the junta.</p>
+        <p>Existing parent-level US restrictions do not restrict commodity trading by the Singapore subsidiary. Parent China National Offshore Oil Corporation appears on the OFAC Non-SDN Chinese Military-Industrial Complex Companies List, which bars only US securities purchases rather than commercial fuel transactions, while separate China-incorporated affiliate CNOOC International Trading Co., Ltd. was added to the US Department of Defense Section 1260H list in <a href="https://www.federalregister.gov/documents/2025/01/07/2025-00070/notice-of-availability-of-designation-of-chinese-military-companies">January 2025</a> and subsequently removed on <a href="https://media.defense.gov/2026/Jun/08/2003945537/-1/-1/1/ENTITIES-IDENTIFIED-AS-CHINESE-MILITARY-COMPANIES-OPERATING-IN-THE-UNITED-STATES-IN-ACCORDANCE-WITH-SECTION-1260H.PDF">8 June 2026</a>. Diplomatic sensitivities surrounding CNOOC Trading (Singapore) Pte. Ltd.'s Chinese state ownership have deterred Western designations despite clear evidentiary parity with private trader Sahara Energy International Pte. Ltd.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>26 October 2026:</strong> Justice For Myanmar published findings exposing deceptive <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> schemes used to conceal Myanmar aviation fuel imports, calling on Western and regional governments to impose comprehensive aviation fuel bans and sanction supply chain enablers.</li>
+        <li><strong>23 February 2026:</strong> Justice For Myanmar submitted <a href="https://www.aph.gov.au/DocumentStore.ashx?id=402712ec-446b-4841-96b3-b8660ce02999&subId=785564">written evidence</a> to the Australian Parliament detailing the 2023 and 2024 Vietnam transit network and urging coordinated sanctions across the junta's aviation fuel supply chain.</li>
+        <li><strong>25 January 2026:</strong> Amnesty International documented the shift to <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">shadow fleet</a> shipments from Iran and the United Arab Emirates and renewed demands for a global ban on aviation fuel deliveries to Myanmar.</li>
+        <li><strong>8 July 2024:</strong> Amnesty International publicly identified CNOOC Trading (Singapore) Pte. Ltd. as the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">penultimate seller</a> in the February 2024 shipment, concluding it should have known the fuel was for transit to Myanmar, and contacted the company without receiving a response.</li>
+        <li><strong>31 January 2024:</strong> Amnesty International named parent group CNOOC among four companies with engaged due diligence responsibilities regarding the <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Huizhou terminal's</a> role in the August 2023 shipment and sought corporate comment without reply.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Submit joint sanctions referrals to OFAC and allied authorities:</strong> Civil society organizations should file coordinated designation submissions with US OFAC, the UK Office of Trade Sanctions Implementation, the European Union, Canada, and Australia targeting both CNOOC Trading (Singapore) Pte. Ltd. (ACRA UEN 200412252W) and Sahara Energy International Pte. Ltd. under the August 2023 <a href="https://home.treasury.gov/news/press-releases/jy1701">jet fuel determination</a> and parallel sanctions authorities, explicitly distinguishing the Singapore subsidiary from China-incorporated CNOOC affiliates.</li>
+        <li><strong>Enact comprehensive aviation fuel export and transit bans:</strong> Following Canada's export prohibition and <a href="https://thesentry.org/news/the-sentry-calls-for-coordinated-sanctions-and-enforcement-following-a-justice-for-myanmar-investigation-and-reuters-reporting-on-the-juntas-aviation-fuel-network-and-its-ties-to-iran/">civil society calls</a> after the International Court of Justice genocide ruling, the United States, United Kingdom, European Union, and Australia should prohibit all direct and indirect supply, brokering, storage, and maritime transport of aviation fuel to Myanmar.</li>
+        <li><strong>Demand compliance disclosures from Singapore and Beijing:</strong> Governments maintaining Myanmar sanctions programs should raise CNOOC group supply chain involvement bilaterally with Beijing and press Singaporean regulatory authorities to audit end-use due diligence controls maintained by CNOOC Trading (Singapore) Pte. Ltd.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Justice For Myanmar exposes <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> schemes concealing Myanmar's aviation fuel imports in 2024 and 2025, confirming the junta's shift away from the earlier Vietnam transit route.</td>
+          </tr>
+          <tr>
+            <td>8 June 2026</td>
+            <td>The US Department of Defense removes separate affiliate CNOOC International Trading Co., Ltd. from the <a href="https://media.defense.gov/2026/Jun/08/2003945537/-1/-1/1/ENTITIES-IDENTIFIED-AS-CHINESE-MILITARY-COMPANIES-OPERATING-IN-THE-UNITED-STATES-IN-ACCORDANCE-WITH-SECTION-1260H.PDF">Section 1260H</a> Chinese Military Companies list, while CNOOC Trading (Singapore) Pte. Ltd. remains unsanctioned across all five Western jurisdictions.</td>
+          </tr>
+          <tr>
+            <td>25 January 2026</td>
+            <td>Amnesty International confirms that direct <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">shadow fleet</a> deliveries from Iran and the United Arab Emirates superseded the 2023 and early 2024 Vietnam transit corridor, with no new deliveries linked to CNOOC Trading (Singapore) Pte. Ltd.</td>
+          </tr>
+          <tr>
+            <td>7 January 2025</td>
+            <td>The US Department of Defense adds China-incorporated affiliate CNOOC International Trading Co., Ltd. to the <a href="https://www.federalregister.gov/documents/2025/01/07/2025-00070/notice-of-availability-of-designation-of-chinese-military-companies">Section 1260H list</a>, leaving Singapore subsidiary CNOOC Trading (Singapore) Pte. Ltd. unlisted.</td>
+          </tr>
+          <tr>
+            <td>8 July 2024</td>
+            <td>Amnesty International identifies CNOOC Trading (Singapore) Pte. Ltd. as the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">penultimate seller</a> in the February 2024 shipment and concludes it should have known the fuel was destined for Myanmar.</td>
+          </tr>
+          <tr>
+            <td>29 February 2024</td>
+            <td>The tanker HUITONG 78 arrives at Shoon Energy Thilawa terminal in Yangon carrying the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">USD 8 million</a> aviation fuel shipment brokered by CNOOC Trading (Singapore) Pte. Ltd.</td>
+          </tr>
+          <tr>
+            <td>February 2024</td>
+            <td>CNOOC Trading (Singapore) Pte. Ltd. sells aviation fuel sourced from the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">BP Hua Dong</a> terminal in Ningbo, China to a Vietnamese intermediary for transit through Cai Mep Petroleum Terminal to Myanmar.</td>
+          </tr>
+          <tr>
+            <td>31 January 2024</td>
+            <td>Amnesty International names parent group CNOOC as holding due diligence obligations over the <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Huizhou terminal's</a> role in the August 2023 shipment.</td>
+          </tr>
+          <tr>
+            <td>23 August 2023</td>
+            <td>US OFAC issues a <a href="https://home.treasury.gov/news/press-releases/jy1701">sector determination</a> under Executive Order 14014 authorizing sanctions against any person operating in Myanmar's jet fuel sector.</td>
+          </tr>
+          <tr>
+            <td>15 August 2023</td>
+            <td>HUITONG 78 delivers <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">9.91 kilotonnes</a> of aviation fuel loaded upstream at CNOOC's Huizhou terminal in China and transited via Cai Mep Petroleum Terminal to Thilawa Port.</td>
+          </tr>
+          <tr>
+            <td>24 September 2004</td>
+            <td>CNOOC Trading (Singapore) Pte. Ltd. is incorporated in Singapore under ACRA UEN 200412252W as a wholly owned trading subsidiary of China National Offshore Oil Corporation.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>The Sentry, <a href="https://thesentry.org/news/the-sentry-calls-for-coordinated-sanctions-and-enforcement-following-a-justice-for-myanmar-investigation-and-reuters-reporting-on-the-juntas-aviation-fuel-network-and-its-ties-to-iran/"><em>The Sentry calls for coordinated sanctions and enforcement following a Justice For Myanmar investigation and Reuters reporting on the junta's aviation fuel network and its ties to Iran</em></a>, October 2026.</li>
+        <li>Holland &amp; Knight, <a href="https://www.hklaw.com/en/insights/publications/2026/07/department-of-war-updates-section-1260h"><em>Department of War Updates Section 1260H Chinese Military Companies List</em></a>, 28 July 2026.</li>
+        <li>US Department of Defense, <a href="https://media.defense.gov/2026/Jun/08/2003945537/-1/-1/1/ENTITIES-IDENTIFIED-AS-CHINESE-MILITARY-COMPANIES-OPERATING-IN-THE-UNITED-STATES-IN-ACCORDANCE-WITH-SECTION-1260H.PDF"><em>Entities Identified as Chinese Military Companies Operating in the United States in Accordance with Section 1260H</em></a>, 8 June 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.aph.gov.au/DocumentStore.ashx?id=402712ec-446b-4841-96b3-b8660ce02999&subId=785564"><em>Submission to the Australian Parliament Joint Standing Committee on Foreign Affairs, Defence and Trade</em></a>, 23 February 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet fuel used in deadly air strikes flowing in on 'ghost ships' with suspected links to Iran</em></a>, 25 January 2026.</li>
+        <li>US Department of Defense, <a href="https://www.federalregister.gov/documents/2025/01/07/2025-00070/notice-of-availability-of-designation-of-chinese-military-companies"><em>Notice of Availability of Designation of Chinese Military Companies</em></a>, 7 January 2025.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/"><em>Myanmar: 'Reckless' shipments of jet fuel continue as air strikes multiply</em></a>, 8 July 2024.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/"><em>Myanmar: New data suggests military still importing fuel for deadly air strikes despite sanctions</em></a>, 31 January 2024.</li>
+        <li>US Department of the Treasury, <a href="https://home.treasury.gov/news/press-releases/jy1701"><em>Treasury Expands Burma-Related Sanctions and Designates Additional Jet Fuel Suppliers in Burma</em></a>, 23 August 2023.</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <footer class="dossier-footer">
+    <span>Myanmar Aviation Fuel Supply Chain Audit</span>
+    <span>Profile 5.2 &bull; Verified Through 1 December 2026</span>
+  </footer>
+
+</article>
+</body>
+</html>

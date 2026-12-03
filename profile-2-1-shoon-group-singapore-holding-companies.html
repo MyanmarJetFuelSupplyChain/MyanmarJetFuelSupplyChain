@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 2.1: Shoon Group Singapore Holding Companies (PEIA Pte. Ltd., P.E.I. Energy Pte. Ltd., and Shoon Energy Pte. Ltd.)</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Profile 2.1 &bull; Group 2: Front Trading Companies, Brokers and Corporate Holding Shells</span>
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Shoon Group Singapore Holding Companies</h1>
+    <div class="entity-aka">PEIA Pte. Ltd., P.E.I. Energy Pte. Ltd., and Shoon Energy Pte. Ltd.</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Shoon Energy Pte. Ltd., PEIA Pte. Ltd., and P.E.I. Energy Pte. Ltd. are three <a href="https://home.treasury.gov/news/press-releases/jy1701">Singapore holding companies</a> through which Khin Phyu Win structured the Shoon Group's control over Myanmar's aviation fuel infrastructure. Originally established as corporate vehicles for Puma Energy and Asia Sun Aviation, the three companies were consolidated under Khin Phyu Win following Puma Energy's <a href="https://www.amnesty.org/en/latest/news/2023/03/myanmar-new-shipments-of-aviation-fuel-revealed-despite-the-militarys-war-crimes/">December 2022 exit</a> from Myanmar. PEIA Pte. Ltd. held the 49 percent private stake in <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">National Energy Prime</a> Aviation Services Company Limited (NEPAS), Myanmar's licensed aviation fuel importer and airport refueller, before Myanmar registered Prime Aviation Services Company Limited assumed that shareholding. P.E.I. Energy Pte. Ltd. is the <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">beneficial owner</a> of Myan Oil Terminal Company Limited, which operates the Thilawa port terminal where imported aviation fuel is offloaded and stored. Although the United States designated all three entities in <a href="https://home.treasury.gov/news/press-releases/jy1701">August 2023</a> and the United Kingdom designated Shoon Energy Pte. Ltd. in <a href="https://www.gov.uk/government/news/myanmar-armed-forces-day-uk-announces-fresh-sanctions-on-aviation-fuel-and-military-equipment-suppliers">March 2023</a>, Singapore authorities took no targeted enforcement action, leaving PEIA Pte. Ltd. and P.E.I. Energy Pte. Ltd. <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">actively registered</a> in Singapore after Shoon Energy Pte. Ltd. was <a href="https://recordowl.com/company/asia-sun-aviation-pte-ltd">struck off</a> in September 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Entity 1 full name:</th>
+            <td>PEIA Pte. Ltd. (formerly Puma Energy Irrawaddy Aviation Pte. Ltd.)</td>
+          </tr>
+          <tr>
+            <th>Entity type &amp; registration:</th>
+            <td>Private company limited by shares, registered in Singapore (UEN 201432465N, incorporated 30 October 2014, active on corporate registry)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Khin Phyu Win (also known as Kyauk Kyar Shwe and Zhao Jia Shui), beneficial owner and controller.<br>Subsidiary of Shoon Energy Pte. Ltd.</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Sanctioned by the United States in August 2023. Not sanctioned by the United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+          <tr>
+            <th>Entity 2 full name:</th>
+            <td>P.E.I. Energy Pte. Ltd. (formerly Puma Energy Irrawaddy Pte. Ltd., Puma Energy Bengale Gulf Pte. Ltd., and Puma Energy Myanmar Pte. Ltd.)</td>
+          </tr>
+          <tr>
+            <th>Entity type &amp; registration:</th>
+            <td>Private company limited by shares, registered in Singapore (UEN 201220511D, incorporated 17 August 2012, active on corporate registry)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Khin Phyu Win (also known as Kyauk Kyar Shwe and Zhao Jia Shui), beneficial owner and controller.<br>Subsidiary of Shoon Energy Pte. Ltd.</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Sanctioned by the United States in August 2023. Not sanctioned by the United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+          <tr>
+            <th>Entity 3 full name:</th>
+            <td>Shoon Energy Pte. Ltd. (formerly Asia Sun Aviation Pte. Ltd.)</td>
+          </tr>
+          <tr>
+            <th>Entity type &amp; registration:</th>
+            <td>Private company limited by shares, registered in Singapore (UEN 201821798H, incorporated 27 June 2018, struck off on 20 September 2026.<br>Registered address 77 High Street #09-11, High Street Plaza, Singapore)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Khin Phyu Win (also known as Kyauk Kyar Shwe and Zhao Jia Shui), director and shareholder</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Sanctioned by the United Kingdom in March 2023 and the United States in August 2023. Not sanctioned by the European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>The three Singapore companies served as the offshore corporate holding architecture linking the Myanmar military junta's aviation fuel import monopolies to the private conglomerate led by Khin Phyu Win, operating across names including Asia Sun Group, Shoon Group, and Myan Oil. Incorporated in Singapore in October 2014 as Puma Energy Irrawaddy Aviation Pte. Ltd., PEIA Pte. Ltd. functioned as the holding vehicle for the <a href="https://www.amnesty.org/en/latest/news/2022/11/myanmar-amnesty-aviation-fuel/">49 percent stake</a> in National Energy Prime Aviation Services Company Limited (NEPAS), a joint venture in which the junta controlled state enterprise Myanma Petrochemical Enterprise (MPE) holds the remaining 51 percent. NEPAS holds the primary investment commission license to import, store, distribute, and transport aviation fuel across Myanmar, operating storage and refuelling facilities at <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes">eleven airports</a> where military and civilian fuel supplies are commingled.</p>
+      <p>Incorporated in Singapore in August 2012 as Puma Energy Irrawaddy Pte. Ltd., P.E.I. Energy Pte. Ltd. owns <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Myan Oil Terminal</a> Company Limited (formerly Puma Energy Asia Sun Company Limited), which owns and operates Myanmar's only dedicated aviation fuel import terminal and storage tanks at Thilawa port in Yangon. Shoon Energy Pte. Ltd., incorporated in June 2018 as Asia Sun Aviation Pte. Ltd., acted as the parent holding company for both PEIA Pte. Ltd. and P.E.I. Energy Pte. Ltd. Prior to December 2022, Shoon Energy Pte. Ltd. held a <a href="https://www.amnesty.org/en/latest/news/2022/11/myanmar-amnesty-aviation-fuel/">30 percent share</a> in PEIA Pte. Ltd., giving the Asia Sun network an indirect 16 percent stake in NEPAS alongside Puma Energy.</p>
+      <p>Following Puma Energy's <a href="https://www.amnesty.org/en/latest/news/2023/03/myanmar-new-shipments-of-aviation-fuel-revealed-despite-the-militarys-war-crimes/">December 2022 divestment</a>, Shoon Energy Pte. Ltd. acquired Puma Energy's remaining interests in PEIA Pte. Ltd. and P.E.I. Energy Pte. Ltd., consolidating full control of the 49 percent NEPAS stake and the Thilawa terminal under Khin Phyu Win. Ahead of European Union and United Kingdom sanctions in early 2023, the conglomerate renamed Asia Sun Aviation Pte. Ltd. to Shoon Energy Pte. Ltd. and stripped the Puma Energy name from PEIA Pte. Ltd. and P.E.I. Energy Pte. Ltd. As sanctions pressure intensified, the network subsequently restructured its direct shareholding in NEPAS by transferring the 49 percent stake from PEIA Pte. Ltd. to <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Prime Aviation Services</a> Company Limited, a Myanmar company established in October 2022 and solely directed by Khin Phyu Win. Even after Shoon Energy Pte. Ltd. was <a href="https://recordowl.com/company/asia-sun-aviation-pte-ltd">struck off</a> Singapore's corporate registry in September 2026, PEIA Pte. Ltd. and P.E.I. Energy Pte. Ltd. remained active in Singapore while the Thilawa terminal continued receiving <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">imported aviation fuel</a> used in military airstrikes.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>Corporate Registry Status and Shareholding Restructuring (2026)</h3>
+      <p><a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">PEIA Pte. Ltd.</a> and <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">P.E.I. Energy Pte. Ltd.</a> remained registered and active in Singapore as of October 2026 despite United States sanctions imposed in August 2023. Parent holding company Shoon Energy Pte. Ltd. received a First Gazette notice on 4 June 2026 and was officially <a href="https://www.sgpbusiness.com/company/Shoon-Energy-Pte-Ltd">struck off</a> the <a href="https://recordowl.com/company/asia-sun-aviation-pte-ltd">Singapore corporate registry</a> on 20 September 2026.</p>
+      <p>Following international sanctions and public scrutiny, the network restructured its domestic shareholding in National Energy Prime Aviation Services Company Limited (NEPAS). <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Prime Aviation Services</a> Company Limited, incorporated in Myanmar in October 2022 and solely directed by Khin Phyu Win under her alias Kyauk Kyar Shwe, replaced PEIA Pte. Ltd. as the <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">49 percent shareholder</a> in NEPAS.</p>
+
+      <h3>Continued Aviation Fuel Deliveries and Trade Fraud at Thilawa (2024 to 2026)</h3>
+      <p>The Thilawa port aviation fuel terminal operated by Myan Oil Terminal Company Limited, which is owned through P.E.I. Energy Pte. Ltd., has continued to receive large volumes of imported aviation fuel despite Western sanctions. Myanmar imported at least <a href="https://www.courthousenews.com/myanmar-uses-ghost-ships-to-import-aviation-fuel-for-deadly-air-attacks-amnesty-says/">109,604 metric tonnes</a> of aviation fuel in 2025, representing a <a href="https://www.courthousenews.com/myanmar-uses-ghost-ships-to-import-aviation-fuel-for-deadly-air-attacks-amnesty-says/">69 percent increase</a> over 2024 and the highest annual volume since the February 2021 military coup.</p>
+      <p>Between July 2024 and December 2025, at least <a href="https://www.jurist.org/news/2026/01/myanmar-ghost-ships-import-fuel-for-air-attacks-rights-group-says/">nine shipments</a> of aviation fuel were delivered to the Myan Oil terminal in Thilawa using four tankers that disabled their Automatic Identification System (AIS) transponders and broadcast false locations to conceal loadings in Iran and the United Arab Emirates. Two United States sanctioned tankers registered in Guinea, <a href="https://www.irrawaddy.com/news/myanmars-crisis-the-world/iran-linked-ghost-ships-fueling-myanmar-juntas-deadly-air-war-reports.html">Reef and Noble</a>, transported Iranian aviation fuel loaded near Bandar Abbas to the Myan Oil terminal, alongside Chinese flagged tankers Huitong 78 and Yong Sheng 56 (subsequently renamed LS Mercury), which loaded off Fujairah in the United Arab Emirates.</p>
+      <p>Between December 2024 and November 2025, NEPAS used Asia Sun network proxies Dynamic Wave and PP Petroleum to import <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">six cargoes</a> totaling more than <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">843,000 barrels</a> of aviation fuel valued at <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">US$109.5 million</a> by falsely declaring the fuel as high speed diesel.</p>
+
+      <h3>Puma Energy Divestment and Corporate Rebranding (2022 to 2023)</h3>
+      <p>Before December 2022, Puma Energy held its Myanmar aviation fuel assets through Puma Energy Irrawaddy Aviation Pte. Ltd. (now PEIA Pte. Ltd.) and Puma Energy Irrawaddy Pte. Ltd. (now P.E.I. Energy Pte. Ltd.), while Asia Sun Aviation Pte. Ltd. (now Shoon Energy Pte. Ltd.) held a <a href="https://www.amnesty.org/en/latest/news/2022/11/myanmar-amnesty-aviation-fuel/">30 percent share</a> in PEIA Pte. Ltd. Following Puma Energy's December 2022 sale of its Myanmar subsidiary interests to Asia Sun Aviation Pte. Ltd., the conglomerate renamed all three Singapore entities in early 2023 ahead of anticipated United Kingdom and European Union sanctions to obscure their corporate lineage.</p>
+      <p>While Khin Phyu Win transferred nominal ownership and directorship of eleven Myanmar registered Asia Sun Group companies to <a href="https://www.occrp.org/en/news/us-sanctions-individuals-and-companies-linked-to-myanmars-jet-fuel-sector">Zaw Min Tun</a> in April 2022, Khin Phyu Win retained direct ownership and control over all three Singapore holding companies.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Khin Phyu Win:</strong> Also known as Kyauk Kyar Shwe and Zhao Jia Shui, Khin Phyu Win is the beneficial owner and controller of PEIA Pte. Ltd., P.E.I. Energy Pte. Ltd., and Shoon Energy Pte. Ltd., and served as director and shareholder of Shoon Energy Pte. Ltd. prior to its strike off. She retained control of the three Singapore holding companies throughout the 2022 restructuring and is the sole director of Prime Aviation Services Company Limited.</li>
+        <li><strong>National Energy Prime Aviation Services Company Limited (NEPAS):</strong> The joint venture between Myanma Petrochemical Enterprise (51 percent) and private interests controlled by Khin Phyu Win (49 percent) that holds Myanmar's primary license to import, store, and distribute aviation fuel at eleven airports. PEIA Pte. Ltd. previously held the 49 percent private stake before Prime Aviation Services Company Limited assumed that direct shareholding.</li>
+        <li><strong>Myan Oil Terminal Company Limited:</strong> Formerly named Puma Energy Asia Sun Company Limited, this Myanmar company operates the primary aviation fuel import terminal and storage tanks at Thilawa port in Yangon and is owned by <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">P.E.I. Energy</a> Pte. Ltd.</li>
+        <li><strong>Asia Sun Group Company Limited (Shoon Group):</strong> The Myanmar registered parent conglomerate led by Khin Phyu Win that procures and distributes aviation fuel to the Myanmar Air Force through domestic and offshore proxies, including Dynamic Wave, PP Petroleum, Tawan-Oil Trading, and NEC Trading.</li>
+        <li><strong>Puma Energy:</strong> The Geneva based multinational energy company that previously operated the Thilawa terminal and held the 49 percent NEPAS stake through the corporate predecessors of PEIA Pte. Ltd. and P.E.I. Energy Pte. Ltd. before completing the sale of those entities to Shoon Energy Pte. Ltd. in December 2022.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>PEIA Pte. Ltd.</strong>
+              <span class="sd">Formerly Puma Energy Irrawaddy Aviation Pte. Ltd. and former 49 percent shareholder of NEPAS</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>P.E.I. Energy Pte. Ltd.</strong>
+              <span class="sd">Formerly Puma Energy Irrawaddy Pte. Ltd. and beneficial owner of Myan Oil Terminal Company Limited</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Shoon Energy Pte. Ltd.</strong>
+              <span class="sd">Formerly Asia Sun Aviation Pte. Ltd. and parent holding company struck off in Singapore in September 2026</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Khin Phyu Win</strong>
+              <span class="sd">Beneficial owner and controller of all three Singapore entities and sole director of Prime Aviation Services</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Asia Sun Group Company Limited</strong>
+              <span class="sd">Myanmar registered parent conglomerate of the Asia Sun, Shoon, and Myan Oil corporate network</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>The United States designated PEIA Pte. Ltd., P.E.I. Energy Pte. Ltd., Shoon Energy Pte. Ltd., and Khin Phyu Win on <a href="https://home.treasury.gov/news/press-releases/jy1701">23 August 2023</a> pursuant to Executive Order 14014. PEIA Pte. Ltd. and P.E.I. Energy Pte. Ltd. were designated for being owned or controlled by Khin Phyu Win, while Shoon Energy Pte. Ltd. was designated both for operating in the jet fuel sector of the Burmese economy and for being owned or controlled by Khin Phyu Win.</p>
+      <p>The United Kingdom designated Shoon Energy Pte. Ltd. and Khin Phyu Win on <a href="https://search-uk-sanctions-list.service.gov.uk/designations/MYA0066/Entity">27 March 2023</a> under the Myanmar (Sanctions) Regulations 2021 for profiting financially from the supply of aviation fuel used to repress civilians, and added a <a href="https://search-uk-sanctions-list.service.gov.uk/designations/MYA0066/Entity">director disqualification</a> sanction against both on 9 April 2025. Neither PEIA Pte. Ltd. nor P.E.I. Energy Pte. Ltd. appears on the United Kingdom, European Union, Canadian, or Australian sanctions lists as of 1 December 2026.</p>
+      <p>While Canada has not listed any of the three Singapore companies as named entries under the Special Economic Measures (Burma) Regulations, Canada designated <a href="https://www.justiceformyanmar.org/press-releases/coordinated-canadian-uk-and-us-sanctions-target-myanmar-juntas-sources-of-funds-arms-and-jet-fuel">Khin Phyu Win</a> and Myanmar registered Asia Sun Group entities, triggering ownership and control prohibitions alongside Canada's October 2023 ban on aviation fuel exports and shipping insurance to Myanmar. Australia has designated Asia Sun Group Company Limited but has not designated Khin Phyu Win or any of the three Singapore holding companies.</p>
+
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> Only the United States has designated all three Singapore holding companies, leaving PEIA Pte. Ltd. and P.E.I. Energy Pte. Ltd. outside the explicit sanctions lists of the United Kingdom, European Union, Canada, and Australia. Even where Khin Phyu Win is individually designated, the absence of named listings for P.E.I. Energy Pte. Ltd., Myan Oil Terminal Company Limited, and successor shareholder Prime Aviation Services Company Limited weakens automated compliance screening across international banks, shipping registries, and marine insurers. Furthermore, Singapore's lack of domestic sanctions enabled PEIA Pte. Ltd. and P.E.I. Energy Pte. Ltd. to remain active on Singapore's corporate registry years after United States designation.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>November 2026:</strong> Following the International Court of Justice's genocide judgment against Myanmar and the United Kingdom's <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">23 November 2026</a> pledge to introduce aviation fuel legislation, Justice for Myanmar and The Sentry urged the United Kingdom, European Union, United States, Canada, and Australia to enact <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/">comprehensive bans</a> on aviation fuel exports and shipping insurance and to update sanctions across the rebranded Asia Sun, Shoon, and Myan Oil corporate network.</li>
+        <li><strong>26 October 2026:</strong> Justice for Myanmar published leaked commerce ministry records exposing <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">aviation fuel trade fraud</a> valued at US$109.5 million, documenting that PEIA Pte. Ltd. and P.E.I. Energy Pte. Ltd. remained active in Singapore while Prime Aviation Services Company Limited assumed PEIA Pte. Ltd.'s 49 percent stake in NEPAS.</li>
+        <li><strong>9 June 2026:</strong> Ahead of Singapore's 2027 ASEAN chairmanship, Justice for Myanmar urged <a href="https://www.justiceformyanmar.org/press-releases/singapore-must-do-more-to-end-the-myanmar-militarys-atrocities-against-civilians">Singapore authorities</a> to shut down junta linked companies remaining on its corporate registry and stop the flow of aviation fuel and dual use goods to the military.</li>
+        <li><strong>25 January 2026:</strong> Amnesty International documented <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">nine ghost ship</a> aviation fuel deliveries offloaded at the Myan Oil terminal in Thilawa, owned through P.E.I. Energy Pte. Ltd., calling on states and maritime actors to enforce sanctions and block tankers supplying the junta.</li>
+        <li><strong>24 May 2025:</strong> Justice for Myanmar published a regional investigation into <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes">ASEAN companies</a> enabling the junta, highlighting that all three Shoon Group holding companies remained active on Singapore's corporate registry despite Western sanctions.</li>
+        <li><strong>24 August 2023:</strong> Justice for Myanmar welcomed the <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-us-action-to-block-the-myanmar-juntas-access-to-jet-fuel">United States designation</a> of PEIA Pte. Ltd., P.E.I. Energy Pte. Ltd., Shoon Energy Pte. Ltd., and Khin Phyu Win, and called on listed auditor Ernst and Young LLP to sever all ties with PEIA Pte. Ltd. and P.E.I. Energy Pte. Ltd.</li>
+        <li><strong>1 March 2023:</strong> Amnesty International, Global Witness, and Burma Campaign UK exposed the <a href="https://www.amnesty.org/en/latest/news/2023/03/myanmar-new-shipments-of-aviation-fuel-revealed-despite-the-militarys-war-crimes/">December 2022 transfer</a> of Puma Energy's Myanmar assets to Shoon Energy Pte. Ltd. and the early 2023 renaming of the three Singapore holding companies ahead of sanctions.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Synchronize sanctions across all jurisdictions and successor entities:</strong> The United Kingdom, European Union, Canada, and Australia should explicitly designate PEIA Pte. Ltd. and P.E.I. Energy Pte. Ltd., while the European Union and Australia should also designate Khin Phyu Win, Shoon Energy Pte. Ltd., Myan Oil Terminal Company Limited, and successor NEPAS shareholder Prime Aviation Services Company Limited so corporate rebranding and share transfers cannot evade compliance screening.</li>
+        <li><strong>Enact comprehensive bans on aviation fuel supply and maritime services:</strong> The United Kingdom, European Union, United States, and Australia should follow Canada's model and implement the United Kingdom's November 2026 legislative commitment by prohibiting the export, sale, supply, transshipment, and marine insurance of aviation fuel destined for Myanmar, regardless of whether the fuel is misdeclared as high speed diesel.</li>
+        <li><strong>Enforce corporate registry and financial compliance in Singapore:</strong> Singapore's Accounting and Corporate Regulatory Authority, Monetary Authority of Singapore, and Ministry of Finance should investigate PEIA Pte. Ltd. and P.E.I. Energy Pte. Ltd. for facilitating atrocity crimes and sanctions evasion, strike both entities off the corporate registry, and prohibit Singapore financial institutions and professional service providers from servicing entities controlled by Khin Phyu Win.</li>
+        <li><strong>Audit professional service and accounting firm ties:</strong> Ernst and Young LLP and any current corporate secretaries, registered agents, or auditors in Singapore should publicly confirm the termination of all engagements with PEIA Pte. Ltd., P.E.I. Energy Pte. Ltd., and affiliated entities controlled by Khin Phyu Win.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>23 November 2026</td>
+            <td>The United Kingdom announces plans to <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">introduce legislation</a> targeting the export and supply of aviation fuel to Myanmar following the International Court of Justice genocide ruling.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Justice for Myanmar publishes leaked commerce ministry records exposing <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">US$109.5 million</a> in disguised aviation fuel imports and confirming that Prime Aviation Services Company Limited replaced PEIA Pte. Ltd. as the 49 percent shareholder in NEPAS while PEIA Pte. Ltd. and P.E.I. Energy Pte. Ltd. remained active in Singapore.</td>
+          </tr>
+          <tr>
+            <td>20 September 2026</td>
+            <td>Shoon Energy Pte. Ltd. is officially <a href="https://www.sgpbusiness.com/company/Shoon-Energy-Pte-Ltd">struck off</a> Singapore's corporate registry following a June 2026 gazette notice.</td>
+          </tr>
+          <tr>
+            <td>9 June 2026</td>
+            <td>Justice for Myanmar calls on <a href="https://www.justiceformyanmar.org/press-releases/singapore-must-do-more-to-end-the-myanmar-militarys-atrocities-against-civilians">Singapore authorities</a> to shut down active junta linked companies on its corporate registry ahead of Singapore's 2027 ASEAN chairmanship.</td>
+          </tr>
+          <tr>
+            <td>25 January 2026</td>
+            <td>Amnesty International documents <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">nine ghost ship</a> aviation fuel shipments delivered to the Myan Oil terminal in Thilawa, owned through P.E.I. Energy Pte. Ltd.</td>
+          </tr>
+          <tr>
+            <td>9 April 2025</td>
+            <td>The United Kingdom imposes <a href="https://search-uk-sanctions-list.service.gov.uk/designations/MYA0066/Entity">director disqualification</a> sanctions against Shoon Energy Pte. Ltd. and Khin Phyu Win.</td>
+          </tr>
+          <tr>
+            <td>8 July 2024</td>
+            <td>Amnesty International documents <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">continued aviation fuel</a> shipments arriving at the Thilawa terminal as military airstrikes escalate across Myanmar.</td>
+          </tr>
+          <tr>
+            <td>31 January 2024</td>
+            <td>Amnesty International reports that Myanmar <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">continued importing</a> aviation fuel through the Thilawa terminal despite United States and United Kingdom sanctions.</td>
+          </tr>
+          <tr>
+            <td>23 August 2023</td>
+            <td>The United States designates PEIA Pte. Ltd., P.E.I. Energy Pte. Ltd., Shoon Energy Pte. Ltd., and Khin Phyu Win under <a href="https://home.treasury.gov/news/press-releases/jy1701">Executive Order 14014</a> pursuant to a new jet fuel sector determination.</td>
+          </tr>
+          <tr>
+            <td>27 March 2023</td>
+            <td>The United Kingdom designates <a href="https://www.gov.uk/government/news/myanmar-armed-forces-day-uk-announces-fresh-sanctions-on-aviation-fuel-and-military-equipment-suppliers">Shoon Energy Pte. Ltd.</a> and Khin Phyu Win for profiting from the supply of aviation fuel to the Myanmar military.</td>
+          </tr>
+          <tr>
+            <td>1 March 2023</td>
+            <td>Amnesty International, Global Witness, and Burma Campaign UK identify Shoon Energy Pte. Ltd. as the buyer of <a href="https://www.amnesty.org/en/latest/news/2023/03/myanmar-new-shipments-of-aviation-fuel-revealed-despite-the-militarys-war-crimes/">Puma Energy's</a> Myanmar assets and expose the early 2023 rebranding of the three Singapore holding companies.</td>
+          </tr>
+          <tr>
+            <td>December 2022</td>
+            <td>Puma Energy completes the <a href="https://www.amnesty.org/en/latest/news/2023/03/myanmar-new-shipments-of-aviation-fuel-revealed-despite-the-militarys-war-crimes/">sale of its Myanmar</a> subsidiary interests to Asia Sun Aviation Pte. Ltd. (subsequently renamed Shoon Energy Pte. Ltd.), consolidating control of PEIA Pte. Ltd. and P.E.I. Energy Pte. Ltd. under Khin Phyu Win.</td>
+          </tr>
+          <tr>
+            <td>October 2022</td>
+            <td>Prime Aviation Services Company Limited is <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">incorporated in Myanmar</a> under sole director Khin Phyu Win (alias Kyauk Kyar Shwe), later assuming PEIA Pte. Ltd.'s 49 percent stake in NEPAS.</td>
+          </tr>
+          <tr>
+            <td>April 2022</td>
+            <td>Khin Phyu Win transfers nominal ownership of eleven Myanmar registered Asia Sun Group entities to Zaw Min Tun while <a href="https://home.treasury.gov/news/press-releases/jy1701">retaining control</a> of the three Singapore holding companies.</td>
+          </tr>
+          <tr>
+            <td>27 June 2018</td>
+            <td>Asia Sun Aviation Pte. Ltd. (subsequently Shoon Energy Pte. Ltd., UEN 201821798H) is incorporated in Singapore and acquires a 30 percent stake in PEIA Pte. Ltd.</td>
+          </tr>
+          <tr>
+            <td>30 October 2014</td>
+            <td>Puma Energy Irrawaddy Aviation Pte. Ltd. (subsequently PEIA Pte. Ltd., UEN 201432465N) is incorporated in Singapore as Puma Energy's holding vehicle for its 49 percent stake in NEPAS.</td>
+          </tr>
+          <tr>
+            <td>17 August 2012</td>
+            <td>Puma Energy Irrawaddy Pte. Ltd. (subsequently P.E.I. Energy Pte. Ltd., UEN 201220511D) is incorporated in Singapore as the holding company for Puma Energy's Myanmar terminal operations.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li><strong>(The Sentry Nov 2026)</strong> The Sentry, <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/"><em>The Sentry Welcomes UK Action Following ICJ Genocide Judgment, Calls for Stronger Sanctions to Cut Aviation Fuel Supplies to Myanmar Junta</em></a>, 24 November 2026.</li>
+        <li><strong>(UK FCDO Nov 2026)</strong> UK Foreign, Commonwealth &amp; Development Office, <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment"><em>UK leads global action with major new measures against Myanmar military following landmark genocide judgment</em></a>, 23 November 2026.</li>
+        <li><strong>(JFM Oct 2026)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li><strong>(SGPBusiness Sep 2026)</strong> Singapore Corporate Registry Extract (SGPBusiness), <a href="https://www.sgpbusiness.com/company/Shoon-Energy-Pte-Ltd"><em>SHOON ENERGY PTE. LTD. (201821798H)</em></a>, 20 September 2026.</li>
+        <li><strong>(JFM Jun 2026)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/singapore-must-do-more-to-end-the-myanmar-militarys-atrocities-against-civilians"><em>Singapore must do more to end the Myanmar military's atrocities against civilians</em></a>, 9 June 2026.</li>
+        <li><strong>(AI Jan 2026)</strong> Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet fuel used in deadly air strikes flowing in on 'ghost ships' with suspected links to Iran</em></a>, 25 January 2026.</li>
+        <li><strong>(JFM May 2025)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes"><em>Companies in ASEAN fuelling Myanmar junta's international crimes</em></a>, 24 May 2025.</li>
+        <li><strong>(UK FCDO Apr 2025)</strong> UK Foreign, Commonwealth &amp; Development Office, <a href="https://search-uk-sanctions-list.service.gov.uk/designations/MYA0066/Entity"><em>UK Sanctions List: Shoon Energy Pte Limited (MYA0066)</em></a>, 9 April 2025.</li>
+        <li><strong>(AI Jul 2024)</strong> Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/"><em>Myanmar: Reckless shipments of jet fuel continue as air strikes multiply</em></a>, 8 July 2024.</li>
+        <li><strong>(AI Jan 2024)</strong> Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/"><em>Myanmar: New data suggests military still importing fuel for deadly air strikes despite sanctions</em></a>, 31 January 2024.</li>
+        <li><strong>(JFM Nov 2023)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/coordinated-canadian-uk-and-us-sanctions-target-myanmar-juntas-sources-of-funds-arms-and-jet-fuel"><em>Coordinated Canadian, UK and US sanctions target Myanmar junta's sources of funds, arms and jet fuel</em></a>, 3 November 2023.</li>
+        <li><strong>(OCCRP Aug 2023)</strong> Organized Crime and Corruption Reporting Project, <a href="https://www.occrp.org/en/news/us-sanctions-individuals-and-companies-linked-to-myanmars-jet-fuel-sector"><em>US Sanctions Individuals and Companies Linked to Myanmar's Jet Fuel Sector</em></a>, 30 August 2023.</li>
+        <li><strong>(JFM Aug 2023)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-us-action-to-block-the-myanmar-juntas-access-to-jet-fuel"><em>JFM welcomes US action to block the Myanmar junta's access to jet fuel</em></a>, 24 August 2023.</li>
+        <li><strong>(OFAC Aug 2023)</strong> US Department of the Treasury, <a href="https://home.treasury.gov/news/press-releases/jy1701"><em>Treasury Expands Burma-Related Sanctions and Designates Additional Jet Fuel Suppliers in Burma</em></a>, 23 August 2023.</li>
+        <li><strong>(UK FCDO Mar 2023)</strong> UK Foreign, Commonwealth &amp; Development Office, <a href="https://www.gov.uk/government/news/myanmar-armed-forces-day-uk-announces-fresh-sanctions-on-aviation-fuel-and-military-equipment-suppliers"><em>Myanmar Armed Forces Day: UK announces fresh sanctions on aviation fuel and military equipment suppliers</em></a>, 27 March 2023.</li>
+        <li><strong>(AI Mar 2023)</strong> Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2023/03/myanmar-new-shipments-of-aviation-fuel-revealed-despite-the-militarys-war-crimes/"><em>Myanmar: New shipments of aviation fuel revealed despite the military's war crimes</em></a>, 1 March 2023.</li>
+        <li><strong>(AI Nov 2022)</strong> Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2022/11/myanmar-amnesty-aviation-fuel/"><em>Myanmar: Investigation reveals aviation fuel supply chain</em></a>, 3 November 2022.</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <footer class="dossier-footer">
+    <span>Myanmar Aviation Fuel Supply Chain Audit</span>
+    <span>Profile 2.1 &bull; Verified Through 1 December 2026</span>
+  </footer>
+
+</article>
+</body>
+</html>

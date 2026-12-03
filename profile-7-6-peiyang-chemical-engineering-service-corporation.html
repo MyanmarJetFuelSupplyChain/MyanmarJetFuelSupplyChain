@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 7.6: Peiyang Chemical Engineering Service Corporation (PCCS) and Peiyang Chemical Equipment</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Profile 7.6 &bull; Group 7: Domestic Crude-to-Jet Production Chain</span>
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Peiyang Chemical Engineering Service Corporation (PCCS) and Peiyang Chemical Equipment</h1>
+    <div class="entity-aka">Peiyang Chemical Engineering Service Corporation Pte. Ltd. (PCCS) and Peiyang Chemical Equipment Co., Ltd. (PCC)</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Peiyang Chemical Engineering Service Corporation Pte. Ltd. (PCCS) and its Chinese state-affiliated parent company, Peiyang Chemical Equipment Co., Ltd. (PCC), are the primary engineering, equipment, and operations contractors behind the rehabilitation and commissioning of Myanmar's <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports">Thanlyin Refinery</a>. Utilizing modular refining units fabricated in Tianjin, China, and routed through Singapore, the facility enables the Myanmar military junta to produce up to <a href="https://www.irrawaddy.com/news/china-briefing/chinese-jet-fuel-refinery-to-bypass-sanctions-myanmars-blood-timber-flows-to-china-and-more.html">150,000 metric tons</a> of Jet A-1 aviation fuel annually. Phase 1 operations officially launched on <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports">14 October 2026</a>, providing the military with a domestic jet fuel production source that circumvents international import sanctions. Neither PCCS nor PCC is designated by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Peiyang Chemical Engineering Service Corporation Pte. Ltd. (PCCS) and Peiyang Chemical Equipment Co., Ltd. (PCC)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Singapore private limited engineering subsidiary (PCCS) and Chinese state-owned modular chemical and refinery equipment manufacturer (PCC)</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>PCCS: Singapore (UEN 202225262C, registered at Guoco Tower, 1 Wallich Street, Singapore); PCC: Tianjin, China (established 1993)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>PCC is a state-owned enterprise controlled by Tianjin University; PCCS operates as its international engineering and project execution arm</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>PCCS and PCC supply the core engineering design, modular refining hardware, and ongoing operational management enabling domestic aviation fuel production in Myanmar. Under an engineering, procurement, construction, operations, and maintenance (EPC-OM) contract with sanctioned state enterprise Myanma Petrochemical Enterprise (MPE), PCCS rebuilt and commissioned the long-idled Thanlyin No. 1 Oil Refinery near Yangon.</p>
+      <p>Modular distillation and refining components manufactured at PCC's <a href="https://www.peiyangchem.com/about-us/company-profile.html">Tianjin facility</a> were shipped via Singapore to Thilawa Port. On site at Thanlyin, PCCS constructed a 10,000 barrel per day <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Atmospheric Distillation Unit</a> (ADU) alongside a 4,000 barrel per day <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Jet Fuel Refining Unit</a> integrated with a hydrogen generation unit to convert raw kerosene into Jet A-1 aviation fuel.</p>
+      <p>Following the inauguration of Phase 1 on <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports">14 October 2026</a>, the refinery is designed to process 500,000 metric tons of crude oil and yield <a href="https://www.irrawaddy.com/news/china-briefing/chinese-jet-fuel-refinery-to-bypass-sanctions-myanmars-blood-timber-flows-to-china-and-more.html">150,000 metric tons</a> of Jet A-1 annually. PCCS continues to oversee <a href="https://www.pccs.com.sg/opening-ceremony-held-for-the-adu-of-myanmar-s-thanlyin-refinery-phase-i-with-pccs-participation/">operations and maintenance</a> at the site, directly insulating the Myanmar Air Force from international aviation fuel supply disruptions.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+      <h3>Inauguration and Commissioning of Thanlyin Refinery Phase 1 (October 2026)</h3>
+      <p>On <a href="https://www.pccs.com.sg/opening-ceremony-held-for-the-adu-of-myanmar-s-thanlyin-refinery-phase-i-with-pccs-participation/">14 October 2026</a>, junta leader Min Aung Hlaing presided over the opening ceremony for Phase 1 of the Thanlyin Oil Refinery alongside PCCS representative He Zhenyong. PCCS confirmed that its technical team successfully completed startup and commissioning of the 10,000 barrel per day Atmospheric Distillation Unit and the 4,000 barrel per day Jet A-1 production unit. Reporting by <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-moves-toward-jet-fuel-self-sufficiency-with-thanlyin-refinery">Nikkei Asia</a> and <a href="https://www.facebook.com/theirrawaddy/posts/min-aung-hlaing-opens-thanlyin-oil-refinery-with-call-to-conserve-fuel-october-1/1579754030846415/">The Irrawaddy</a> confirmed that Phase 1 carries an annual design capacity of 500,000 metric tons of crude oil and 150,000 metric tons of Jet A-1, with Phase 2 scheduled for 2028 to expand processing to 3 million metric tons per year.</p>
+      <h3>Modular Equipment Fabrication, Shipments, and On-Site Construction (2025 to 2026)</h3>
+      <p>Corporate releases published by <a href="https://www.pccs.com.sg/pccs-myanmar-thanlyin-jet-a1-modular-refinery-project-shipment/">PCCS</a> in October 2025 documented the completion of overseas equipment shipments for the Thanlyin Jet A-1 Modular Refinery Project. Investigations by <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Democratic Voice of Burma</a> and <a href="https://www.crphsupportgroup.no/post/chinese-jet-fuel-refinery-to-bypass-sanctions-myanmar-s-blood-timber-flows-to-china-and-more">CRPH Support Group</a> verified that modular units were manufactured in China by PCC and transshipped through Singapore to Thilawa Port in Yangon. Subcontractors including Anhui Tiankang Group and Tianjin Sainuo Oil and Gas Technology supplied nearly 400 industrial measuring instruments for the distillation and jet fuel units.</p>
+      <h3>Corporate Structure and Singapore Registration</h3>
+      <p>Corporate registry filings in <a href="https://companieshouse.sg/peiyang-chemical-engineering-service-corporation-pte-ltd">Singapore</a> confirm that PCCS was incorporated on 20 July 2022 under UEN 202225262C and relocated its registered headquarters to Guoco Tower in April 2026. Company records published by <a href="https://www.peiyangchem.com/about-us/company-profile.html">Peiyang Chemical Equipment</a> confirm that parent firm PCC was established in 1993 as a state-owned enterprise under Tianjin University, operating a 145,064 square meter manufacturing complex in Tianjin.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Peiyang Chemical Equipment Co., Ltd. (PCC):</strong> Chinese state-owned parent company under Tianjin University that engineered and fabricated the modular distillation and Jet A-1 refining units for Thanlyin.</li>
+        <li><strong>Myanma Petrochemical Enterprise (MPE):</strong> Sanctioned junta state enterprise under the Ministry of Energy that contracted PCCS under an EPC-OM agreement to rebuild and operate the Thanlyin Refinery.</li>
+        <li><strong>Thanlyin Petrochemical Company Limited and Thanlyin Refinery Company Limited:</strong> Local joint venture and operating entities managing the No. 1 Refinery facility in Yangon Region.</li>
+        <li><strong>Thilawa Port Infrastructure:</strong> Deepwater port terminal in Yangon where modular refinery equipment shipped from China via Singapore was offloaded for transport to Thanlyin.</li>
+        <li><strong>Anhui Tiankang Group and Tianjin Sainuo Oil and Gas Technology:</strong> Chinese industrial instrumentation suppliers that provided nearly 400 measuring devices for the Thanlyin refinery units.</li>
+        <li><strong>Tianjin University:</strong> Chinese state academic institution exercising ownership and technical oversight over parent enterprise PCC.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Peiyang Chemical Engineering Service Corporation Pte. Ltd. (PCCS)</strong>
+              <span class="sd">Singapore engineering subsidiary executing the Thanlyin Refinery EPC-OM contract</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Peiyang Chemical Equipment Co., Ltd. (PCC)</strong>
+              <span class="sd">Chinese state-affiliated parent company manufacturing modular distillation and jet fuel units</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Petrochemical Enterprise (MPE)</strong>
+              <span class="sd">Junta state enterprise operating the Thanlyin No. 1 Oil Refinery</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> Neither PCCS nor PCC is designated by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026. Although <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Myanma Petrochemical Enterprise</a> is sanctioned by the US, UK, EU, and Canada, existing sanctions focus primarily on finished aviation fuel imports and storage rather than upstream refining equipment and engineering services.</p>
+        <p>By operating through a Singapore-registered subsidiary to deliver and maintain modular refining units for MPE, PCCS and PCC enable the military junta to produce up to <a href="https://www.irrawaddy.com/news/china-briefing/chinese-jet-fuel-refinery-to-bypass-sanctions-myanmars-blood-timber-flows-to-china-and-more.html">150,000 metric tons</a> of Jet A-1 domestically each year, directly undermining international aviation fuel embargoes.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>24 November 2026:</strong> Following the International Court of Justice genocide ruling, Justice For Myanmar and The Sentry welcomed the United Kingdom's <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">legislative pledge</a> to restrict aviation fuel supplies to Myanmar and urged coordinated international enforcement.</li>
+        <li><strong>26 October 2026:</strong> Justice For Myanmar published findings on junta fuel procurement networks and called on the US, UK, EU, Canada, and Australia to impose <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">targeted sanctions</a> across the entire aviation fuel supply chain.</li>
+        <li><strong>20 October 2026:</strong> Days after the Thanlyin Refinery inauguration, 14 human rights organizations urged the European Union to close <a href="https://www.facebook.com/MizzimaMyanmarNews/posts/european-rights-groups-urge-eu-shut-gas-sanctions-loophole-as-myanmar-junta-r/1562835819222876/">sanctions loopholes</a> permitting foreign firms to support domestic fuel refining for the junta.</li>
+        <li><strong>23 February 2026:</strong> Following Amnesty International's investigation into ongoing airstrikes, Justice For Myanmar demanded <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">expanded sanctions</a> targeting all corporate enablers, technical contractors, and infrastructure sustaining the Myanmar Air Force.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Impose Coordinated Sanctions on PCCS and PCC:</strong> The United States, United Kingdom, European Union, Canada, and Australia should designate Peiyang Chemical Engineering Service Corporation Pte. Ltd. and Peiyang Chemical Equipment Co., Ltd. for providing material and technical support to sanctioned junta entity Myanma Petrochemical Enterprise.</li>
+        <li><strong>Prohibit Refining Equipment and Technical Transfers:</strong> Sanctioning jurisdictions should expand export controls and sectoral bans to prohibit the sale, transfer, financing, insurance, or maintenance of modular refineries, distillation units, and jet fuel processing equipment destined for Myanmar.</li>
+        <li><strong>Enforce Corporate Accountability in Singapore:</strong> Authorities in Singapore should investigate PCCS's operations and corporate filings to prevent entities registered in Singapore from facilitating military aviation fuel production in Myanmar.</li>
+        <li><strong>Restrict Upstream Crude Feedstock and Financial Clearing:</strong> Financial institutions and regulators should block cross-border currency clearing, letters of credit, and payments linked to crude oil feedstock supplies and EPC-OM service contracts for the Thanlyin Refinery.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>24 November 2026</td>
+            <td>United Kingdom announces <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">new measures</a> to restrict aviation fuel supplies to Myanmar following the International Court of Justice genocide judgment.</td>
+          </tr>
+          <tr>
+            <td>20 October 2026</td>
+            <td>Coalition of 14 human rights groups urges the European Union to close <a href="https://www.facebook.com/MizzimaMyanmarNews/posts/european-rights-groups-urge-eu-shut-gas-sanctions-loophole-as-myanmar-junta-r/1562835819222876/">energy loopholes</a> following the startup of domestic jet fuel refining at Thanlyin.</td>
+          </tr>
+          <tr>
+            <td>14 October 2026</td>
+            <td>Junta leader Min Aung Hlaing and PCCS representative He Zhenyong inaugurate <a href="https://www.pccs.com.sg/opening-ceremony-held-for-the-adu-of-myanmar-s-thanlyin-refinery-phase-i-with-pccs-participation/">Phase 1</a> of the Thanlyin Oil Refinery, commissioning its 10,000 bpd ADU and 4,000 bpd Jet A-1 unit.</td>
+          </tr>
+          <tr>
+            <td>1 August 2026</td>
+            <td>Investigative reporting by <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Democratic Voice of Burma</a> exposes PCCS and PCC's EPC-OM contract and modular jet fuel unit construction at Thanlyin.</td>
+          </tr>
+          <tr>
+            <td>April 2026</td>
+            <td>PCCS relocates its registered <a href="https://companieshouse.sg/peiyang-chemical-engineering-service-corporation-pte-ltd">Singapore headquarters</a> to Guoco Tower while advancing on-site construction at Thanlyin.</td>
+          </tr>
+          <tr>
+            <td>October 2025</td>
+            <td>PCCS completes <a href="https://www.pccs.com.sg/pccs-myanmar-thanlyin-jet-a1-modular-refinery-project-shipment/">equipment shipments</a> of modular refining units from China via Singapore to Thilawa Port for the Thanlyin project.</td>
+          </tr>
+          <tr>
+            <td>20 July 2022</td>
+            <td>Peiyang Chemical Engineering Service Corporation Pte. Ltd. (PCCS) is <a href="https://companieshouse.sg/peiyang-chemical-engineering-service-corporation-pte-ltd">incorporated in Singapore</a> under UEN 202225262C to execute overseas refinery projects.</td>
+          </tr>
+          <tr>
+            <td>May 2021</td>
+            <td>Myanmar military regime initiates <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports">Phase 1 redevelopment</a> of the Thanlyin Oil Refinery to achieve domestic fuel self-sufficiency.</td>
+          </tr>
+          <tr>
+            <td>1993</td>
+            <td>Parent enterprise <a href="https://www.peiyangchem.com/about-us/company-profile.html">Peiyang Chemical Equipment Co., Ltd.</a> (PCC) is established in Tianjin, China under Tianjin University.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Government of the United Kingdom, <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment"><em>UK leads global action with major new measures against Myanmar military following landmark genocide judgment</em></a>, 24 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>Mizzima, <a href="https://www.facebook.com/MizzimaMyanmarNews/posts/european-rights-groups-urge-eu-shut-gas-sanctions-loophole-as-myanmar-junta-r/1562835819222876/"><em>European rights groups urge EU to shut gas sanctions loophole as Myanmar junta restarts refinery</em></a>, 20 October 2026.</li>
+        <li>Nikkei Asia, <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-moves-toward-jet-fuel-self-sufficiency-with-thanlyin-refinery"><em>Myanmar moves toward jet fuel self-sufficiency with Thanlyin refinery</em></a>, 15 October 2026.</li>
+        <li>The Irrawaddy, <a href="https://www.facebook.com/theirrawaddy/posts/min-aung-hlaing-opens-thanlyin-oil-refinery-with-call-to-conserve-fuel-october-1/1579754030846415/"><em>Min Aung Hlaing Opens Thanlyin Oil Refinery With Call to Conserve Fuel</em></a>, 15 October 2026.</li>
+        <li>Peiyang Chemical Engineering Service Corporation Pte. Ltd., <a href="https://www.pccs.com.sg/opening-ceremony-held-for-the-adu-of-myanmar-s-thanlyin-refinery-phase-i-with-pccs-participation/"><em>Opening Ceremony Held for the ADU of Myanmar's Thanlyin Refinery Phase I with PCCS Participation</em></a>, 14 October 2026.</li>
+        <li>Nikkei Asia, <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports"><em>Myanmar oil refinery comes back onstream to cut reliance on fuel imports</em></a>, 6 August 2026.</li>
+        <li>Democratic Voice of Burma, <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/"><em>Chinese firms are helping Myanmar's military build a jet fuel refinery, investigation finds</em></a>, 1 August 2026.</li>
+        <li>CRPH Support Group Norway, <a href="https://www.crphsupportgroup.no/post/chinese-jet-fuel-refinery-to-bypass-sanctions-myanmar-s-blood-timber-flows-to-china-and-more"><em>Chinese jet fuel refinery to bypass sanctions, Myanmar's blood timber flows to China, and more</em></a>, 1 August 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice For Myanmar calls for new and coordinated sanctions on junta's aviation fuel supply chain</em></a>, 23 February 2026.</li>
+        <li>Peiyang Chemical Engineering Service Corporation Pte. Ltd., <a href="https://www.pccs.com.sg/pccs-myanmar-thanlyin-jet-a1-modular-refinery-project-shipment/"><em>PCCS Myanmar Thanlyin Jet A-1 Modular Refinery Project Shipment</em></a>, 24 October 2025.</li>
+        <li>Singapore Companies House, <a href="https://companieshouse.sg/peiyang-chemical-engineering-service-corporation-pte-ltd"><em>Peiyang Chemical Engineering Service Corporation Pte. Ltd. Corporate Profile</em></a>, accessed 1 December 2026.</li>
+        <li>Peiyang Chemical Equipment Co., Ltd., <a href="https://www.peiyangchem.com/about-us/company-profile.html"><em>Company Profile</em></a>, accessed 1 December 2026.</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <footer class="dossier-footer">
+    <span>Myanmar Aviation Fuel Supply Chain Audit</span>
+    <span>Profile 7.6 &bull; Verified Through 1 December 2026</span>
+  </footer>
+
+</article>
+</body>
+</html>

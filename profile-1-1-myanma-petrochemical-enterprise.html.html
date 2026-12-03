@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 1.1: Myanma Petrochemical Enterprise (MPE)</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Profile 1.1 &bull; Group 1: Domestic Import, Terminal and Distribution Infrastructure (Myanmar)</span>
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Myanma Petrochemical Enterprise (MPE)</h1>
+    <div class="entity-aka">Successor to Petrochemical Industries Corporation and absorber of Myanma Petroleum Products Enterprise (MPPE) aviation fuel functions</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Myanma Petrochemical Enterprise (MPE) is the military controlled state enterprise at the center of Myanmar's aviation fuel supply chain. MPE holds a <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">51 percent stake</a> in National Energy Prime Aviation Services Company Limited (NEPAS), the licensed importer and distributor of aviation fuel across <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">eleven Myanmar airports</a>, and exercises joint operational control with the Asia Sun network over <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">Thilawa import infrastructure</a>, the offloading point for every imported shipment documented since the February 2021 coup. MPE also operates the Mann Thanbayarkan petrochemical complex in Magway Region, the sole operating domestic refinery when national aviation turbine fuel output <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">rose 174 percent</a> in early 2022, and <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports">restarted Thanlyin refinery</a> in October 2026 to expand domestic jet fuel production. In parallel, MPE participates in junta authorized <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">trade fraud</a> that disguises aviation fuel imports as diesel to sustain deadly military air strikes against civilians. Despite repeated <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">sanctions calls</a> since November 2022, MPE remains unsanctioned across all five major Western jurisdictions as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Myanma Petrochemical Enterprise (MPE), successor to Petrochemical Industries Corporation and absorber of Myanma Petroleum Products Enterprise (MPPE) aviation fuel functions</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>State enterprise, downstream petroleum refining, import, storage, and distribution sector</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Nay Pyi Taw, Myanmar (established 1989 as successor to Petrochemical Industries Corporation)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Controlled by the Myanmar military junta through the Ministry of Energy (formerly Ministry of Electricity and Energy) since 1 February 2021</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>MPE controls Myanmar's aviation fuel supply chain through dual authority over import infrastructure and domestic refining. It holds a <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">51 percent controlling stake</a> in National Energy Prime Aviation Services Company Limited (NEPAS), a joint venture with Prime Aviation Services Company Limited of the Asia Sun network, also known as Myan Oil and Shoon. NEPAS holds Myanmar's aviation fuel import license and manages fuel storage and refueling across <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">eleven airports nationwide</a>. MPE also exercises joint operational control with the Asia Sun network over Myan Oil Terminal at Thilawa port in Yangon, which has received every documented imported aviation fuel cargo since the February 2021 coup. <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">Armed soldiers occupied</a> the terminal on the morning of the coup and remain stationed at the facility. After Puma Energy <a href="https://pumaenergy.com/update-puma-energy-fully-exits-myanmar/">exited Myanmar</a> in December 2022, MPE and the Asia Sun network became the sole controllers of all imported aviation fuel infrastructure in the country, including <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">proxy import arrangements</a> approved by the junta's Foreign Exchange Supervisory Committee to disguise jet fuel cargoes as diesel.</p>
+      <p>MPE also operates Myanmar's domestic refining sector, centered on the Mann Thanbayarkan petrochemical complex in Magway Region and the restarted No. 1 Refinery in Thanlyin. At Mann, MPE refines crude oil extracted by Goldpetrol Joint Operating Company Inc. and transferred via Myanma Oil and Gas Enterprise into petroleum products including <a href="https://energy.gov.mm/head_office/5">aviation turbine fuel</a>, which MPE's own archived ministry records list as a Mann product. Situated adjacent to Magway Air Force Base and the KaPaSa 13 military munitions factory, the Mann facility <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">supplies aviation fuel</a> by road to Myanmar Air Force bases at Meikhtila, Hmawbi, Nay Pyi Taw, Taungoo, and Monywa. Official statistics recorded domestic aviation turbine fuel output at <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">174 percent above</a> the prior year in the first quarter of 2022, while the junta brought a new Thanlyin refinery unit online in <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports">October 2026</a> to boost domestic jet fuel production.</p>
+      <p>MPE is the sole entity in Myanmar's aviation fuel network with operational control over both imported cargoes and domestic production. Every liter of imported aviation fuel entering Myanmar since February 2021 has offloaded at Thilawa terminal infrastructure under joint MPE and Asia Sun operational control, and every liter of domestically refined jet fuel has been processed at facilities operated by MPE. Prior to May 2020, aviation fuel distribution functions were administered under sibling state enterprise Myanma Petroleum Products Enterprise (MPPE) before those functions were consolidated into MPE. Although every major private corporate partner in the same network has been <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">sanctioned</a> by at least one jurisdiction, MPE remains completely undesignated.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>Junta authorized customs trade fraud for aviation fuel imports (December 2024 to November 2025)</h3>
+      <p>Junta Ministry of Commerce and Foreign Exchange Supervisory Committee (FESC) records establish that the military regime <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">falsified customs declarations</a> to conceal aviation fuel imports destined for NEPAS, which is 51 percent owned by MPE. Between December 2024 and November 2025, FESC, chaired by senior junta official Nyo Saw, approved import permits for six aviation fuel shipments totaling more than <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">843,000 barrels</a> valued at <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">USD 109.5 million</a> under the false product description of high speed diesel (HSD). In November 2025, FESC authorized permits in the name of proxy company Dynamic Wave Company Limited on behalf of NEPAS for three cargoes supplied by Thailand registered Tawan-Oil Trading Co., Ltd., totaling <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">527,624 barrels</a> priced at <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">USD 68.49 million</a>. Asia Sun network entity PP Petroleum was similarly deployed as a listed proxy importer to disguise jet fuel shipments routed to Thilawa port storage under MPE and Asia Sun operational control.</p>
+
+      <h3>Ghost ship deliveries to Thilawa infrastructure (July 2024 to December 2025)</h3>
+      <p>Between July 2024 and December 2025, at least <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">nine shipments</a> of aviation fuel offloaded at Myan Oil Terminal at Thilawa port across four tankers: <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">BARAAWE 1</a> (formerly HUITONG 78), which delivered one shipment in July 2024 following earlier deliveries; <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">LS MERCURY</a> (formerly YONG SHENG 56), which delivered one shipment in July 2024; <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">MARIS</a> (formerly REEF and BALTIC HORIZON), which delivered three shipments in 2024 and 2025; and <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">NOBLE</a>, which delivered four shipments in 2025. These deliveries relied on deactivated automatic identification system (AIS) transponders and ship to ship transfers off the United Arab Emirates and Southeast Asia, with suspected links to <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Iranian petroleum exports</a>.</p>
+
+      <h3>Direct aviation fuel deliveries to Myanmar Air Force bases (January to August 2022)</h3>
+      <p>Between January and August 2022, more than <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">17 million liters</a> of aviation fuel offloaded at the Thilawa terminal were delivered directly to ten Myanmar Air Force bases, alongside <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">37.8 million liters</a> delivered to NEPAS managed civilian airports during the same eight month period.</p>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Air base</th>
+            <th>Volume delivered</th>
+            <th>Period</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Taungoo Air Base</td>
+            <td>4,712,672 liters</td>
+            <td>January to August 2022</td>
+          </tr>
+          <tr>
+            <td>Nay Pyi Taw Air Base</td>
+            <td>4,585,992 liters</td>
+            <td>January to August 2022</td>
+          </tr>
+          <tr>
+            <td>Hmawbi Air Base</td>
+            <td>3,247,158 liters</td>
+            <td>January to August 2022</td>
+          </tr>
+          <tr>
+            <td>Meikhtila Air Base (FTB and GTB)</td>
+            <td>2,256,633 liters</td>
+            <td>January to August 2022</td>
+          </tr>
+          <tr>
+            <td>Pathein Air Base</td>
+            <td>1,217,732 liters</td>
+            <td>January to August 2022</td>
+          </tr>
+          <tr>
+            <td>Myeik Air Base</td>
+            <td>392,448 liters</td>
+            <td>January to August 2022</td>
+          </tr>
+          <tr>
+            <td>Nansang Air Base</td>
+            <td>346,054 liters</td>
+            <td>January to August 2022</td>
+          </tr>
+          <tr>
+            <td>Monywa Air Base</td>
+            <td>90,920 liters</td>
+            <td>January to August 2022</td>
+          </tr>
+          <tr>
+            <td>Myitkyina Air Base</td>
+            <td>90,920 liters</td>
+            <td>January to August 2022</td>
+          </tr>
+          <tr>
+            <td>Magway Air Base</td>
+            <td>83,515 liters</td>
+            <td>January to August 2022</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Domestic refining chain and public confirmation of aviation fuel production</h3>
+      <p>Archived official records maintained by the junta controlled energy ministry list the Mann Thanbayarkan petrochemical complex under MPE and explicitly confirm <a href="https://energy.gov.mm/head_office/5">Aviation Turbine Fuel</a> as a facility product, stating an operating capacity of <a href="https://energy.gov.mm/head_office/5">8,500 barrels</a> per day subject to local crude supply. All crude oil extracted by Goldpetrol Joint Operating Company Inc. from the Chauk and Yenangyaung oilfields is transferred by Myanma Oil and Gas Enterprise (MOGE) to MPE for refining at Mann. Satellite nighttime light data records a sustained surge in refinery activity at Mann from February 2021 until mid 2023, consistent with junta statistics recording domestic aviation turbine fuel output <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">174 percent higher</a> in the first quarter of 2022 than a year earlier, reaching <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">2 million gallons</a> in the 2021 to 2022 fiscal period. Following a decline in Mann's nighttime emissions after mid 2023, the junta installed <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Chinese supplied modular</a> refining equipment at the Thanlyin facility and resumed commercial operations on <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports">14 October 2026</a> with a targeted capacity of <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-moves-toward-jet-fuel-self-sufficiency-with-thanlyin-refinery">150,000 metric tons</a> of jet fuel per year. In addition, immediately after the February 2021 coup, MPE organized a separate <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">procurement tender</a> to supply jet fuel directly to the Myanmar Air Force, in which Puma Energy declined to participate.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>National Energy Prime Aviation Services Co. Ltd. (NEPAS):</strong> The joint venture licensed to import, store, and distribute aviation fuel across eleven Myanmar airports, owned <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">51 percent by MPE</a> and 49 percent by Prime Aviation Services Company Limited (sole director Kyauk Kyar Shwe, also known as Khin Phyu Win), which replaced Singapore registered PEIA Pte. Ltd. within the Asia Sun network. NEPAS acts as formal consignee and beneficiary for imported aviation fuel cargoes, including shipments disguised as diesel through proxy importers.</li>
+        <li><strong>Myan Oil Terminal Company Limited (Thilawa Port):</strong> The Yangon port terminal legally owned by P.E.I. Energy Pte. Ltd. (formerly Puma Energy Irrawaddy Pte. Ltd.) of the Asia Sun network and operated under <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">joint operational control</a> with MPE, serving as the offloading point for every documented imported aviation fuel shipment since the February 2021 coup.</li>
+        <li><strong>Asia Sun Group Company Limited (Shoon Group):</strong> The Myanmar military crony conglomerate that co-manages the Thilawa terminal and partners with MPE in NEPAS. Following Puma Energy's exit in December 2022, MPE and Asia Sun Group became the sole joint controllers of all imported aviation fuel infrastructure inside Myanmar. Asia Sun Group is <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-canadian-eu-and-uk-sanctions-on-the-myanmar-junta-and-its-cronies">sanctioned</a> by the United States, United Kingdom, European Union, Canada, and Australia.</li>
+        <li><strong>Dynamic Wave Company Limited and PP Petroleum:</strong> Myanmar proxy companies deployed under <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">junta trade fraud</a> schemes between December 2024 and November 2025 to obtain import permits and file false customs declarations listing aviation fuel as high speed diesel on behalf of MPE's joint venture NEPAS.</li>
+        <li><strong>Tawan-Oil Trading Co., Ltd. (Thailand):</strong> The Thailand registered trader that supplied three shipments of aviation fuel totaling <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">527,624 barrels</a> valued at USD 68.49 million, imported under false diesel declarations by Dynamic Wave on behalf of NEPAS.</li>
+        <li><strong>Foreign Exchange Supervisory Committee (FESC) and Nyo Saw:</strong> The junta authorization body chaired by <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">senior junta official</a> Nyo Saw that approved foreign exchange and import permits for disguised aviation fuel cargoes routed to NEPAS.</li>
+        <li><strong>Mann Thanbayarkan Petrochemical Complex:</strong> The operational MPE refinery in Magway Region located beside Magway Air Force Base and the KaPaSa 13 munitions plant, which refines domestic crude oil into <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">aviation turbine fuel</a> for distribution to Myanmar Air Force bases.</li>
+        <li><strong>Myanma Oil and Gas Enterprise (MOGE):</strong> The junta controlled state enterprise that collects crude oil produced by Goldpetrol Joint Operating Company Inc. and transfers it to MPE for refining at Mann. MOGE is <a href="https://www.justiceformyanmar.org/press-releases/singapore-listed-interra-resources-supplying-myanmar-junta-with-oil-fuelling-war-crimes">sanctioned</a> by the European Union and subject to a US financial directive.</li>
+        <li><strong>Goldpetrol Joint Operating Company Inc.:</strong> The joint venture, owned <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">60 percent by Interra</a> Resources Limited and 40 percent by NORINCO subsidiary North Petroleum International Co. Ltd., that extracts crude oil from the Chauk and Yenangyaung fields and barges it along the Ayeyarwady River to MPE's Mann refinery.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Myanma Petrochemical Enterprise (MPE)</strong>
+              <span class="sd">Profiled state enterprise, not individually designated in any jurisdiction</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>National Energy Prime Aviation Services Co. Ltd. (NEPAS)</strong>
+              <span class="sd">Licensed aviation fuel importer owned 51 percent by MPE, not individually designated</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Asia Sun Group Company Limited (Shoon Group)</strong>
+              <span class="sd">MPE private sector partner in Thilawa terminal and NEPAS network, fully designated</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Shoon Energy Pte. Ltd. (Singapore)</strong>
+              <span class="sd">Formerly Asia Sun Aviation, Singapore corporate arm of Asia Sun network</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>P.E.I. Energy Pte. Ltd. (Singapore)</strong>
+              <span class="sd">Formerly Puma Energy Irrawaddy, owns Myan Oil Terminal under joint operational control with MPE</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Swan Energy Company Limited</strong>
+              <span class="sd">Asia Sun Group proxy used for aviation fuel procurement, sanctioned by UK and Canada</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Oil and Gas Enterprise (MOGE)</strong>
+              <span class="sd">Upstream state partner transferring crude to MPE, subject to EU sanctions and US financial directive</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> MPE remains individually undesignated across the United States, United Kingdom, European Union, Canada, and Australia, even though every major private corporate partner in the same network has been sanctioned by at least one jurisdiction. This omission leaves MPE and its majority owned joint venture NEPAS free to enter import contracts, manage Thilawa storage and distribution operations, and procure cargoes through proxy importers disguised as diesel suppliers.</p>
+        <p><strong>Control Rules and Sectoral Restrictions:</strong> Because both the United Kingdom (21 June 2021) and the European Union (8 November 2022) have designated the State Administration Council (SAC), the <a href="https://www.burmalibrary.org/en/category/sanctions-0">UN Special Rapporteur</a> has concluded that Myanmar state enterprises including MPE should already be treated as sanctioned under UK and EU ownership and control rules, though neither government has issued a public enforcement clarification following the junta's administrative rebrand from the SAC. In Canada, Shoon Energy Pte. Ltd. is covered by ownership and control provisions under the Special Economic Measures (Burma) Regulations due to its affiliation with designated Asia Sun Group, while Canada's October 2023 aviation fuel ban (SOR/2023-228) prohibits aviation fuel exports, supply, and shipping insurance to Myanmar across all entities regardless of individual listing. In the United States, <a href="https://home.treasury.gov/news/press-releases/jy1701">Executive Order 14014</a> as expanded in August 2023 authorizes sanctions against any entity operating in Burma's jet fuel sector without requiring proof of direct military end use, while MOGE is subject to a separate October 2023 US financial services directive rather than full asset blocking.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>24 November 2026:</strong> Following the International Court of Justice ruling holding Myanmar responsible for genocide against the Rohingya, the <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">UK government announces</a> plans to legislate a ban on the export and supply of aviation fuel to Myanmar, while <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment">Justice for Myanmar</a> urges the UK and international partners to close remaining loopholes by sanctioning MPE and NEPAS. No designation of MPE follows as of 1 December 2026.</li>
+        <li><strong>26 October 2026:</strong> Justice for Myanmar exposes <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">junta authorized customs</a> trade fraud concealing aviation fuel imports as diesel for NEPAS and calls on the US, UK, EU, Canada, Australia, and regional governments to urgently sanction MPE, NEPAS, Dynamic Wave, PP Petroleum, Tawan-Oil Trading, and NEC Trading. No designation follows.</li>
+        <li><strong>23 February 2026:</strong> Justice for Myanmar calls on the US, UK, EU, Canada, and Australia to impose <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> on MPE and submits formal evidence to the Australian Parliament detailing MPE's operation of Mann Refinery and joint control of Thilawa import infrastructure. No designation follows.</li>
+        <li><strong>January 2025:</strong> Justice for Myanmar and Finance Uncovered publish a <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">joint investigation</a> linking Goldpetrol crude deliveries to MPE's Mann refinery aviation fuel output, prompting the Singapore Exchange to query Interra Resources, which suspends share trading in February 2025. MPE remains undesignated.</li>
+        <li><strong>26 June 2024:</strong> The UN Special Rapporteur on the situation of human rights in Myanmar publishes <a href="https://www.burmalibrary.org/en/category/sanctions-0">Banking on the Death Trade</a>, naming MPE as co-controller of Myanmar's post Puma import infrastructure and stating that MPE should already be treated as sanctioned under UK and EU control principles by virtue of existing SAC designations. No designation follows.</li>
+        <li><strong>4 April 2024:</strong> The UN Human Rights Council adopts Resolution 55/20 calling on all states to refrain from exporting, selling, or transferring aviation fuel to Myanmar. No designation of MPE follows.</li>
+        <li><strong>23 August 2023:</strong> The US Treasury issues a determination extending <a href="https://home.treasury.gov/news/press-releases/jy1701">Executive Order 14014</a> to Burma's jet fuel sector, creating direct legal authority to sanction any person operating in the sector, while <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-us-action-to-block-the-myanmar-juntas-access-to-jet-fuel">Justice for Myanmar</a> urges MPE's immediate listing. No designation follows.</li>
+        <li><strong>December 2022 and March 2023:</strong> Justice for Myanmar reiterates calls to designate MPE following <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-canadian-sanctions-on-myanmar-military-jet-fuel-supplier-and-arms-brokers">Canadian sanctions</a> in December 2022 and <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-and-us-sanctions-on-the-myanmar-juntas-jet-fuel-supply-chain">UK and US sanctions</a> in March 2023 targeting private aviation fuel suppliers. MPE is excluded from both rounds.</li>
+        <li><strong>November 2022:</strong> Amnesty International and Justice for Myanmar publish <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">Deadly Cargo</a>, identifying MPE as co-controller of the supply chain enabling military war crimes, while <a href="https://www.justiceformyanmar.org/press-releases/jfm-calls-for-a-ban-on-jet-fuel-exports-to-myanmar-and-sanctions-on-myanmar-jet-fuel-companies">Justice for Myanmar</a> urges eight governments to sanction MPE. MPE fails to respond to outreach from the <a href="https://www.business-humanrights.org/en/latest-news/myanma-petrochemical-enterprise-response/">Business and Human Rights</a> Resource Centre.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Impose coordinated targeted sanctions on MPE and NEPAS:</strong> The United States, United Kingdom, European Union, Canada, and Australia should immediately designate MPE and its majority owned joint venture NEPAS, alongside proxy importers Dynamic Wave and PP Petroleum and regional brokers Tawan-Oil Trading and NEC Trading. Under the August 2023 OFAC determination, US authorities require no further proof of military end use to designate entities operating in Myanmar's jet fuel sector.</li>
+        <li><strong>Issue formal UK and EU rulings on state enterprise control rules:</strong> The UK Office of Financial Sanctions Implementation and the European Commission should publish formal guidance confirming that existing designations of the State Administration Council extend under ownership and control rules to MPE and its 51 percent owned subsidiary NEPAS, and ensure the UK's pledged aviation fuel legislation covers marine insurance, brokering, and ship to ship transfers.</li>
+        <li><strong>Enforce customs fraud and maritime due diligence controls:</strong> Regional port authorities, customs agencies, fuel traders, and protection and indemnity insurers should screen high speed diesel exports bound for Myanmar against FESC trade fraud schemes, refuse service to AIS dark vessels linked to Thilawa terminals under MPE operational control, and treat any transaction involving NEPAS or Myan Oil Terminal as direct business with a junta controlled state enterprise.</li>
+        <li><strong>Close domestic crude to jet supply gaps through exchange and corporate accountability:</strong> Singapore Exchange Regulation (SGX RegCo) and relevant jurisdictions should require Interra Resources Limited and joint venture partners in Goldpetrol to halt crude oil transfers to MOGE and MPE's Mann refinery, and prevent international equipment or engineering transfers supporting junta refinery operations at Thanlyin.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>30 November 2026</td>
+            <td>Myanmar military air strikes kill <a href="https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/">over 70 civilians</a> within five days following the ICJ genocide judgment, prompting Amnesty International to reiterate calls to cut off aviation fuel supplies.</td>
+          </tr>
+          <tr>
+            <td>23 to 24 November 2026</td>
+            <td>Following the International Court of Justice ruling holding Myanmar responsible for genocide against the Rohingya, the UK government expels the junta's defence attache, sanctions five military officers, and <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">pledges legislation</a> banning the export and supply of aviation fuel to Myanmar. MPE remains undesignated as of 1 December 2026.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Junta Ministry of Commerce and FESC records expose <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">customs trade fraud</a> disguising more than 843,000 barrels of aviation fuel valued at USD 109.5 million as diesel on behalf of MPE's joint venture NEPAS.</td>
+          </tr>
+          <tr>
+            <td>14 October 2026</td>
+            <td>MPE's No. 1 Refinery in Thanlyin <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports">resumes commercial operations</a> using modular refining equipment supplied by Chinese firms, targeting 150,000 metric tons of annual domestic jet fuel capacity.</td>
+          </tr>
+          <tr>
+            <td>23 February 2026</td>
+            <td>Justice for Myanmar calls for <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> on MPE and submits formal evidence to the Australian Parliament detailing MPE's operation of Mann Refinery and joint control of Thilawa import infrastructure.</td>
+          </tr>
+          <tr>
+            <td>25 January 2026</td>
+            <td>Amnesty International identifies at least <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">nine aviation fuel</a> shipments offloading at Thilawa infrastructure between July 2024 and December 2025 aboard four tankers (BARAAWE 1, LS MERCURY, MARIS, and NOBLE) with suspected links to Iranian fuel exports.</td>
+          </tr>
+          <tr>
+            <td>December 2024 to November 2025</td>
+            <td>The junta's Foreign Exchange Supervisory Committee, chaired by senior junta official Nyo Saw, approves <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">six import permits</a> for aviation fuel disguised as high speed diesel using proxy importers Dynamic Wave and PP Petroleum on behalf of NEPAS.</td>
+          </tr>
+          <tr>
+            <td>January to February 2025</td>
+            <td>Goldpetrol crude deliveries are linked to MPE's Mann refinery <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">aviation fuel production</a>, prompting the Singapore Exchange to query Interra Resources and resulting in a share trading suspension in February 2025.</td>
+          </tr>
+          <tr>
+            <td>26 June 2024</td>
+            <td>The UN Special Rapporteur on Myanmar publishes <a href="https://www.burmalibrary.org/en/category/sanctions-0">Banking on the Death Trade</a>, concluding that MPE should already be treated as sanctioned under UK and EU control rules by virtue of existing SAC designations.</td>
+          </tr>
+          <tr>
+            <td>23 August 2023</td>
+            <td>The US Treasury expands <a href="https://home.treasury.gov/news/press-releases/jy1701">Executive Order 14014</a> to Burma's jet fuel sector, authorizing sanctions against any person operating in the sector. MPE is not designated.</td>
+          </tr>
+          <tr>
+            <td>December 2022</td>
+            <td>Puma Energy <a href="https://pumaenergy.com/update-puma-energy-fully-exits-myanmar/">completes its exit</a> from Myanmar, transferring its Thilawa terminal and NEPAS stakes to Asia Sun network entities and leaving MPE and Asia Sun in sole joint control of all imported aviation fuel infrastructure.</td>
+          </tr>
+          <tr>
+            <td>November 2022</td>
+            <td>Amnesty International and Justice for Myanmar publish <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">Deadly Cargo</a>, exposing MPE's role in supplying more than 17 million liters of aviation fuel to ten Myanmar Air Force bases between January and August 2022.</td>
+          </tr>
+          <tr>
+            <td>1 February 2021</td>
+            <td>The Myanmar military seizes power in a coup and assumes direct control over MPE through the Ministry of Electricity and Energy. Armed soldiers occupy the Thilawa aviation fuel terminal.</td>
+          </tr>
+          <tr>
+            <td>1989</td>
+            <td>Myanma Petrochemical Enterprise is formally established as the successor to Petrochemical Industries Corporation, inheriting state refining operations including the Mann Thanbayarkan complex commissioned in 1982 and the Thanlyin refinery established in 1964.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li><strong>(AI Nov 2026)</strong> Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/"><em>Myanmar: Wave of deadly air strikes a 'wake-up call' on ongoing military violence</em></a>, 30 November 2026.</li>
+        <li><strong>(JFM Nov 2026)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment"><em>JFM welcomes UK pledge for action on aviation fuel following ICJ genocide judgment</em></a>, 24 November 2026.</li>
+        <li><strong>(UK FCDO Nov 2026)</strong> United Kingdom Foreign, Commonwealth and Development Office, <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment"><em>UK leads global action with major new measures against Myanmar military following landmark genocide judgment</em></a>, 23 November 2026.</li>
+        <li><strong>(JFM Oct 2026a)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li><strong>(JFM Oct 2026b)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify"><em>Myanmar junta exposed using trade fraud to conceal aviation fuel imports as airstrikes intensify</em></a>, 26 October 2026.</li>
+        <li><strong>(Nikkei Oct 2026)</strong> Nikkei Asia, <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports"><em>Myanmar oil refinery comes back onstream to cut reliance on fuel imports</em></a>, 16 October 2026.</li>
+        <li><strong>(Nikkei Aug 2026)</strong> Nikkei Asia, <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-moves-toward-jet-fuel-self-sufficiency-with-thanlyin-refinery"><em>Myanmar moves toward jet-fuel self-sufficiency with Thanlyin refinery</em></a>, 6 August 2026.</li>
+        <li><strong>(JFM Feb 2026)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice for Myanmar Calls for New and Coordinated Sanctions on Junta's Aviation Fuel Supply Chain</em></a>, 23 February 2026.</li>
+        <li><strong>(AI Jan 2026)</strong> Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet fuel used in deadly air strikes flowing in on 'ghost ships' with suspected links to Iran</em></a>, 25 January 2026.</li>
+        <li><strong>(DVB Dec 2025)</strong> Democratic Voice of Burma, <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/"><em>Chinese firms are helping Myanmar's military build a jet fuel refinery, investigation finds</em></a>, December 2025.</li>
+        <li><strong>(JFM May 2025)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/54-companies-in-asean-have-provided-myanmar-junta-access-to-revenue-aviation-fuel-and-tech-enabling-atrocities"><em>54 companies in ASEAN have provided Myanmar junta access to revenue, aviation fuel and tech, enabling atrocities</em></a>, 24 May 2025.</li>
+        <li><strong>(JFM Jan 2025)</strong> Justice for Myanmar and Finance Uncovered, <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar"><em>The Singapore-Listed Company Fuelling War Crimes in Myanmar</em></a>, January 2025.</li>
+        <li><strong>(JFM Oct 2024)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-canadian-eu-and-uk-sanctions-on-the-myanmar-junta-and-its-cronies"><em>JFM welcomes Canadian, EU and UK sanctions on the Myanmar junta and its cronies</em></a>, 29 October 2024.</li>
+        <li><strong>(AI Jul 2024)</strong> Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/"><em>Myanmar: Reckless shipments of jet fuel continue as air strikes multiply</em></a>, July 2024.</li>
+        <li><strong>(UNSR Jun 2024)</strong> UN Special Rapporteur on the situation of human rights in Myanmar, <a href="https://www.burmalibrary.org/en/category/sanctions-0"><em>Banking on the Death Trade: How Banks and Governments Enable the Military Junta in Myanmar (A/HRC/56/CRP.7)</em></a>, 26 June 2024.</li>
+        <li><strong>(AI Jan 2024)</strong> Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/"><em>Myanmar: New data suggests military still importing fuel for deadly air strikes despite sanctions</em></a>, January 2024.</li>
+        <li><strong>(OFAC Aug 2023)</strong> US Department of the Treasury, Office of Foreign Assets Control, <a href="https://home.treasury.gov/news/press-releases/jy1701"><em>Treasury Expands Burma-Related Sanctions and Designates Additional Jet Fuel Suppliers in Burma</em></a>, 23 August 2023.</li>
+        <li><strong>(JFM Aug 2023)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-us-action-to-block-the-myanmar-juntas-access-to-jet-fuel"><em>JFM Welcomes US Action to Block the Myanmar Junta's Access to Jet Fuel</em></a>, August 2023.</li>
+        <li><strong>(AI Mar 2023)</strong> Amnesty International, Global Witness, and Burma Campaign UK, <a href="https://www.amnesty.org/en/latest/news/2023/03/myanmar-new-shipments-of-aviation-fuel-revealed-despite-the-militarys-war-crimes/"><em>Myanmar: New shipments of aviation fuel revealed despite the military's war crimes</em></a>, March 2023.</li>
+        <li><strong>(JFM Mar 2023)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-and-us-sanctions-on-the-myanmar-juntas-jet-fuel-supply-chain"><em>JFM Welcomes UK and US Sanctions on the Myanmar Junta's Jet Fuel Supply Chain</em></a>, March 2023.</li>
+        <li><strong>(JFM Dec 2022)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-canadian-sanctions-on-myanmar-military-jet-fuel-supplier-and-arms-brokers"><em>JFM Welcomes Canadian Sanctions on Myanmar Military Jet Fuel Supplier and Arms Brokers</em></a>, December 2022.</li>
+        <li><strong>(BHRRC 2022)</strong> Business and Human Rights Resource Centre, <a href="https://www.business-humanrights.org/en/latest-news/myanma-petrochemical-enterprise-response/"><em>Myanma Petrochemical Enterprise: Company Response</em></a>, November 2022.</li>
+        <li><strong>(AI Nov 2022)</strong> Amnesty International and Justice for Myanmar, <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/"><em>Deadly Cargo: Exposing the Supply Chain that Fuels War Crimes in Myanmar</em></a>, November 2022.</li>
+        <li><strong>(JFM Nov 2022a)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-calls-for-a-ban-on-jet-fuel-exports-to-myanmar-and-sanctions-on-myanmar-jet-fuel-companies"><em>JFM Calls for a Ban on Jet Fuel Exports to Myanmar and Sanctions on Myanmar Jet Fuel Companies</em></a>, November 2022.</li>
+        <li><strong>(JFM Nov 2022b)</strong> Justice for Myanmar, <a href="https://www.justiceformyanmar.org/stories/myanmar-military-jet-fuel-companies-for-targeted-sanctions"><em>Myanmar Military Jet Fuel Companies for Targeted Sanctions</em></a>, November 2022.</li>
+        <li><strong>(MPE website)</strong> Myanma Petrochemical Enterprise (junta controlled), <a href="https://energy.gov.mm/head_office/5"><em>MPE Information</em></a>, Undated (archived).</li>
+        <li><strong>(energy.gov.mm refineries)</strong> Ministry of Electricity and Energy (junta controlled), <a href="https://energy.gov.mm/head_office/3"><em>Refinery Status Overview</em></a>, Undated (archived).</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <footer class="dossier-footer">
+    <span>Myanmar Aviation Fuel Supply Chain Audit</span>
+    <span>Profile 1.1 &bull; Verified Through 1 December 2026</span>
+  </footer>
+
+</article>
+</body>
+</html>

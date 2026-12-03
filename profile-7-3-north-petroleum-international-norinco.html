@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 7.3: North Petroleum International Co. Ltd. and China North Industries Group Corporation Limited (NORINCO)</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Profile 7.3 &bull; Group 7: Domestic Crude-to-Jet Production Chain</span>
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">North Petroleum International Co. Ltd. and China North Industries Group Corporation Limited (NORINCO)</h1>
+    <div class="entity-aka">Includes China ZhenHua Oil Co. Ltd.</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>North Petroleum International Co. Ltd. is a subsidiary of <a href="https://links.sgx.com/FileOpen/Announcement%20-%20Responses%20to%20SGX%20queries%20on%20matters%20pertaining%20to%20Myanmar%20operations.ashx?App=Announcement&FileID=832413">China ZhenHua Oil</a> Co. Ltd., the oil exploration and trading arm of Chinese state-owned arms conglomerate China North Industries Group Corporation Limited (NORINCO). North Petroleum holds a <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">40 percent stake</a> in Goldpetrol Joint Operating Company Inc., which extracts crude oil from the Chauk and Yenangyaung fields in Myanmar's Magway Region. All crude produced by Goldpetrol is sold exclusively to junta-controlled Myanma Oil and Gas Enterprise (MOGE) and refined at the <a href="https://www.financeuncovered.org/stories/singapore-company-suspends-trading-in-its-shares-after-our-investigation-into-its-operations-in-myanmar">Mann Thanbayarkan</a> Petrochemical Complex into aviation fuel and diesel used by the Myanmar military. Following Interra Resources Limited's <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf">June 2026 agreement</a> to sell its 60 percent Goldpetrol stake to Sinopetro Holdings Limited, whose shareholders include North Petroleum's parent company, Goldpetrol's crude extraction operations moved toward <a href="https://myanmar-now.org/en/news/interra-exits-myanmar-oil-project-selling-stake-to-chinese-linked-firm-after-sanctions-pressure/">consolidated Chinese ownership</a>. Alongside this upstream fuel role, NORINCO directly supplies <a href="https://www.business-humanrights.org/en/latest-news/myanmar-new-evidence-reveals-china-state-owned-norincos-ongoing-arms-and-technology-transfers-to-the-junta-according-to-report/">weapons and technology</a> to the Myanmar military and operates copper mines in partnership with military conglomerate Myanma Economic Holdings Limited (MEHL). None of the three entities has been sanctioned under Myanmar-specific authorities by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>North Petroleum International Co. Ltd. (subsidiary of China ZhenHua Oil Co. Ltd. and China North Industries Group Corporation Limited)</td>
+          </tr>
+          <tr>
+            <th>Also known as:</th>
+            <td>North Petrol Operating Inc., ZhenHua Oil, NORINCO, Norinco Group, CNIGC</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>State-owned upstream oil subsidiary and defense industrial conglomerate</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>No. 46, Sanlihe Road, Xicheng District, Beijing 100821, China (NORINCO incorporated 29 June 1999, China ZhenHua Oil established 2003 in Beijing)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Wholly owned by the Government of the People's Republic of China through China North Industries Group Corporation Limited and China ZhenHua Oil Co. Ltd.</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>North Petroleum International Co. Ltd. serves as an upstream crude oil co-owner in Myanmar's domestic aviation fuel production chain through its <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">40 percent interest</a> in Goldpetrol Joint Operating Company Inc. Operating under Improved Petroleum Recovery Contracts with Myanma Oil and Gas Enterprise (MOGE), Goldpetrol extracts crude oil from the onshore Chauk and Yenangyaung oil fields in central Myanmar. Under mandatory contractual terms, all crude oil produced at both fields is delivered exclusively to junta-controlled MOGE, which transfers the feedstock to Myanma Petrochemical Enterprise (MPE) for processing at the <a href="https://www.financeuncovered.org/stories/singapore-company-suspends-trading-in-its-shares-after-our-investigation-into-its-operations-in-myanmar">Mann Thanbayarkan</a> Petrochemical Complex into aviation turbine fuel and diesel that power military aircraft and ground vehicles.</p>
+      <p>China ZhenHua Oil Co. Ltd., the oil exploration, production, and international trading arm of China North Industries Group Corporation Limited (NORINCO), acquired the <a href="https://links.sgx.com/FileOpen/Announcement%20-%20Responses%20to%20SGX%20queries%20on%20matters%20pertaining%20to%20Myanmar%20operations.ashx?App=Announcement&FileID=832413">40 percent stake</a> in 2010 and holds it through North Petroleum International. Through this corporate chain, Chinese state-owned defense conglomerate NORINCO holds a direct financial and operational stake in the domestic crude oil supply feeding Myanmar's state refineries. On <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf">22 June 2026</a>, majority partner Interra Resources Limited agreed to sell its 60 percent interest in Goldpetrol to Sinopetro Holdings Limited, a consortium whose three shareholders include North Petroleum International's <a href="https://myanmar-now.org/en/news/interra-exits-myanmar-oil-project-selling-stake-to-chinese-linked-firm-after-sanctions-pressure/">parent company</a>, deepening Chinese state-linked control over Myanmar's domestic crude-to-jet supply.</p>
+      <p>In addition to its upstream fuel holdings, NORINCO operates as a major direct <a href="https://www.business-humanrights.org/en/latest-news/myanmar-new-evidence-reveals-china-state-owned-norincos-ongoing-arms-and-technology-transfers-to-the-junta-according-to-report/">weapons supplier</a> to the Myanmar military and partners with junta conglomerate Myanma Economic Holdings Limited (MEHL) in Myanmar's copper mining sector. North Petroleum International also held a major direct shareholding in Singapore-listed Interra Resources until at least <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">September 2023</a>, linking NORINCO's oil subsidiary across both joint venture partners in the Chauk and Yenangyaung concessions.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>Consolidation of Chinese State Control Over Goldpetrol (2026)</h3>
+      <p>On <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf">22 June 2026</a>, Interra Resources Limited executed a Conditional Sale and Purchase Agreement to sell its 60 percent stake in Goldpetrol Joint Operating Company Inc. to Sinopetro Holdings Limited for USD 7.75 million. Sinopetro Holdings Limited is owned by three shareholder entities, Widepath Holdings Limited (which holds 100 percent of North Petrol Operating Inc.), BST Petroleum Technology Limited, and Universal Energy Services Co., Ltd., linking the buyer directly to North Petroleum International Co. Ltd.'s <a href="https://myanmar-now.org/en/news/interra-exits-myanmar-oil-project-selling-stake-to-chinese-linked-firm-after-sanctions-pressure/">parent company</a>, China ZhenHua Oil Co. Ltd. Because North Petroleum International already holds the remaining <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">40 percent interest</a> in Goldpetrol, the transaction places the Chauk and Yenangyaung oil extraction operations under consolidated Chinese state-linked ownership upon completion.</p>
+
+      <h3>Ongoing Weapons and Military Technology Transfers by NORINCO (2025)</h3>
+      <p>Human rights documentation published in <a href="https://www.business-humanrights.org/en/latest-news/myanmar-new-evidence-reveals-china-state-owned-norincos-ongoing-arms-and-technology-transfers-to-the-junta-according-to-report/">July 2025</a> established that China North Industries Group Corporation Limited (NORINCO) and its subsidiaries continued transferring weapons, ordnance, and military technology directly to the Myanmar military after the February 2021 coup. NORINCO's dual commercial presence across direct armaments supply and upstream crude oil extraction links a single Chinese state-owned defense conglomerate to both the aircraft munitions and the domestic aviation fuel sustaining junta airstrikes.</p>
+
+      <h3>Post-Coup Crude Deliveries to MOGE and Mann Thanbayarkan Refining (2021 to 2025)</h3>
+      <p>Corporate filings and trade records confirm that Goldpetrol resumed and maintained extraction operations at the Chauk and Yenangyaung fields in Magway Region under Improved Petroleum Recovery Contracts signed in April 2017 and running through April 2028. Between January 2021 and the end of 2023, Goldpetrol delivered more than <a href="https://english.dvb.no/singapore-listed-company-defends-its-role-in-myanmar-oil-deal/">2.3 million barrels</a> of crude oil valued at over <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">USD 150 million</a> to junta-controlled Myanma Oil and Gas Enterprise (MOGE). Goldpetrol output accounted for roughly <a href="https://www.financeuncovered.org/stories/singapore-company-suspends-trading-in-its-shares-after-our-investigation-into-its-operations-in-myanmar">40 percent</a> of Myanmar's domestic crude oil production in 2022, and MOGE transfers that crude to Myanma Petrochemical Enterprise (MPE) for refining at the Mann Thanbayarkan Petrochemical Complex into aviation turbine fuel and diesel.</p>
+
+      <h3>Corporate Ownership Chain and Prior Interra Shareholding</h3>
+      <p>In a <a href="https://links.sgx.com/FileOpen/Announcement%20-%20Responses%20to%20SGX%20queries%20on%20matters%20pertaining%20to%20Myanmar%20operations.ashx?App=Announcement&FileID=832413">6 February 2025</a> disclosure to the Singapore Exchange, Interra Resources confirmed that North Petroleum International Co. Ltd., also referenced in corporate filings as North Petrol Operating Inc., is a wholly owned subsidiary of China ZhenHua Oil Co. Ltd., which is owned by NORINCO. China ZhenHua Oil acquired the 40 percent Goldpetrol stake in 2010 from an unrelated French company. Shareholder records further show that North Petroleum International held a major direct equity stake in Interra Resources on the Singapore Exchange until at least <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">September 2023</a>.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Goldpetrol Joint Operating Company Inc. and Interra Resources Limited:</strong> North Petroleum International Co. Ltd. owns <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">40 percent</a> of Goldpetrol, which operates the Chauk and Yenangyaung oil fields alongside 60 percent partner Interra Resources Limited. Following Interra's <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf">22 June 2026</a> agreement to sell its 60 percent interest to Sinopetro Holdings Limited, North Petroleum International's parent company participates in acquiring Interra's outgoing stake.</li>
+        <li><strong>Myanma Oil and Gas Enterprise (MOGE):</strong> As 40 percent co-owner of Goldpetrol, North Petroleum International is party to the Improved Petroleum Recovery Contracts requiring all extracted crude oil to be sold exclusively to <a href="https://english.dvb.no/singapore-listed-company-defends-its-role-in-myanmar-oil-deal/">MOGE</a>, generating over USD 150 million in post-coup crude transfers through 2023.</li>
+        <li><strong>Mann Thanbayarkan Petrochemical Complex and Myanma Petrochemical Enterprise (MPE):</strong> Crude oil delivered by Goldpetrol to MOGE is transferred to state-owned MPE for refining at the <a href="https://www.financeuncovered.org/stories/singapore-company-suspends-trading-in-its-shares-after-our-investigation-into-its-operations-in-myanmar">Mann Thanbayarkan</a> refinery in Magway Region, producing aviation fuel and diesel distributed to Myanmar military installations.</li>
+        <li><strong>Myanma Economic Holdings Limited (MEHL):</strong> NORINCO operates major copper mining ventures in Myanmar through subsidiary Wanbao Mining in partnership with <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">MEHL</a>, the Myanmar military's primary economic conglomerate, which is sanctioned by the United States, United Kingdom, European Union, Canada, and Australia.</li>
+        <li><strong>Yang Peilin and Heilongjiang United Oil and Chemicals Co. Ltd. (HUOC):</strong> Chinese commodity trader Yang Peilin, who held a <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">5.7 percent stake</a> in Interra Resources in January 2025, chairs HUOC, a crude trading firm that signed a strategic cooperation agreement with China ZhenHua Oil Co. Ltd. in 2015 to 2016.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>North Petroleum International Co. Ltd.</strong>
+              <span class="sd">Holds 40 percent interest in Goldpetrol Joint Operating Company Inc. and operates as a subsidiary of China ZhenHua Oil Co. Ltd.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>China ZhenHua Oil Co. Ltd.</strong>
+              <span class="sd">Oil exploration and trading subsidiary of NORINCO and direct parent of North Petroleum International Co. Ltd.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>China North Industries Group Corporation Limited (NORINCO)</strong>
+              <span class="sd">Chinese state-owned defense conglomerate and ultimate parent of North Petroleum International via China ZhenHua Oil</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Oil and Gas Enterprise (MOGE)</strong>
+              <span class="sd">State oil enterprise receiving all Goldpetrol crude output under Improved Petroleum Recovery Contracts</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Economic Holdings Limited (MEHL)</strong>
+              <span class="sd">Myanmar military conglomerate partnering with NORINCO subsidiary Wanbao Mining in domestic copper extraction</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> None of the three Chinese state-owned entities controlling the 40 percent Goldpetrol stake has been designated under Myanmar-specific sanctions by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026. While the United States placed NORINCO on the Department of Defense <a href="https://www.defense.gov/News/Releases/Release/Article/3661985/dod-releases-list-of-peoples-republic-of-china-prc-military-companies-in-accord/">Section 1260H</a> list on 3 June 2021, added <a href="https://www.war.gov/News/Releases/Release/Article/4460613/">North Petroleum International</a> Company Limited directly to the Section 1260H list on 8 June 2026, and placed NORINCO on the OFAC <a href="https://ofac.treasury.gov/consolidated-sanctions-list/non-sdn-chinese-military-industrial-complex-companies-list-ns-cmic-list">NS-CMIC list</a> effective 2 August 2021 under Executive Order 13959 as amended by Executive Order 14032, those capital markets and defense procurement restrictions prohibit US persons only from trading publicly listed securities and do not block assets or apply to Myanmar operations. Japan likewise lists NORINCO on its Ministry of Economy, Trade and Industry End User List, which restricts dual-use exports rather than upstream oil operations.</p>
+        <p>This gap leaves Goldpetrol's crude extraction and delivery chain to junta-controlled MOGE and the Mann Thanbayarkan aviation fuel refinery entirely outside targeted Burma sanctions. Although the United States determined on <a href="https://home.treasury.gov/news/press-releases/jy1702">23 August 2023</a> that Myanmar's jet fuel sector is subject to designation under <a href="https://ofac.treasury.gov/sanctions-programs-and-country-information/burma">Executive Order 14014</a> and issued Directive 1 prohibiting US financial services to MOGE effective 15 December 2023, neither NORINCO, China ZhenHua Oil, nor North Petroleum International has been designated. As Interra Resources exits its 60 percent Goldpetrol stake to <a href="https://myanmar-now.org/en/news/interra-exits-myanmar-oil-project-selling-stake-to-chinese-linked-firm-after-sanctions-pressure/">Sinopetro Holdings Limited</a>, full control of Myanmar's largest onshore crude source shifts to undesignated Chinese state-linked entities.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>3 July 2026:</strong> Investigative media and civil society documented that Interra Resources' June 2026 sale of its 60 percent Goldpetrol stake to <a href="https://myanmar-now.org/en/news/interra-exits-myanmar-oil-project-selling-stake-to-chinese-linked-firm-after-sanctions-pressure/">Sinopetro Holdings Limited</a> transfers majority ownership to a consortium linked to North Petroleum International's parent company, warning that domestic oil extraction remains tied to junta fuel production.</li>
+        <li><strong>12 February 2025:</strong> Justice For Myanmar published a formal <a href="https://www.justiceformyanmar.org/press-releases/jfm-replies-to-interra-resources-response-to-sgx-queries-about-report-into-companys-complicity-in-war-crimes">rebuttal</a> to Interra Resources' Singapore Exchange disclosure, underscoring NORINCO's ultimate ownership of North Petroleum International and calling for accountability over Goldpetrol's crude deliveries to MOGE.</li>
+        <li><strong>29 January 2025:</strong> Justice For Myanmar and Finance Uncovered published an <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">investigation</a> exposing China ZhenHua Oil Co. Ltd. and NORINCO as the parent entities behind North Petroleum International's 40 percent Goldpetrol stake and detailing NORINCO's parallel weapons transfers to the Myanmar military. NORINCO did not respond to questions prior to publication.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Designate North Petroleum International, China ZhenHua Oil, and NORINCO Under Myanmar Sanctions:</strong> The United States, United Kingdom, European Union, Canada, and Australia should impose targeted sanctions on North Petroleum International Co. Ltd., China ZhenHua Oil Co. Ltd., and China North Industries Group Corporation Limited under Myanmar sanctions authorities, including <a href="https://ofac.treasury.gov/sanctions-programs-and-country-information/burma">Executive Order 14014</a> and its 23 August 2023 jet fuel sector determination, based on their direct co-ownership of Goldpetrol's crude-to-aviation-fuel supply chain and NORINCO's weapons transfers.</li>
+        <li><strong>Screen and Sanction Sinopetro Holdings Limited and Its Shareholders:</strong> Sanctions authorities and financial institutions should investigate the beneficial ownership of <a href="https://myanmar-now.org/en/news/interra-exits-myanmar-oil-project-selling-stake-to-chinese-linked-firm-after-sanctions-pressure/">Sinopetro Holdings Limited</a> following its June 2026 agreement to acquire Interra Resources' 60 percent stake in Goldpetrol, ensuring that consolidated ownership of the Chauk and Yenangyaung oil fields does not evade sanctions scrutiny.</li>
+        <li><strong>Raise NORINCO's Dual Military and Fuel Role in Bilateral Diplomacy:</strong> Governments engaging the People's Republic of China on Myanmar should confront Beijing over NORINCO's simultaneous supply of <a href="https://www.business-humanrights.org/en/latest-news/myanmar-new-evidence-reveals-china-state-owned-norincos-ongoing-arms-and-technology-transfers-to-the-junta-according-to-report/">weapons and technology</a> and upstream crude oil to the Myanmar military, pressing for an immediate halt to state-owned enterprise transfers that sustain unlawful airstrikes.</li>
+        <li><strong>Enforce Enhanced Due Diligence Across Global Energy and Commodity Counterparties:</strong> International commodity traders, banks, and port operators transacting with China ZhenHua Oil Co. Ltd. or North Petroleum International Co. Ltd. should conduct heightened human rights due diligence under the United Nations Guiding Principles on Business and Human Rights and sever commercial ties linked to Myanmar's military fuel supply chain.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1 December 2026</td>
+            <td>North Petroleum International Co. Ltd., China ZhenHua Oil Co. Ltd., and NORINCO remain free of Myanmar-specific sanctions by the United States, United Kingdom, European Union, Canada, and Australia, while NORINCO and North Petroleum International remain listed on the US Department of Defense <a href="https://www.war.gov/News/Releases/Release/Article/4460613/">Section 1260H</a> list, alongside NORINCO's listings on the OFAC <a href="https://ofac.treasury.gov/consolidated-sanctions-list/non-sdn-chinese-military-industrial-complex-companies-list-ns-cmic-list">NS-CMIC list</a> and Japan's METI End User List.</td>
+          </tr>
+          <tr>
+            <td>3 July 2026</td>
+            <td>Investigative reporting confirms that <a href="https://myanmar-now.org/en/news/interra-exits-myanmar-oil-project-selling-stake-to-chinese-linked-firm-after-sanctions-pressure/">Sinopetro Holdings Limited</a>, the buyer of Interra Resources Limited's 60 percent Goldpetrol stake, is owned by three shareholders including North Petroleum International Co. Ltd.'s parent company, consolidating Chinese state-linked control over the Chauk and Yenangyaung oil fields.</td>
+          </tr>
+          <tr>
+            <td>22 June 2026</td>
+            <td>Interra Resources Limited enters into a <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf">Conditional Sale and Purchase Agreement</a> to sell its 60 percent stake in Goldpetrol Joint Operating Company Inc. to Sinopetro Holdings Limited for USD 7.75 million.</td>
+          </tr>
+          <tr>
+            <td>8 June 2026</td>
+            <td>The US Department of Defense adds <a href="https://www.war.gov/News/Releases/Release/Article/4460613/">North Petroleum International</a> Company Limited directly to its Section 1260H list of Chinese military companies under parent conglomerate NORINCO.</td>
+          </tr>
+          <tr>
+            <td>July 2025</td>
+            <td>Human rights reporting documents ongoing <a href="https://www.business-humanrights.org/en/latest-news/myanmar-new-evidence-reveals-china-state-owned-norincos-ongoing-arms-and-technology-transfers-to-the-junta-according-to-report/">weapons transfers</a> and military technology deliveries from NORINCO and its subsidiary to the Myanmar junta.</td>
+          </tr>
+          <tr>
+            <td>12 February 2025</td>
+            <td>Justice For Myanmar publishes a formal <a href="https://www.justiceformyanmar.org/press-releases/jfm-replies-to-interra-resources-response-to-sgx-queries-about-report-into-companys-complicity-in-war-crimes">rebuttal</a> to Interra Resources' Singapore Exchange filing, highlighting NORINCO's ownership chain behind North Petroleum International and Goldpetrol's crude deliveries to MOGE.</td>
+          </tr>
+          <tr>
+            <td>6 February 2025</td>
+            <td>Interra Resources suspends share trading on the Singapore Exchange and files <a href="https://links.sgx.com/FileOpen/Announcement%20-%20Responses%20to%20SGX%20queries%20on%20matters%20pertaining%20to%20Myanmar%20operations.ashx?App=Announcement&FileID=832413">written responses</a> confirming that North Petroleum International is a wholly owned subsidiary of China ZhenHua Oil Co. Ltd. and ultimately owned by NORINCO.</td>
+          </tr>
+          <tr>
+            <td>29 January 2025</td>
+            <td>Justice For Myanmar and Finance Uncovered publish an <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">investigation</a> identifying China ZhenHua Oil Co. Ltd. and NORINCO as the ultimate parents of North Petroleum International's 40 percent Goldpetrol stake and detailing NORINCO's dual role as Myanmar arms supplier.</td>
+          </tr>
+          <tr>
+            <td>September 2023</td>
+            <td>Shareholder records confirm North Petroleum International Co. Ltd. held a <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">major shareholding</a> in Singapore-listed Interra Resources Limited through at least this date.</td>
+          </tr>
+          <tr>
+            <td>2 August 2021</td>
+            <td>US OFAC places NORINCO on the <a href="https://ofac.treasury.gov/consolidated-sanctions-list/non-sdn-chinese-military-industrial-complex-companies-list-ns-cmic-list">NS-CMIC list</a> under Executive Order 13959 as amended by Executive Order 14032, prohibiting US persons from purchasing or selling NORINCO's publicly traded securities.</td>
+          </tr>
+          <tr>
+            <td>3 June 2021</td>
+            <td>The US Department of Defense lists NORINCO on its <a href="https://www.defense.gov/News/Releases/Release/Article/3661985/dod-releases-list-of-peoples-republic-of-china-prc-military-companies-in-accord/">Section 1260H</a> list of Chinese military companies operating in the United States.</td>
+          </tr>
+          <tr>
+            <td>1 February 2021</td>
+            <td>Following the Myanmar military coup, Goldpetrol resumes and maintains crude oil extraction at Chauk and Yenangyaung and sells all output to junta-controlled MOGE, generating over <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">USD 150 million</a> in oil sales from more than 2.3 million barrels through the end of 2023.</td>
+          </tr>
+          <tr>
+            <td>April 2017</td>
+            <td>Goldpetrol and MOGE execute renewed Improved Petroleum Recovery Contracts governing the Chauk and Yenangyaung oil fields through <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">April 2028</a>.</td>
+          </tr>
+          <tr>
+            <td>2010</td>
+            <td>China ZhenHua Oil Co. Ltd. acquires North Petroleum International Co. Ltd. and its <a href="https://links.sgx.com/FileOpen/Announcement%20-%20Responses%20to%20SGX%20queries%20on%20matters%20pertaining%20to%20Myanmar%20operations.ashx?App=Announcement&FileID=832413">40 percent interest</a> in Goldpetrol Joint Operating Company Inc. from an unrelated French company.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>U.S. Department of the Treasury Office of Foreign Assets Control, <a href="https://ofac.treasury.gov/sanctions-programs-and-country-information/burma"><em>Burma-Related Sanctions</em></a>, 9 October 2026.</li>
+        <li>U.S. Department of the Treasury Office of Foreign Assets Control, <a href="https://ofac.treasury.gov/consolidated-sanctions-list/non-sdn-chinese-military-industrial-complex-companies-list-ns-cmic-list"><em>Non-SDN Chinese Military-Industrial Complex Companies List (NS-CMIC List)</em></a>, 2026.</li>
+        <li>Myanmar Now, <a href="https://myanmar-now.org/en/news/interra-exits-myanmar-oil-project-selling-stake-to-chinese-linked-firm-after-sanctions-pressure/"><em>Interra Exits Myanmar Oil Project, Selling Stake to Chinese-Linked Firm After Sanctions Pressure</em></a>, 3 July 2026.</li>
+        <li>Interra Resources Limited, <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf"><em>Entry into Conditional Sale and Purchase Agreement for the Proposed Disposal of Goldwater Investment Indonesia</em></a>, 22 June 2026.</li>
+        <li>U.S. Department of Defense, <a href="https://www.war.gov/News/Releases/Release/Article/4460613/"><em>DOD Releases List of People's Republic of China (PRC) Military Companies in Accordance With Section 1260H</em></a>, 8 June 2026.</li>
+        <li>Business &amp; Human Rights Resource Centre, <a href="https://www.business-humanrights.org/en/latest-news/myanmar-new-evidence-reveals-china-state-owned-norincos-ongoing-arms-and-technology-transfers-to-the-junta-according-to-report/"><em>Myanmar: New Evidence Reveals China State-Owned NORINCO's Ongoing Arms and Technology Transfers to the Junta</em></a>, 25 July 2025.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-replies-to-interra-resources-response-to-sgx-queries-about-report-into-companys-complicity-in-war-crimes"><em>JFM Replies to Interra Resources' Response to SGX Queries About Report into Company's Complicity in War Crimes</em></a>, 12 February 2025.</li>
+        <li>Democratic Voice of Burma, <a href="https://english.dvb.no/singapore-listed-company-defends-its-role-in-myanmar-oil-deal/"><em>Singapore-Listed Company Defends Its Role in Myanmar Oil Deal</em></a>, 7 February 2025.</li>
+        <li>Interra Resources Limited, <a href="https://links.sgx.com/FileOpen/Announcement%20-%20Responses%20to%20SGX%20queries%20on%20matters%20pertaining%20to%20Myanmar%20operations.ashx?App=Announcement&FileID=832413"><em>Responses to SGX Queries on Matters Pertaining to Myanmar Operations</em></a>, 6 February 2025.</li>
+        <li>Finance Uncovered, <a href="https://www.financeuncovered.org/stories/singapore-company-suspends-trading-in-its-shares-after-our-investigation-into-its-operations-in-myanmar"><em>Singapore Company Suspends Trading in Its Shares After Our Investigation into Its Operations in Myanmar</em></a>, 6 February 2025.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar"><em>The Singapore-Listed Company Fuelling War Crimes in Myanmar</em></a>, 29 January 2025.</li>
+        <li>U.S. Department of Defense, <a href="https://www.defense.gov/News/Releases/Release/Article/3661985/dod-releases-list-of-peoples-republic-of-china-prc-military-companies-in-accord/"><em>DOD Releases List of People's Republic of China (PRC) Military Companies in Accordance With Section 1260H</em></a>, 31 January 2024.</li>
+        <li>U.S. Department of the Treasury, <a href="https://home.treasury.gov/news/press-releases/jy1702"><em>Treasury Sanctions Regime Officials and Military-Affiliated Cronies in Burma</em></a>, 23 August 2023.</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <footer class="dossier-footer">
+    <span>Myanmar Aviation Fuel Supply Chain Audit</span>
+    <span>Profile 7.3 &bull; Verified Through 1 December 2026</span>
+  </footer>
+
+</article>
+</body>
+</html>

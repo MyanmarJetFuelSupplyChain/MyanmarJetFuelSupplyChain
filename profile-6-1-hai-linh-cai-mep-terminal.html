@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 6.1: Hai Linh Co. Ltd. and Cai Mep Terminal (Vietnam)</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Profile 6.1 &bull; Group 6: Transit Hubs, Storage Terminals and Offshore Anchorages</span>
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Hai Linh Co. Ltd. and Cai Mep Terminal (Vietnam)</h1>
+    <div class="entity-aka">Cai Mep Petroleum Terminal Operator and Aviation Fuel Trader</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Controlled by Le Van Tam, Vietnam registered petroleum wholesaler Hai Linh Co. Ltd. operates the <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Cai Mep Petroleum</a> Terminal near Ho Chi Minh City. Between April 2023 and February 2024, the terminal served as the transshipment hub for all <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">nine documented shipments</a> of aviation fuel delivered to Myanmar's military junta, while Hai Linh also sold jet fuel directly to Myanmar connected buyers. Although Hai Linh signed an agreement in April 2026 to divest its remaining stake in the separate Cai Mep LNG Terminal to US owned <a href="https://agplng.com/wp-content/uploads/2026/04/CMLNG-Press-Release-Acquisition-21-Apr-2026FL-3.pdf">AG&amp;P LNG</a>, it retains full ownership of the Cai Mep Petroleum Terminal. Despite formal sanctions calls by civil society in February and <a href="https://www.justiceformyanmar.org/press-releases/vietnam-is-deepening-its-complicity-in-the-myanmar-juntas-international-crimes">September 2026</a>, Hai Linh Co. Ltd. and Le Van Tam remain unsanctioned across all five Western jurisdictions as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Hai Linh Company Limited (Hai Linh Co. Ltd.)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Private limited liability company</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Vietnam, Enterprise Tax Code 2600261303, registered at Ha Giap Residential Group, Thanh Mieu Ward, Phu Tho Province, Vietnam</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Le Van Tam (Chairman, General Director, Legal Representative, and 85.9% shareholder) and Nguyen Thi Hai (14.1% shareholder)</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>Hai Linh Co. Ltd. functioned as the indispensable transit hub and commercial intermediary for Myanmar's international aviation fuel supply chain from April 2023 through February 2024. Every documented aviation fuel shipment entering Myanmar during that period loaded at Hai Linh's Cai Mep Petroleum Terminal before discharge at Yangon's <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Thilawa Port</a> aboard the tankers YIDA 8 and HUITONG 78. Routing cargoes originating in Malaysia, China, and Singapore through Vietnam created a <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">deliberate transit layer</a> that obscured Myanmar as the final destination for upstream traders. Beyond terminal storage, Hai Linh sold <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">jet fuel directly</a> to Myanmar connected purchasers. Although junta fuel networks shifted toward offshore ship to ship transfers in 2024 and 2025, Hai Linh remains a major licensed petroleum wholesaler in Vietnam following its April 2026 LNG terminal <a href="https://agplng.com/wp-content/uploads/2026/04/CMLNG-Press-Release-Acquisition-21-Apr-2026FL-3.pdf">divestment agreement</a> and retains full capacity to resume transit operations.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>Supply Chain Shift and Facility Status Through 2026</h3>
+      <p>No aviation fuel shipments to Myanmar transited the Cai Mep Petroleum Terminal after February 2024, as the junta supply network shifted toward direct loading and ship to ship transfers at <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Fujairah offshore anchorage</a> in the United Arab Emirates. Hai Linh Co. Ltd. continues to operate the Cai Mep Petroleum Terminal as a licensed domestic petroleum wholesaler in Vietnam. In a separate transaction on 21 April 2026, <a href="https://agplng.com/wp-content/uploads/2026/04/CMLNG-Press-Release-Acquisition-21-Apr-2026FL-3.pdf">AG&amp;P LNG</a>, a subsidiary of US company Nebula Energy, agreed to acquire Hai Linh's remaining 51% stake in the adjacent Cai Mep LNG Terminal for <a href="https://www.gem.wiki/Cai_Mep_LNG_Terminal">100% ownership</a>, subject to regulatory approvals.</p>
+
+      <h3>US Sanctions Sector Applicability</h3>
+      <p>Operating as both a transit terminal and direct jet fuel trader for Myanmar brings Hai Linh Co. Ltd. directly under the August 2023 <a href="https://home.treasury.gov/news/press-releases/jy1701">OFAC sector determination</a> issued pursuant to Executive Order 14014. That determination authorizes US sanctions against any foreign individual or entity operating in the <a href="https://www.justiceformyanmar.org/press-releases/54-companies-in-asean-have-provided-myanmar-junta-access-to-revenue-aviation-fuel-and-tech-enabling-atrocities">jet fuel sector</a> of the Burmese economy without requiring proof of direct military end use.</p>
+
+      <h3>2024 Transshipment Operations</h3>
+      <p>Two documented aviation fuel deliveries to Myanmar in early 2024 loaded at Hai Linh's Cai Mep Petroleum Terminal aboard the tanker HUITONG 78, with each cargo valued at approximately <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">USD 8 million</a>. On 29 February 2024, a shipment arrived at Thilawa Port after originating at the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">BP Hua Dong</a> terminal in Ningbo, China, with CNOOC Trading Singapore Pte. Ltd. acting as the penultimate seller prior to transit through Vietnam. Earlier, on 14 January 2024, a shipment arrived at Thilawa after departing the Vopak Singapore Banyan Terminal, with <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Sahara Energy</a> International Pte. Ltd. serving as the penultimate seller before unloading at Hai Linh's facility.</p>
+
+      <h3>2023 Transshipment Operations</h3>
+      <p>Between April and December 2023, <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">seven shipments</a> totaling 67.62 kilotonnes of aviation fuel loaded at Hai Linh's Cai Mep Petroleum Terminal before delivery to Yangon. The first cargo departed in April 2023 aboard <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">YIDA 8</a> carrying 12.81 kilotonnes. Six subsequent deliveries moved aboard <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">HUITONG 78</a> across May (10.00 kilotonnes and 9.99 kilotonnes), June (5.01 kilotonnes), July (10.09 kilotonnes), August (9.91 kilotonnes), and December 2023 (9.81 kilotonnes). Satellite imagery captured a tanker matching HUITONG 78 berthed at both Hai Linh's Cai Mep terminal and the <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Thilawa terminal</a> in Myanmar.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>BARAAWE 1 (formerly HUITONG 78, IMO 9646479):</strong> The oil tanker that transported <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">eight shipments</a> of aviation fuel via Hai Linh's Cai Mep Petroleum Terminal to Thilawa in 2023 and early 2024. Owned by an affiliate of Chinese state defense conglomerate China Aerospace Science and Industry Corp, the vessel was later renamed BARAAWE 1.</li>
+        <li><strong>YIDA 8 (IMO 9936941):</strong> The products tanker owned by Rong Yi Da Shipping Ltd., sailing under the Liberian flag at the time, that transported the initial <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">April 2023</a> cargo of 12.81 kilotonnes through Hai Linh's Cai Mep terminal to Yangon.</li>
+        <li><strong>Myan Oil Terminal Company Limited:</strong> The Yangon destination terminal at Thilawa Port where all nine Hai Linh transshipped cargoes discharged. Operated during 2023 and early 2024 as <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Shoon Energy</a> Thilawa Terminal Company Limited in partnership with state owned Myanma Petrochemical Enterprise.</li>
+        <li><strong>CNOOC Trading (Singapore) Pte. Ltd.:</strong> The Singapore trading arm of Chinese state oil company China National Offshore Oil Corporation, which acted as the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">penultimate seller</a> prior to Vietnamese transit for the February 2024 shipment.</li>
+        <li><strong>Sahara Energy International Pte. Ltd.:</strong> The Singapore branch of global commodity trader Sahara Energy, which served as the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">penultimate seller</a> before fuel entered Hai Linh's Cai Mep terminal for the January 2024 shipment.</li>
+        <li><strong>BB Energy (Asia) Pte. Ltd.:</strong> The Singapore subsidiary of Dubai based energy trader BB Energy, which acted as the <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">penultimate seller</a> for at least three of the seven 2023 aviation fuel shipments routed through Hai Linh's terminal.</li>
+        <li><strong>Upstream Storage Terminals (Malaysia, Singapore, and China):</strong> Four regional storage facilities supplied cargoes routed to Hai Linh's Cai Mep terminal, comprising Malaysia's <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Pengerang Independent</a> Terminals (April and May 2023), Singapore's Vopak Banyan Terminal (January 2024), China's <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">BP Hua Dong</a> terminal in Ningbo (February 2024), and China's CNOOC terminal in Huizhou (August 2023).</li>
+        <li><strong>AG&amp;P LNG and Nebula Energy:</strong> Singapore based AG&amp;P LNG, a subsidiary of US headquartered Nebula Energy, acquired a 49% stake in Hai Linh's separate <a href="https://www.gem.wiki/Cai_Mep_LNG_Terminal">Cai Mep LNG</a> Terminal in March 2024 and formed the Vietfirst Gas joint venture. On 21 April 2026, AG&amp;P LNG signed an agreement to acquire Hai Linh's remaining <a href="https://agplng.com/wp-content/uploads/2026/04/CMLNG-Press-Release-Acquisition-21-Apr-2026FL-3.pdf">51% shareholding</a> to assume 100% ownership of the LNG facility, severing direct joint ownership of the terminal upon regulatory closing.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Hai Linh Co. Ltd.</strong>
+              <span class="sd">Vietnam petroleum wholesaler and Cai Mep Petroleum Terminal operator</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Le Van Tam</strong>
+              <span class="sd">Chairman, General Director, and 85.9% majority shareholder of Hai Linh Co. Ltd.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>BARAAWE 1 (formerly HUITONG 78)</strong>
+              <span class="sd">Primary tanker carrying eight Hai Linh transshipped jet fuel cargoes</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myan Oil Terminal Company Limited</strong>
+              <span class="sd">Thilawa Port destination terminal operated under Shoon Energy during 2023 and 2024</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> Hai Linh Co. Ltd. operated as the exclusive transit hub for every documented international aviation fuel shipment to Myanmar between April 2023 and February 2024, yet no government in the United States, United Kingdom, European Union, Canada, or Australia has designated Hai Linh or its majority owner Le Van Tam as of 1 December 2026. While Myan Oil Terminal Company Limited is also unlisted by name, its joint venture partners Asia Sun Group and Myanma Petrochemical Enterprise are already sanctioned across multiple jurisdictions, leaving Hai Linh's complete omission from all five sanctions lists an acute enforcement gap. The August 2023 <a href="https://home.treasury.gov/news/press-releases/jy1701">OFAC sector determination</a> under Executive Order 14014 provides clear legal authority for US designation without requiring proof of direct military end use, while UK, EU, Canadian, and Australian frameworks similarly cover entities making economic resources available to Myanmar security forces. Furthermore, AG&amp;P LNG's April 2026 agreement to buy out Hai Linh's remaining 51% interest in the <a href="https://agplng.com/wp-content/uploads/2026/04/CMLNG-Press-Release-Acquisition-21-Apr-2026FL-3.pdf">Cai Mep LNG Terminal</a> removes a direct US corporate joint venture nexus once closed, underscoring the urgency of direct sanctions to deter Hai Linh from resuming aviation fuel transshipments.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>3 September 2026:</strong> Justice For Myanmar issues a <a href="https://www.justiceformyanmar.org/press-releases/vietnam-is-deepening-its-complicity-in-the-myanmar-juntas-international-crimes">renewed call</a> urging Australia, Canada, the European Union, the United Kingdom, and the United States to impose targeted sanctions on Hai Linh Co. Ltd. and other Vietnamese entities enabling the Myanmar junta.</li>
+        <li><strong>23 February 2026:</strong> Justice For Myanmar publishes an explicit <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">multi jurisdictional call</a> naming Hai Linh Co. Ltd. for operating the Cai Mep Petroleum Terminal transshipment hub and urging coordinated sanctions across all five allied jurisdictions, with Hai Linh failing to respond to <a href="https://www.business-humanrights.org/en/latest-news/myanmar-justice-for-myanmar-calls-for-coordinated-sanctions-on-vessels-and-companies-allegedly-linked-to-aviation-fuel-supply-to-the-junta-incl-cos-non-responses/">human rights outreach</a>.</li>
+        <li><strong>24 May 2025:</strong> Justice For Myanmar documents Hai Linh's role across <a href="https://www.justiceformyanmar.org/press-releases/54-companies-in-asean-have-provided-myanmar-junta-access-to-revenue-aviation-fuel-and-tech-enabling-atrocities">nine shipments</a> and concludes that its activities fall directly within the scope of the August 2023 US OFAC jet fuel sector determination.</li>
+        <li><strong>8 July 2024:</strong> Amnesty International confirms both early 2024 shipments transited Cai Mep, while The Sentry and Justice For Myanmar issue a <a href="https://thesentry.org/2024/07/08/80583/us-should-enforce-jet-fuel-sanctions-on-myanmar/">joint statement</a> urging US Treasury enforcement against Hai Linh Co. Ltd. under Executive Order 14014.</li>
+        <li><strong>4 April 2024:</strong> The UN Human Rights Council adopts <a href="https://www.amnesty.org/en/latest/news/2024/04/un-human-rights-council-resolution-on-myanmar-takes-crucial-stand-against-deadly-jet-fuel-supply-chain/">Resolution 55/20</a> by consensus calling on member states to refrain from transferring aviation fuel to Myanmar where military use is suspected, with Vietnam holding a Council seat and raising no objection.</li>
+        <li><strong>31 January 2024:</strong> Amnesty International publicly identifies <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Hai Linh Co. Ltd.</a> and the Cai Mep Petroleum Terminal for the first time and calls on Vietnamese authorities to prevent port infrastructure from facilitating human rights violations.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Designate Hai Linh Co. Ltd. and Le Van Tam across all five jurisdictions:</strong> The United States, United Kingdom, European Union, Canada, and Australia should impose targeted sanctions on Hai Linh Co. Ltd. and controlling shareholder Le Van Tam for facilitating nine aviation fuel shipments to Myanmar, utilizing existing authority under the August 2023 <a href="https://home.treasury.gov/news/press-releases/jy1701">OFAC sector determination</a> and parallel allied sanctions regimes.</li>
+        <li><strong>Press the Vietnamese government to enforce UN Human Rights Council commitments:</strong> Allied governments and UN mechanisms should engage Vietnam's Ministry of Industry and Trade, Ministry of Transport, and customs authorities to investigate Hai Linh's transshipment and trading activities in accordance with <a href="https://www.amnesty.org/en/latest/news/2024/04/un-human-rights-council-resolution-on-myanmar-takes-crucial-stand-against-deadly-jet-fuel-supply-chain/">Resolution 55/20</a> and share relevant customs records with sanctioning authorities.</li>
+        <li><strong>Require human rights due diligence from AG&amp;P LNG and Nebula Energy during buyout closing:</strong> US headquartered Nebula Energy and its subsidiary AG&amp;P LNG should publicly disclose human rights due diligence conducted on Hai Linh Co. Ltd. and ensure that completion of the <a href="https://www.gem.wiki/Cai_Mep_LNG_Terminal">Cai Mep LNG Terminal</a> buyout and operation of the Vietfirst Gas joint venture do not provide capital or commercial cover for Hai Linh's petroleum business.</li>
+        <li><strong>Monitor Cai Mep Petroleum Terminal against supply chain reactivation:</strong> Maritime intelligence analysts and port authorities should continuously monitor vessel calls and customs filings at Cai Mep Petroleum Terminal to ensure Hai Linh does not resume serving as a fallback transit hub as sanctions pressure increases on Iran linked shadow fleet tankers such as <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">MARIS and NOBLE</a>.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>3 September 2026</td>
+            <td>Justice For Myanmar issues a <a href="https://www.justiceformyanmar.org/press-releases/vietnam-is-deepening-its-complicity-in-the-myanmar-juntas-international-crimes">renewed call</a> urging Australia, Canada, the European Union, the United Kingdom, and the United States to designate Hai Linh Co. Ltd. and other Vietnamese entities enabling the Myanmar military junta.</td>
+          </tr>
+          <tr>
+            <td>21 April 2026</td>
+            <td>Singapore based AG&amp;P LNG, a subsidiary of US headquartered Nebula Energy, signs an <a href="https://agplng.com/wp-content/uploads/2026/04/CMLNG-Press-Release-Acquisition-21-Apr-2026FL-3.pdf">acquisition agreement</a> to buy Hai Linh Co. Ltd.'s remaining 51% stake in Cai Mep LNG Terminal Company for 100% ownership, subject to regulatory approvals.</td>
+          </tr>
+          <tr>
+            <td>23 February 2026</td>
+            <td>Justice For Myanmar publishes its first explicit <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">sanctions call</a> naming Hai Linh Co. Ltd., urging the European Union, United Kingdom, Canada, United States, and Australia to designate the company alongside shadow fleet vessels and Myanma Petrochemical Enterprise.</td>
+          </tr>
+          <tr>
+            <td>27 January 2026</td>
+            <td>Amnesty International documents that Myanmar's 2025 aviation fuel imports shifted to direct <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Iran linked</a> ghost ships loading off the United Arab Emirates, with no confirmed transshipments through Hai Linh's Cai Mep Petroleum Terminal during 2025.</td>
+          </tr>
+          <tr>
+            <td>25 May 2025</td>
+            <td>Hai Linh and AG&amp;P LNG's separate <a href="https://www.gem.wiki/Cai_Mep_LNG_Terminal">Cai Mep LNG</a> Terminal receives its first commissioning cargo aboard the tanker Blue Dragon 1 from Russia's Sakhalin 2 project.</td>
+          </tr>
+          <tr>
+            <td>24 May 2025</td>
+            <td>Justice For Myanmar confirms Hai Linh's role across <a href="https://www.justiceformyanmar.org/press-releases/54-companies-in-asean-have-provided-myanmar-junta-access-to-revenue-aviation-fuel-and-tech-enabling-atrocities">nine shipments</a> and notes that its activities fall squarely within the August 2023 US OFAC jet fuel sector determination.</td>
+          </tr>
+          <tr>
+            <td>8 July 2024</td>
+            <td>Amnesty International confirms that both early 2024 aviation fuel shipments to Myanmar loaded at Hai Linh's <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Cai Mep terminal</a>, while The Sentry and Justice For Myanmar issue a <a href="https://thesentry.org/2024/07/08/80583/us-should-enforce-jet-fuel-sanctions-on-myanmar/">joint statement</a> urging US Treasury enforcement against Hai Linh.</td>
+          </tr>
+          <tr>
+            <td>May 2024</td>
+            <td>AG&amp;P LNG and Hai Linh commence <a href="https://www.gem.wiki/Cai_Mep_LNG_Terminal">terminal commissioning</a> at the separate Cai Mep LNG Terminal in Ba Ria Vung Tau Province.</td>
+          </tr>
+          <tr>
+            <td>4 April 2024</td>
+            <td>The UN Human Rights Council adopts <a href="https://www.amnesty.org/en/latest/news/2024/04/un-human-rights-council-resolution-on-myanmar-takes-crucial-stand-against-deadly-jet-fuel-supply-chain/">Resolution 55/20</a> by consensus calling on states to halt jet fuel transfers to Myanmar where military use is suspected, with Vietnam holding a Council seat and raising no objection.</td>
+          </tr>
+          <tr>
+            <td>7 March 2024</td>
+            <td>AG&amp;P LNG acquires a <a href="https://www.gem.wiki/Cai_Mep_LNG_Terminal">49% stake</a> in Hai Linh's Cai Mep LNG Terminal and establishes the Vietfirst Gas downstream joint venture with Hai Linh.</td>
+          </tr>
+          <tr>
+            <td>29 February 2024</td>
+            <td>The tanker HUITONG 78 delivers the second 2024 aviation fuel cargo (valued at approximately <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">USD 8 million</a>) to Thilawa Port after loading at Hai Linh's Cai Mep Petroleum Terminal, following departure from BP Hua Dong terminal in Ningbo with CNOOC Trading Singapore as penultimate seller.</td>
+          </tr>
+          <tr>
+            <td>31 January 2024</td>
+            <td>Amnesty International publicly identifies <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Hai Linh Co. Ltd.</a> and the Cai Mep Petroleum Terminal as the transshipment hub for all seven 2023 aviation fuel deliveries to Myanmar.</td>
+          </tr>
+          <tr>
+            <td>14 January 2024</td>
+            <td>The tanker HUITONG 78 delivers the first 2024 aviation fuel cargo (valued at approximately <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">USD 8 million</a>) to Thilawa Port after loading at Hai Linh's Cai Mep Petroleum Terminal, following departure from Vopak Singapore Banyan Terminal with Sahara Energy International as penultimate seller.</td>
+          </tr>
+          <tr>
+            <td>23 August 2023</td>
+            <td>The US Department of the Treasury's Office of Foreign Assets Control issues a <a href="https://home.treasury.gov/news/press-releases/jy1701">sector determination</a> under Executive Order 14014 authorizing sanctions against any foreign person operating in Burma's jet fuel sector.</td>
+          </tr>
+          <tr>
+            <td>May to December 2023</td>
+            <td>The tanker HUITONG 78 transports <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">six shipments</a> (4 May, 26 May, 16 June, 7 July, 15 August, and 20 December 2023) via Hai Linh's Cai Mep Petroleum Terminal to Yangon, bringing total 2023 transshipped volume to 67.62 kilotonnes.</td>
+          </tr>
+          <tr>
+            <td>20 April 2023</td>
+            <td>The tanker YIDA 8 loads <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">12.81 kilotonnes</a> of aviation fuel at Hai Linh's Cai Mep Petroleum Terminal (originating from Malaysia's Pengerang Independent Terminals) and delivers it to Yangon in the earliest documented transshipment.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Global Energy Monitor, <a href="https://www.gem.wiki/Cai_Mep_LNG_Terminal"><em>Cai Mep LNG Terminal</em></a>, 25 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/vietnam-is-deepening-its-complicity-in-the-myanmar-juntas-international-crimes"><em>Vietnam is deepening its complicity in the Myanmar junta's international crimes</em></a>, 3 September 2026.</li>
+        <li>AG&amp;P LNG, <a href="https://agplng.com/wp-content/uploads/2026/04/CMLNG-Press-Release-Acquisition-21-Apr-2026FL-3.pdf"><em>AG&amp;P LNG to Increase Stake to 100% in Cai Mep LNG Terminal</em></a>, 21 April 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice For Myanmar calls for new and coordinated sanctions on junta's aviation fuel supply chain</em></a>, 23 February 2026.</li>
+        <li>Business &amp; Human Rights Resource Centre, <a href="https://www.business-humanrights.org/en/latest-news/myanmar-justice-for-myanmar-calls-for-coordinated-sanctions-on-vessels-and-companies-allegedly-linked-to-aviation-fuel-supply-to-the-junta-incl-cos-non-responses/"><em>Myanmar: Justice For Myanmar calls for coordinated sanctions on vessels and companies allegedly linked to aviation fuel supply to the junta (incl. cos' non-responses)</em></a>, 22 February 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet fuel used in deadly air strikes flowing in on 'ghost ships' with suspected links to Iran</em></a>, 27 January 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/54-companies-in-asean-have-provided-myanmar-junta-access-to-revenue-aviation-fuel-and-tech-enabling-atrocities"><em>54 companies in ASEAN have provided Myanmar junta access to revenue, aviation fuel and tech enabling atrocities</em></a>, 24 May 2025.</li>
+        <li>The Sentry, <a href="https://thesentry.org/2024/07/08/80583/us-should-enforce-jet-fuel-sanctions-on-myanmar/"><em>Joint Statement: US should enforce jet fuel sanctions on Myanmar</em></a>, 8 July 2024.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/"><em>Myanmar: 'Reckless' shipments of jet fuel continue as air strikes multiply</em></a>, 8 July 2024.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/04/un-human-rights-council-resolution-on-myanmar-takes-crucial-stand-against-deadly-jet-fuel-supply-chain/"><em>UN Human Rights Council resolution on Myanmar takes crucial stand against deadly jet fuel supply chain</em></a>, 4 April 2024.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/"><em>Myanmar: New data suggests military still importing fuel for deadly air strikes despite sanctions</em></a>, 31 January 2024.</li>
+        <li>US Department of the Treasury, Office of Foreign Assets Control, <a href="https://home.treasury.gov/news/press-releases/jy1701"><em>Treasury Takes Action to Limit Burma Military's Access to Jet Fuel</em></a>, 23 August 2023.</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <footer class="dossier-footer">
+    <span>Myanmar Aviation Fuel Supply Chain Audit</span>
+    <span>Profile 6.1 &bull; Verified Through 1 December 2026</span>
+  </footer>
+
+</article>
+</body>
+</html>

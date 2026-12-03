@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 7.4: Mann Thanbayarkan Petrochemical Complex</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Profile 7.4 &bull; Group 7: Domestic Crude-to-Jet Production Chain</span>
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Mann Thanbayarkan Petrochemical Complex</h1>
+    <div class="entity-aka">Also known as Mann Refinery and TBGN Complex</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Mann Thanbayarkan Petrochemical Complex, also known as Mann Refinery, served as Myanmar's sole operational state refinery from the February 2021 military coup until the military junta restarted the Thanlyin Oil Refinery in <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports">October 2026</a>. Operated by the junta controlled Myanma Petrochemical Enterprise in Minhla Township, Magway Region, the facility functions both as a domestic producer of <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">aviation turbine fuel</a> and as an inland storage and distribution hub for imported jet fuel. Between December 2021 and January 2022, tanker trucks transported <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">1.5 million litres</a> of Jet A-1 from the complex to six Myanmar military air bases, including bases directly linked to airstrikes amounting to war crimes. Domestic aviation turbine fuel output surged from 2021 through mid 2023 before satellite light emissions ceased, leaving current refining throughput unconfirmed. Despite its direct role in sustaining the military's aerial campaign against civilians, Mann Thanbayarkan Petrochemical Complex remains unsanctioned by the United States, United Kingdom, European Union, Canada, and Australia as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Mann Thanbayarkan Petrochemical Complex</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>State owned petroleum refinery and storage facility under military junta control</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Minhla Township, Thayet District, Magway Region, Myanmar (on the western bank of the Ayeyarwady River)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Managed and operated by Myanma Petrochemical Enterprise (MPE) under the military junta's Ministry of Energy</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>Mann Thanbayarkan Petrochemical Complex occupies a dual strategic role in the Myanmar military's aviation fuel supply chain as an inland storage and distribution terminal for imported jet fuel and the domestic refinery that served as the junta's sole local producer of <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">aviation turbine fuel</a> until the Thanlyin Oil Refinery restarted in <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports">October 2026</a>. Located on the Ayeyarwady River in Magway Region, the facility sits directly between <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">Magway Air Base</a> and KaPaSa 13, a military munitions and gunpowder production plant. Its physical layout comprises an inland refining complex and a riverfront shore facility equipped to receive crude oil and refined fuel barges alongside tanker trucks.</p>
+      <p>In the imported aviation fuel network, Mann Refinery operates as an inland waypoint connecting coastal import terminals to military air bases across central and northern Myanmar. Tanker trucks contracted through <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">National Energy Prime</a> Aviation Services and Cargo Link Petroleum Logistics transported imported Jet A-1 from coastal storage at Thilawa to Mann Refinery before onward delivery to military airfields. In January 2024, six United States government agencies <a href="https://www.state.gov/burma-business-advisory/">jointly warned</a> that Myanma Petrochemical Enterprise and its joint venture National Energy Prime Aviation Services maintain monopoly control over Myanmar's aviation fuel sector, where imported and domestic supplies are commingled to sustain military air operations.</p>
+      <p>In domestic refining, Mann Refinery served as the sole operational facility in Myanma Petrochemical Enterprise's portfolio after the Thanlyin refinery closed in March 2017 and the Chauk refinery closed in March 2019, until the military junta restarted Phase 1 of the Thanlyin Oil Refinery in <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports">October 2026</a>. With Chauk offline, all domestic crude oil extracted from the Chauk and Yenangyaung oilfields by Goldpetrol Joint Operating Company under contract with Myanma Oil and Gas Enterprise was routed <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">exclusively by barge</a> to Mann Refinery. Built by Mitsubishi Heavy Industries in 1982 with a design capacity of 25,000 barrels per stream day, the complex operated at a reported effective capacity of <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">8,500 barrels</a> per stream day and produced aviation turbine fuel alongside diesel, gasoline, kerosene, liquefied petroleum gas, fuel oil, and petroleum coke. While satellite nighttime light emissions dropped off after mid 2023 and left current refining output unconfirmed, the junta also pursued <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Chinese backed</a> refinery expansion projects at Thanbayarkan and Thanlyin to bolster domestic jet fuel production.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+      <h3>Stalled Expansion and Refinery Status (2025 to 2026)</h3>
+      <p>The Myanmar military junta has sought to expand domestic refining capacity at Thanbayarkan through a planned <a href="https://asia.nikkei.com/business/energy/myanmar-moves-toward-jet-fuel-self-sufficiency-with-thanlyin-refinery">two million metric</a> ton per year refinery project intended to process crude from the China Myanmar pipeline. By August 2026, that Thanbayarkan expansion project remained <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">years behind schedule</a>, impeded by active armed conflict along the pipeline route from Maday Island in Rakhine State. At the existing Mann Thanbayarkan Petrochemical Complex, satellite nighttime light emissions ceased after mid 2023, leaving current refining throughput unconfirmed even as the junta continued listing aviation turbine fuel as an active product of the complex.</p>
+
+      <h3>Post Coup Refining Surge and Crude Feedstock Routing (2021 to 2025)</h3>
+      <p>Following the February 2021 military coup, domestic aviation turbine fuel output recorded a <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">174 percent increase</a> in the first quarter of 2022 compared with the prior year, with total domestic output reaching two million gallons in the 2021 to 2022 fiscal year. Operational activity and nighttime light emissions at Mann Refinery surged from 2021 through mid 2023 while activity declined at the closed Chauk refinery, leaving Mann as the sole active refinery generating the output increase for Myanmar military bases.</p>
+      <p>Because Myanma Petrochemical Enterprise shut down the No. 2 Refinery at Chauk in March 2019, all crude oil produced from the Chauk and Yenangyaung oilfields was routed by barge along the Ayeyarwady River exclusively to Mann Refinery. Singapore listed <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">Interra Resources Limited</a>, operating through its subsidiary Goldpetrol Joint Operating Company Inc. under contract with state owned Myanma Oil and Gas Enterprise, supplied this upstream crude feedstock to Mann Refinery.</p>
+
+      <h3>Jet A-1 Storage and Military Air Base Distribution (2021 to 2022)</h3>
+      <p>Between December 2021 and January 2022, tanker trucks transported <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">1,518,354 litres</a> of Jet A-1 from Mann Refinery to six Myanmar military air bases: Hmawbi, Meikhtila, Monywa, Nay Pyi Taw, Tada-U, and Taungoo. Twelve of the <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">54 invoices</a> issued by National Energy Prime Aviation Services to Cargo Link Petroleum Logistics between October 2021 and January 2022 covered fuel movements into and out of Mann Refinery, including routes connecting Thilawa port terminals, Mann Refinery, and military airfields. Hmawbi, Tada-U, and Taungoo air bases were directly linked to <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">aerial attacks</a> constituting war crimes.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Myanma Petrochemical Enterprise (MPE):</strong> State owned enterprise under military junta control since February 2021 that manages Mann Refinery alongside the Chauk and Thanlyin refineries, controls the routing of domestic crude oil exclusively to Mann, and holds a <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">51 percent stake</a> in National Energy Prime Aviation Services.</li>
+        <li><strong>National Energy Prime Aviation Services Company Limited (NEPAS):</strong> Junta controlled joint venture majority owned by Myanma Petrochemical Enterprise that paid for tanker truck deliveries of Jet A-1 into and out of Mann Refinery in 2021 and 2022 and later used proxy importers to conceal <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">$109.5 million</a> in aviation fuel shipments between December 2024 and November 2025.</li>
+        <li><strong>Cargo Link Petroleum Logistics Company Limited (CLPL):</strong> Tanker truck transport contractor affiliated with Asia Sun Group that hauled Jet A-1 between Thilawa, Mann Refinery, and Myanmar military air bases under contracts with NEPAS and the military, sanctioned in 2023 by the <a href="https://www.gov.uk/government/news/uk-imposes-new-sanctions-on-myanmar-military-regime">United Kingdom</a> and <a href="https://home.treasury.gov/news/press-releases/jy1701">United States</a>.</li>
+        <li><strong>Interra Resources Limited and Goldpetrol Joint Operating Company Inc.:</strong> Singapore listed oil producer Interra Resources and its operating subsidiary Goldpetrol hold concessions for the Chauk and Yenangyaung oilfields and supply crude oil by river barge directly to Mann Refinery under contract with <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">Myanma Oil</a> and Gas Enterprise.</li>
+        <li><strong>Myanmar Military Air Bases:</strong> Six military air bases received <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">1,518,354 litres</a> of Jet A-1 trucked from Mann Refinery between December 2021 and January 2022, including Hmawbi, Tada-U, and Taungoo air bases, which launched airstrikes amounting to war crimes against civilians.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Mann Thanbayarkan Petrochemical Complex</strong>
+              <span class="sd">Military controlled state refinery and aviation fuel storage hub</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Petrochemical Enterprise (MPE)</strong>
+              <span class="sd">State enterprise operating Mann Refinery and majority owner of NEPAS</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>National Energy Prime Aviation Services (NEPAS)</strong>
+              <span class="sd">MPE and Asia Sun joint venture controlling aviation fuel distribution</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Cargo Link Petroleum Logistics (CLPL)</strong>
+              <span class="sd">Tanker truck operator delivering Jet A-1 from Mann to military air bases</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> Neither Mann Thanbayarkan Petrochemical Complex nor its state operator Myanma Petrochemical Enterprise has been designated by the United States, United Kingdom, European Union, Canada, or Australia. While the United States and United Kingdom sanctioned transport contractor <a href="https://home.treasury.gov/news/press-releases/jy1701">Cargo Link</a> Petroleum Logistics and selected Asia Sun Group entities in 2023, leaving Mann Refinery, Myanma Petrochemical Enterprise, and National Energy Prime Aviation Services undesignated preserves the military junta's core domestic refining and distribution infrastructure. Although the United States issued a <a href="https://home.treasury.gov/news/press-releases/jy1701">sector determination</a> in August 2023 authorizing sanctions against any person operating in Burma's jet fuel sector for military regime end users, Washington imposed no new designations on the aviation fuel supply chain through 1 December 2026.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>November 2026:</strong> Following the International Court of Justice genocide ruling against Myanmar, the United Kingdom <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">announced new measures</a> on 23 November 2026 to target the export and supply of aviation fuel to Myanmar, which Justice For Myanmar <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment">welcomed</a> while calling for coordinated designations across the supply chain.</li>
+        <li><strong>October 2026:</strong> Justice For Myanmar and The Sentry exposed <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">$109.5 million</a> in misdeclared aviation fuel imports procured for NEPAS between December 2024 and November 2025, calling on the United States, United Kingdom, European Union, Canada, and Australia to sanction MPE, NEPAS, and their proxy networks.</li>
+        <li><strong>February 2026:</strong> Justice For Myanmar formally called for <a href="https://www.justiceformyanmar.org/press-releases/jfm-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> across the United States, United Kingdom, European Union, Canada, and Australia targeting Mann Thanbayarkan Petrochemical Complex, Myanma Petrochemical Enterprise, and linked shipping and terminal operators.</li>
+        <li><strong>January 2025:</strong> Justice For Myanmar published its investigation into Singapore listed <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">Interra Resources</a> and Goldpetrol, presenting nighttime light data and supply chain records on Mann Refinery's post coup production surge and crude oil feedstock routing.</li>
+        <li><strong>November 2022:</strong> Amnesty International and Justice For Myanmar published <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">Deadly Cargo</a>, exposing leaked delivery records showing 1.5 million litres of Jet A-1 trucked from Mann Refinery to Myanmar military air bases and calling for a global suspension of aviation fuel supplies to the junta.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Impose Coordinated Sanctions on Mann Refinery and MPE:</strong> The United States, United Kingdom, European Union, Canada, and Australia should immediately impose targeted sanctions on Mann Thanbayarkan Petrochemical Complex, Myanma Petrochemical Enterprise, and National Energy Prime Aviation Services, utilizing existing authorities such as the August 2023 United States jet fuel sector determination and the United Kingdom's November 2026 aviation fuel commitment.</li>
+        <li><strong>Include Backup Refineries to Prevent Substitution:</strong> Sanctions packages targeting Mann Refinery should explicitly cover the No. 2 Refinery at Chauk and the recently commissioned Thanlyin Refinery to prevent the military junta from shifting domestic aviation fuel production and crude feedstock across Myanma Petrochemical Enterprise facilities.</li>
+        <li><strong>Enforce Supply Chain Due Diligence and Export Bans:</strong> Governments and financial regulators in supplier and transit jurisdictions should prohibit direct and indirect exports of aviation fuel, refining equipment, and crude oil feedstock to Myanmar military controlled entities and investigate trade fraud used to disguise jet fuel shipments.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>23 November 2026</td>
+            <td>Following the International Court of Justice genocide ruling, the United Kingdom <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">announces new legislation</a> plans to target the export and supply of aviation fuel to Myanmar, though Mann Thanbayarkan Petrochemical Complex and Myanma Petrochemical Enterprise remain undesignated across all five jurisdictions.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Justice For Myanmar exposes <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">$109.5 million</a> in misdeclared aviation fuel imports procured for Myanma Petrochemical Enterprise's joint venture National Energy Prime Aviation Services between December 2024 and November 2025.</td>
+          </tr>
+          <tr>
+            <td>14 October 2026</td>
+            <td>Junta leader Min Aung Hlaing inaugurates Phase 1 of the <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports">Thanlyin Oil Refinery</a> to produce jet fuel and diesel, while central Myanmar's Thanbayarkan petrochemical complex undergoes parallel upgrade planning.</td>
+          </tr>
+          <tr>
+            <td>6 August 2026</td>
+            <td>Nikkei Asia reports that the junta's planned <a href="https://asia.nikkei.com/business/energy/myanmar-moves-toward-jet-fuel-self-sufficiency-with-thanlyin-refinery">two million ton</a> per year refinery project at Thanbayarkan in Magway Region runs years behind schedule due to armed conflict along the Maday Island crude pipeline corridor.</td>
+          </tr>
+          <tr>
+            <td>23 February 2026</td>
+            <td>Justice For Myanmar formally calls for <a href="https://www.justiceformyanmar.org/press-releases/jfm-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> by the United States, United Kingdom, European Union, Canada, and Australia against Mann Thanbayarkan Petrochemical Complex and Myanma Petrochemical Enterprise.</td>
+          </tr>
+          <tr>
+            <td>January 2025</td>
+            <td>Justice For Myanmar publishes its investigation into <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">Interra Resources</a> and Goldpetrol, detailing Mann Refinery's post coup production surge and barge deliveries of crude feedstock from the Chauk and Yenangyaung oilfields.</td>
+          </tr>
+          <tr>
+            <td>Mid 2023 onward</td>
+            <td>Satellite nighttime light emissions at Mann Refinery cease after mid 2023, leaving current refining throughput unconfirmed while the junta continues listing aviation turbine fuel as an active complex product.</td>
+          </tr>
+          <tr>
+            <td>23 August 2023</td>
+            <td>The United States Treasury issues a <a href="https://home.treasury.gov/news/press-releases/jy1701">sector determination</a> authorizing sanctions against any person operating in Burma's jet fuel sector for military regime end users.</td>
+          </tr>
+          <tr>
+            <td>3 November 2022</td>
+            <td>Amnesty International and Justice For Myanmar publish <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">Deadly Cargo</a>, revealing leaked delivery records of 1,518,354 litres of Jet A-1 trucked from Mann Refinery to six Myanmar military air bases.</td>
+          </tr>
+          <tr>
+            <td>2021 to mid 2023</td>
+            <td>Satellite nighttime light emissions show a major surge in activity at Mann Refinery alongside a <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">174 percent increase</a> in domestic aviation turbine fuel production in the first quarter of 2022.</td>
+          </tr>
+          <tr>
+            <td>December 2021 to January 2022</td>
+            <td>Tanker trucks transport <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">1,518,354 litres</a> of Jet A-1 from Mann Refinery to Hmawbi, Meikhtila, Monywa, Nay Pyi Taw, Tada-U, and Taungoo military air bases, including bases linked to war crimes.</td>
+          </tr>
+          <tr>
+            <td>October to December 2021</td>
+            <td>Twelve National Energy Prime Aviation Services invoices to Cargo Link Petroleum Logistics record fuel transport movements into and out of Mann Refinery.</td>
+          </tr>
+          <tr>
+            <td>February 2021</td>
+            <td>The Myanmar military seizes power in a coup and places Myanma Petrochemical Enterprise and Mann Refinery under direct military control.</td>
+          </tr>
+          <tr>
+            <td>5 March 2019</td>
+            <td>Myanma Petrochemical Enterprise shuts down the No. 2 Refinery at Chauk due to local crude shortages, routing all crude oil from the Chauk and Yenangyaung fields by barge exclusively to Mann Refinery.</td>
+          </tr>
+          <tr>
+            <td>1982 to 1986</td>
+            <td>Mitsubishi Heavy Industries constructs Mann Thanbayarkan Petrochemical Complex in 1982 with a design capacity of 25,000 barrels per stream day, and commercial production begins in 1986.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li><strong>(JFM Nov 2026)</strong> Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment"><em>JFM welcomes UK pledge for action on aviation fuel following ICJ genocide judgment</em></a>, 24 November 2026.</li>
+        <li><strong>(UK FCDO Nov 2026)</strong> Foreign, Commonwealth &amp; Development Office, <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment"><em>UK leads global action with major new measures against Myanmar military following landmark genocide judgment</em></a>, 23 November 2026.</li>
+        <li><strong>(JFM Oct 2026)</strong> Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li><strong>(Nikkei Oct 2026)</strong> Nikkei Asia, <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports"><em>Myanmar oil refinery comes back onstream to cut reliance on fuel imports</em></a>, 16 October 2026.</li>
+        <li><strong>(Nikkei Aug 2026)</strong> Nikkei Asia, <a href="https://asia.nikkei.com/business/energy/myanmar-moves-toward-jet-fuel-self-sufficiency-with-thanlyin-refinery"><em>Myanmar moves toward jet-fuel self-sufficiency with Thanlyin refinery</em></a>, 6 August 2026.</li>
+        <li><strong>(DVB Aug 2026)</strong> Democratic Voice of Burma, <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/"><em>Chinese firms are helping Myanmar's military build a jet-fuel refinery, investigation finds</em></a>, August 2026.</li>
+        <li><strong>(JFM Feb 2026)</strong> Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>JFM Calls for New and Coordinated Sanctions on Junta's Aviation Fuel Supply Chain</em></a>, 23 February 2026.</li>
+        <li><strong>(AI Jan 2026)</strong> Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet fuel used in deadly air strikes flowing in on 'ghost ships' with suspected links to Iran</em></a>, 25 January 2026.</li>
+        <li><strong>(JFM Jan 2025)</strong> Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar"><em>The Singapore-Listed Company Fuelling War Crimes in Myanmar</em></a>, January 2025.</li>
+        <li><strong>(US State Jan 2024)</strong> U.S. Department of State, <a href="https://www.state.gov/burma-business-advisory/"><em>Updated Burma Business Advisory</em></a>, 26 January 2024.</li>
+        <li><strong>(OFAC Aug 2023)</strong> U.S. Department of the Treasury, Office of Foreign Assets Control, <a href="https://home.treasury.gov/news/press-releases/jy1701"><em>Treasury Expands Burma-Related Sanctions and Designates Additional Jet Fuel Suppliers in Burma</em></a>, 23 August 2023.</li>
+        <li><strong>(OFAC Mar 2023)</strong> U.S. Department of the Treasury, Office of Foreign Assets Control, <a href="https://home.treasury.gov/news/press-releases/jy1363"><em>Treasury Sanctions Jet Fuel Suppliers and Military Cronies in Burma</em></a>, 24 March 2023.</li>
+        <li><strong>(AI Nov 2022)</strong> Amnesty International with Justice For Myanmar, <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/"><em>Deadly Cargo: Exposing the Supply Chain that Fuels War Crimes in Myanmar</em></a>, 3 November 2022.</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <footer class="dossier-footer">
+    <span>Myanmar Aviation Fuel Supply Chain Audit</span>
+    <span>Profile 7.4 &bull; Verified Through 1 December 2026</span>
+  </footer>
+
+</article>
+</body>
+</html>
