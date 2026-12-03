@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Documented Jet A-1 Aviation Fuel Shipments to Myanmar</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.86rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    padding: 10px 10px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 9px 10px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Shipment Ledger &bull; Maritime &amp; Trade Fraud Documentation</span>
+      <span>February 2021 coup to present</span>
+    </div>
+    <h1 class="entity-name">All Documented Jet A-1 Aviation Fuel Shipments to Myanmar</h1>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Overview</h2>
+      <p>Since the Myanmar military's February 2021 coup, the junta has relied on imported Jet A-1 aviation fuel to carry out aerial attacks against civilians across the country. This ledger compiles every documented shipment of aviation fuel delivered to Myanmar from February 2021 onward, drawing directly from reporting by Amnesty International, Global Witness, Burma Campaign UK, Justice for Myanmar, and Reuters. All figures and measurement units are retained verbatim from the cited sources.</p>
+    </section>
+
+    <section>
+      <h2>1. Shipment Record</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th>Vessel name at time of delivery</th>
+            <th>IMO</th>
+            <th>Arrival date</th>
+            <th>Load port / origin</th>
+            <th>Offloading terminal</th>
+            <th>Volume</th>
+            <th>Source</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>YU DONG</td>
+            <td>9846366</td>
+            <td>15 Apr 2021</td>
+            <td>SRC terminal, Jurong Island, Singapore</td>
+            <td>PEAS terminal, Thilawa, Yangon</td>
+            <td>13,319 MT</td>
+            <td>Amnesty International / Justice for Myanmar, Deadly Cargo, Nov 2022</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>SANTYA</td>
+            <td>9667277</td>
+            <td>27 Jun 2021</td>
+            <td>SRC terminal, Jurong Island, Singapore</td>
+            <td>PEAS terminal, Thilawa, Yangon</td>
+            <td>17,328 MT</td>
+            <td>Amnesty International / Justice for Myanmar, Deadly Cargo, Nov 2022</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>SWARNA MALA</td>
+            <td>9421403</td>
+            <td>7 Dec 2021</td>
+            <td>Vadinar Oil Terminal, Sikka, Gujarat, India</td>
+            <td>PEAS terminal, Thilawa, Yangon</td>
+            <td>15,710 MT</td>
+            <td>Amnesty International / Justice for Myanmar, Deadly Cargo, Nov 2022</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>SYNERGY</td>
+            <td>9858761</td>
+            <td>21 Dec 2021</td>
+            <td>SRC terminal, Jurong Island, Singapore</td>
+            <td>PEAS terminal, Thilawa, Yangon</td>
+            <td>20,270 MT</td>
+            <td>Amnesty International / Justice for Myanmar, Deadly Cargo, Nov 2022</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>SUPER HERO</td>
+            <td>9341330</td>
+            <td>22 Feb 2022</td>
+            <td>SRC terminal, Jurong Island, Singapore</td>
+            <td>PEAS terminal, Thilawa, Yangon</td>
+            <td>13,310 MT</td>
+            <td>Amnesty International / Justice for Myanmar, Deadly Cargo, Nov 2022</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>BHUREEMAS</td>
+            <td>9547568</td>
+            <td>5 Jun 2022</td>
+            <td>Thai Oil Marine Terminal, Sriracha, Thailand</td>
+            <td>PEAS terminal, Thilawa, Yangon</td>
+            <td>4,942 MT</td>
+            <td>Amnesty International / Justice for Myanmar, Deadly Cargo, Nov 2022</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>SUPER INFINITY</td>
+            <td>9341342</td>
+            <td>17 Jun 2022</td>
+            <td>ExxonMobil berth, Jurong Island, Singapore</td>
+            <td>PEAS terminal, Thilawa, Yangon</td>
+            <td>13,311 MT</td>
+            <td>Amnesty International / Justice for Myanmar, Deadly Cargo, Nov 2022</td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td>SUPER HERO</td>
+            <td>9341330</td>
+            <td>25 Aug 2022</td>
+            <td>Pengerang Independent Terminals, Malaysia</td>
+            <td>PEAS terminal, Thilawa, Yangon</td>
+            <td>Not confirmed in source</td>
+            <td>Amnesty International / Justice for Myanmar, Deadly Cargo, Nov 2022</td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>BIG SEA 104</td>
+            <td>9635535</td>
+            <td>~15 Oct 2022</td>
+            <td>Bangchak Oil Refinery, Bangkok Port, Thailand</td>
+            <td>Former PEAS terminal, Thilawa (under Puma Energy control at time of delivery)</td>
+            <td>12,592 MT</td>
+            <td>Amnesty International / Global Witness / Burma Campaign UK, Mar 2023</td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td>PRIME V</td>
+            <td>Not confirmed in source</td>
+            <td>~10 Dec 2022</td>
+            <td>Reliance Industries terminal, Sikka, India</td>
+            <td>Former PEAS terminal, Thilawa (under Puma Energy control at time of delivery)</td>
+            <td>Not confirmed in source</td>
+            <td>Amnesty International / Global Witness / Burma Campaign UK, Mar 2023</td>
+          </tr>
+          <tr>
+            <td>11</td>
+            <td>YIDA 8</td>
+            <td>9936941</td>
+            <td>20 Apr 2023</td>
+            <td>Hai Linh Co. Ltd. terminal (Cai Mep Petroleum), Cai Mep, Vietnam preceded by Pengerang Independent Terminals, Malaysia</td>
+            <td>Former PEAS terminal (Shoon Energy / MPE joint management), Thilawa, Yangon</td>
+            <td>12.81 kt</td>
+            <td>Amnesty International, Jan 2024</td>
+          </tr>
+          <tr>
+            <td>12</td>
+            <td>HUITONG 78</td>
+            <td>9646479</td>
+            <td>4 May 2023</td>
+            <td>Hai Linh Co. Ltd. terminal (Cai Mep Petroleum), Cai Mep, Vietnam</td>
+            <td>Former PEAS terminal (Shoon Energy / MPE joint management), Thilawa, Yangon</td>
+            <td>10.00 kt</td>
+            <td>Amnesty International, Jan 2024</td>
+          </tr>
+          <tr>
+            <td>13</td>
+            <td>HUITONG 78</td>
+            <td>9646479</td>
+            <td>26 May 2023</td>
+            <td>Hai Linh Co. Ltd. terminal (Cai Mep Petroleum), Cai Mep, Vietnam preceded by Pengerang Independent Terminals, Malaysia</td>
+            <td>Former PEAS terminal (Shoon Energy / MPE joint management), Thilawa, Yangon</td>
+            <td>9.99 kt</td>
+            <td>Amnesty International, Jan 2024</td>
+          </tr>
+          <tr>
+            <td>14</td>
+            <td>HUITONG 78</td>
+            <td>9646479</td>
+            <td>16 Jun 2023</td>
+            <td>Hai Linh Co. Ltd. terminal (Cai Mep Petroleum), Cai Mep, Vietnam</td>
+            <td>Former PEAS terminal (Shoon Energy / MPE joint management), Thilawa, Yangon</td>
+            <td>5.01 kt</td>
+            <td>Amnesty International, Jan 2024</td>
+          </tr>
+          <tr>
+            <td>15</td>
+            <td>HUITONG 78</td>
+            <td>9646479</td>
+            <td>7 Jul 2023</td>
+            <td>Hai Linh Co. Ltd. terminal (Cai Mep Petroleum), Cai Mep, Vietnam</td>
+            <td>Former PEAS terminal (Shoon Energy / MPE joint management), Thilawa, Yangon</td>
+            <td>10.09 kt</td>
+            <td>Amnesty International, Jan 2024</td>
+          </tr>
+          <tr>
+            <td>16</td>
+            <td>HUITONG 78</td>
+            <td>9646479</td>
+            <td>15 Aug 2023</td>
+            <td>Hai Linh Co. Ltd. terminal (Cai Mep Petroleum), Cai Mep, Vietnam preceded by CNOOC terminal, Huizhou, China</td>
+            <td>Former PEAS terminal (Shoon Energy / MPE joint management), Thilawa, Yangon</td>
+            <td>9.91 kt</td>
+            <td>Amnesty International, Jan 2024</td>
+          </tr>
+          <tr>
+            <td>17</td>
+            <td>HUITONG 78</td>
+            <td>9646479</td>
+            <td>20 Dec 2023</td>
+            <td>Hai Linh Co. Ltd. terminal (Cai Mep Petroleum), Cai Mep, Vietnam</td>
+            <td>Former PEAS terminal (Shoon Energy / MPE joint management), Thilawa, Yangon</td>
+            <td>9.81 kt</td>
+            <td>Amnesty International, Jan 2024</td>
+          </tr>
+          <tr>
+            <td>18</td>
+            <td>HUITONG 78</td>
+            <td>9646479</td>
+            <td>14 Jan 2024</td>
+            <td>Hai Linh Co. Ltd. terminal (Cai Mep Petroleum), Cai Mep, Vietnam preceded by Vopak Singapore Banyan Terminal Trader, Sahara Energy International Pte. Ltd. (Singapore)</td>
+            <td>Former PEAS terminal (Shoon Energy / MPE joint management), Thilawa, Yangon</td>
+            <td>~USD 8M value</td>
+            <td>Amnesty International, Jul 2024</td>
+          </tr>
+          <tr>
+            <td>19</td>
+            <td>HUITONG 78</td>
+            <td>9646479</td>
+            <td>29 Feb 2024</td>
+            <td>Hai Linh Co. Ltd. terminal (Cai Mep Petroleum), Cai Mep, Vietnam preceded by BP Hua Dong terminal, Ningbo, China Trader, CNOOC Trading (Singapore) Pte. Ltd.</td>
+            <td>Former PEAS terminal (Shoon Energy / MPE joint management), Thilawa, Yangon</td>
+            <td>~USD 8M value</td>
+            <td>Amnesty International, Jul 2024</td>
+          </tr>
+          <tr>
+            <td>20 &#9733;</td>
+            <td>HUITONG 78</td>
+            <td>9646479</td>
+            <td>~12 May 2024</td>
+            <td>Hamriyah port, Sharjah, UAE</td>
+            <td>Former PEAS terminal (Shoon Energy / MPE joint management), Thilawa, Yangon</td>
+            <td>Not confirmed</td>
+            <td>Amnesty International, Jul 2024</td>
+          </tr>
+          <tr>
+            <td>21</td>
+            <td>HUITONG 78</td>
+            <td>9646479</td>
+            <td>12 Jul 2024</td>
+            <td>FOAA terminal, Fujairah, UAE vessel sighted at FOAA 13 to 26 Jun 2024</td>
+            <td>Myan Oil Terminal Company Limited, Thilawa, Yangon</td>
+            <td>Not confirmed in source</td>
+            <td>Amnesty International, Jan 2026</td>
+          </tr>
+          <tr>
+            <td>22</td>
+            <td>YONG SHENG 56</td>
+            <td>9657507</td>
+            <td>30 to 31 Jul 2024</td>
+            <td>FOAA terminal, Fujairah, UAE vessel sighted at FOAA 15 to 29 Jun 2024</td>
+            <td>Myan Oil Terminal Company Limited, Thilawa, Yangon</td>
+            <td>Not confirmed in source</td>
+            <td>Amnesty International, Jan 2026</td>
+          </tr>
+          <tr>
+            <td>23</td>
+            <td>REEF</td>
+            <td>9263382</td>
+            <td>Oct 2024</td>
+            <td>Bandar Abbas, Iran AIS spoofing confirmed, satellite imagery confirms vessel at Bandar Abbas</td>
+            <td>Myan Oil Terminal Company Limited, Thilawa, Yangon</td>
+            <td></td>
+            <td>Amnesty International, Jan 2026 and Reuters, Jan 2026</td>
+          </tr>
+          <tr>
+            <td>24</td>
+            <td>NOBLE</td>
+            <td>9162928</td>
+            <td>Jan to Jun 2025 one of four deliveries, date not individually confirmed in source</td>
+            <td>FOAA, UAE (suspected staging), Bandar Abbas, Iran (suspected)</td>
+            <td>Myan Oil Terminal Company Limited, Thilawa, Yangon</td>
+            <td></td>
+            <td>Amnesty International, Jan 2026</td>
+          </tr>
+          <tr>
+            <td>25</td>
+            <td>NOBLE</td>
+            <td>9162928</td>
+            <td>Jan to Jun 2025 one of four deliveries, date not individually confirmed in source</td>
+            <td>FOAA, UAE (suspected staging), Bandar Abbas, Iran (suspected)</td>
+            <td>Myan Oil Terminal Company Limited, Thilawa, Yangon</td>
+            <td></td>
+            <td>Amnesty International, Jan 2026</td>
+          </tr>
+          <tr>
+            <td>26</td>
+            <td>NOBLE</td>
+            <td>9162928</td>
+            <td>Jan to Jun 2025 one of four deliveries, date not individually confirmed in source</td>
+            <td>FOAA, UAE (suspected staging), Bandar Abbas, Iran (suspected)</td>
+            <td>Myan Oil Terminal Company Limited, Thilawa, Yangon</td>
+            <td></td>
+            <td>Amnesty International, Jan 2026</td>
+          </tr>
+          <tr>
+            <td>27</td>
+            <td>NOBLE</td>
+            <td>9162928</td>
+            <td>Jun 2025</td>
+            <td>Bandar Abbas, Iran satellite imagery confirmed load before this delivery</td>
+            <td>Myan Oil Terminal Company Limited, Thilawa, Yangon</td>
+            <td></td>
+            <td>Amnesty International, Jan 2026</td>
+          </tr>
+          <tr>
+            <td>28</td>
+            <td>REEF</td>
+            <td>9263382</td>
+            <td>Jul 2025</td>
+            <td>Bandar Abbas, Iran suspected, AIS spoofing</td>
+            <td>Myan Oil Terminal Company Limited, Thilawa, Yangon</td>
+            <td></td>
+            <td>Amnesty International, Jan 2026</td>
+          </tr>
+          <tr>
+            <td>29</td>
+            <td>REEF</td>
+            <td>9263382</td>
+            <td>2 Oct 2025</td>
+            <td>Bandar Abbas, Iran satellite imagery confirmed vessel at Bandar Abbas 15 Sep 2025, AIS spoofed to near Basrah Oil Terminal, Iraq</td>
+            <td>Myan Oil Terminal Company Limited, Thilawa, Yangon</td>
+            <td>More than 16,000 MT</td>
+            <td>Amnesty International, Jan 2026 and Reuters, Jan 2026</td>
+          </tr>
+          <tr>
+            <td>30</td>
+            <td>REEF</td>
+            <td>9263382</td>
+            <td>9 Dec 2025</td>
+            <td>Bandar Abbas, Iran satellite imagery and shipping documents confirmed</td>
+            <td>Myan Oil Terminal Company Limited, Thilawa, Yangon</td>
+            <td>~15,000 MT</td>
+            <td>Amnesty International, Jan 2026 and Reuters, Jan 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>2. Disguised Junta Aviation Fuel Imports Exposed in Leaked Commerce Records (Dec 2024 to Nov 2025)</h2>
+      <p>In October 2026, Justice for Myanmar published leaked Myanmar junta Ministry of Commerce import permits, sales contracts, proforma invoices, and Foreign Exchange Supervisory Committee (FESC) payment approvals documenting six aviation fuel imports between December 2024 and November 2025 that were falsely declared as high speed diesel. These six contract records total over 843,000 barrels (approximately 134 million liters) with a declared value of US$109.5 million.</p>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Contract / Approval Date</th>
+            <th>Listed Proxy Importer</th>
+            <th>Seller (Asia Sun Network)</th>
+            <th>Declared Origin / Loading Point</th>
+            <th>Volume &amp; Declared Value</th>
+            <th>Documentary &amp; Trade Fraud Details</th>
+            <th>Source</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>10 Dec 2024<br>(Licensed 28 Jan 2025)</td>
+            <td>PP Petroleum Co. Ltd.<br>(Dir. Chit Htwe)</td>
+            <td>NEC Trading LLC<br>(Dubai, UAE)</td>
+            <td>Banyan Terminal, Singapore</td>
+            <td>~160,000 bbl<br>(US$20.80M at US$130/bbl)</td>
+            <td>Misclassified under Myanmar HS code 2710.19.72.00 ("other diesel fuels"); FESC payment approved at Meeting 96/2024.</td>
+            <td>Justice for Myanmar, Oct 2026</td>
+          </tr>
+          <tr>
+            <td>16 Dec 2024</td>
+            <td>PP Petroleum Co. Ltd.<br>(Dir. Chit Htwe)</td>
+            <td>NEC Trading LLC<br>(Dubai, UAE)</td>
+            <td>Banyan Terminal, Singapore</td>
+            <td>~115,230 bbl<br>(US$14.98M)</td>
+            <td>Certified by Chit Htwe in a 16 Dec 2024 letter to the Ministry of Commerce under the false high speed diesel classification.</td>
+            <td>Justice for Myanmar, Oct 2026</td>
+          </tr>
+          <tr>
+            <td>5 Feb 2025<br>(FESC Meeting)</td>
+            <td>Dynamic Wave Co. Ltd.<br>(on behalf of NEPAS)</td>
+            <td>Tawan-Oil Trading<br>(Thailand, in liquidation)</td>
+            <td>East Cape, South Africa<br>(unconfirmed)</td>
+            <td>204,424 bbl<br>(US$26.58M)</td>
+            <td>FESC authorized consolidating USD in Dynamic Wave's KBZ Bank account, including over US$8M bought via KBZ, UAB, CB Bank, and MEB.</td>
+            <td>Justice for Myanmar, Oct 2026</td>
+          </tr>
+          <tr>
+            <td>May 2025</td>
+            <td>PP Petroleum Co. Ltd.<br>(Dir. Chit Htwe)</td>
+            <td>NEC Trading LLC<br>(Dubai, UAE)</td>
+            <td>Banyan Terminal, Singapore</td>
+            <td>~40,615 bbl<br>(US$5.28M)</td>
+            <td>Third PP Petroleum and NEC Trading import misdescribed as high speed diesel.</td>
+            <td>Justice for Myanmar, Oct 2026</td>
+          </tr>
+          <tr>
+            <td>29 May 2025<br>(Contract &amp; Invoice)</td>
+            <td>Dynamic Wave Co. Ltd.<br>(on behalf of NEPAS)</td>
+            <td>Tawan-Oil Trading<br>(Thailand, in liquidation)</td>
+            <td>East Cape, South Africa<br>(unconfirmed)</td>
+            <td>202,000 bbl<br>(US$26.16M at US$129.50/bbl)</td>
+            <td>Invoice listed fuel density of 0.795 kg/L (Jet A-1 specification, below diesel minimum) while declaring HS code 2710.19.72.00.</td>
+            <td>Justice for Myanmar, Oct 2026</td>
+          </tr>
+          <tr>
+            <td>26 Nov 2025<br>(FESC Meeting)</td>
+            <td>Dynamic Wave Co. Ltd.<br>(on behalf of NEPAS)</td>
+            <td>Tawan-Oil Trading<br>(Thailand, in liquidation)</td>
+            <td>East Cape, South Africa<br>(unconfirmed)</td>
+            <td>121,200 bbl<br>(US$15.76M at US$130/bbl)</td>
+            <td>FESC letter explicitly instructed issuing the import permit under "diesel (HSD)" via KBZ Bank to Siam Commercial Bank.</td>
+            <td>Justice for Myanmar, Oct 2026</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>Connecting Junta Import Permits to Shadow Fleet Arrivals:</strong> The six leaked Ministry of Commerce files represent pre-shipment import permits, sales contracts, and FESC foreign exchange authorizations rather than port-of-entry bills of lading, and none of the six contracts names a specific vessel. Justice for Myanmar cross-checked these contracts against Myan Oil aviation fuel terminal arrival records and junta port statistics, confirming that aviation fuel arrived at the Myan Oil terminal during 2025 for both Dynamic Wave and PP Petroleum aboard <strong>MT NOBLE (IMO 9162928)</strong> and <strong>MT REEF (IMO 9263382, renamed MARIS)</strong>—the exact two shadow fleet tankers documented in Rows 23 to 30 of Section 1. Because a single commercial permit can be split across multiple tanker deliveries or filed ahead of physical port arrival, these six contractual records are maintained in a separate companion ledger rather than assigned one-to-one to individual vessel arrival rows.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Notes</h2>
+      <h3>Volume units</h3>
+      <p>Volume figures use the units reported in the original source. Amnesty International (November 2022) reported volumes in metric tonnes (MT). Amnesty International (January 2024) reported volumes in kilotonne (kt). Amnesty International (July 2024) reported values in approximate USD rather than volume. Rows 29 and 30 are reported in MT per Amnesty International (January 2026) and Reuters (January 2026).</p>
+
+      <h3>Vessel name history</h3>
+      <p>The following vessels appearing in this table have carried multiple names. Names are listed in chronological order, earliest first. The table uses the name at the time of the documented delivery.</p>
+      <ul>
+        <li><strong>SANTYA (row 2):</strong> KIRANA SANTYA, then SANTYA until Jun 2022, then VOLTA</li>
+        <li><strong>SYNERGY (row 4):</strong> IMO 9858761 was named OCEAN LILY before SYNERGY.</li>
+        <li><strong>SUPER HERO (rows 5 and 8):</strong> MARIDA AIOLOS, then STX HERO until Jun 2014, then SUPER HERO</li>
+        <li><strong>SUPER INFINITY (row 7):</strong> MARIDA OKEANOS, then STX INFINITY until Jul 2014, then SUPER INFINITY</li>
+        <li><strong>HUITONG 78 (rows 12 to 21):</strong> HUITONG 78 / ZHOU HAI YOU 78, then BARAAWE 1 (renamed after exposure, current name as of 2026)</li>
+        <li><strong>YONG SHENG 56 (row 22):</strong> YONG SHENG 56, then LS MERCURY (renamed after exposure, current name as of 2026)</li>
+        <li><strong>REEF (rows 23 and 28 to 30):</strong> PETRA, then BALTIC HORIZON, then REEF (current name as of 2026)</li>
+        <li><strong>NOBLE (rows 24 to 27):</strong> HURON, then TRAA3, then ASTRA, then NOBLE (current name as of 2026)</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <footer class="dossier-footer">
+    <span>Myanmar Aviation Fuel Supply Chain Audit</span>
+    <span>All Documented Jet A-1 Aviation Fuel Shipments to Myanmar</span>
+  </footer>
+
+</article>
+</body>
+</html>
