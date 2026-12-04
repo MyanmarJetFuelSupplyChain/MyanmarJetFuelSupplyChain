@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 3.5: MARIS (formerly REEF and BALTIC HORIZON)</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">MARIS (formerly REEF and BALTIC HORIZON)</h1>
+    <div class="entity-aka">IMO 9263382 &bull; Formerly REEF, BALTIC HORIZON, and PETRA</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>MARIS (IMO 9263382), formerly named REEF, BALTIC HORIZON, and PETRA, is a chemical and oil products tanker currently sailing under the reported flag of Guinea that completed four confirmed aviation fuel deliveries to Myanmar between October 2024 and December 2025, with two further reported or suspected deliveries in 2026. The United States <a href="https://ofac.treasury.gov/recent-actions/20240627">designated the vessel</a> in June 2024 under Iran sanctions four months before its first documented delivery to Yangon. Despite United States sanctions, satellite imagery and maritime tracking document instances of the tanker loading fuel at Bandar Abbas, Iran while transmitting <a href="https://gcaptain.com/sanctions-seizures-and-the-limits-of-maritime-visibility/">falsified positioning signals</a> and discharged aviation fuel at the Myan Oil Terminal in Thilawa, including <a href="https://www.reuters.com/graphics/IRAN-MYANMAR/JET-FUEL/jnpwkonqrpw/">more than 16,000 metric tonnes</a> in October 2025 and approximately <a href="https://www.jpost.com/middle-east/iran-news/article-912857">113,000 barrels</a> in December 2025. Reuters and Justice For Myanmar report that the December 2025 cargo was misrepresented as South African diesel in commercial and import documents. Its arrival preceded deadly airstrikes, including the 10 December 2025 attack on Mrauk U General Hospital that killed <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">at least 33 civilians</a>, the use of this particular cargo in that attack has not been established. Registered owner Amethyst Maritime Ventures SA and manager Sea Route Ship Management FZE operate from the Hamriyah Free Zone in the United Arab Emirates, while the United Kingdom, European Union, Canada, and Australia have not <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">sanctioned the vessel</a> as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>MARIS (formerly REEF, BALTIC HORIZON, and PETRA)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Chemical and oil products tanker (built 2003, 144 metres length overall, 23 metres beam, 18,736 deadweight tonnage)</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>IMO 9263382, MMSI 632001083, Flag of Guinea (reported as false in Equasis by Justice For Myanmar), Callsign 3X2058 (formerly flagged in Panama under MMSI 352004038 and callsign 3E5422)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Registered owner: Amethyst Maritime Ventures SA (Hamriyah Free Zone, Sharjah, United Arab Emirates). ISM and commercial manager: Sea Route Ship Management FZE (Office E 26F 15, P1 ELOB, Hamriyah Free Zone, Sharjah, United Arab Emirates, IMO company number 6233526).</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Sanctioned by the United States in June 2024. Not sanctioned by the United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>MARIS serves as a core maritime transport vessel in the covert supply chain delivering sanctioned Iranian aviation fuel to the Myanmar military. Operating under the name REEF, the tanker completed <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">three documented aviation fuel deliveries</a> through October 2025 and <a href="https://www.reuters.com/graphics/IRAN-MYANMAR/JET-FUEL/jnpwkonqrpw/">a fourth in December 2025</a>, with two further reported or suspected deliveries in 2026 under the names REEF and MARIS. Iranian origin is documented for some cargoes and suspected for others. Together with NOBLE, a tanker under the same management, MARIS enabled Iran to become <a href="https://www.jpost.com/middle-east/iran-news/article-912857">a major supplier</a> of aviation fuel to the Myanmar military junta from 2024 onward, supplying fuel at substantial risk of military end use.</p>
+      <p>MARIS has been identified in investigations of a shadow fleet network associated with suspected sanctions evasion and deceptive maritime activity. After the United States Office of Foreign Assets Control designated the tanker in June 2024 under its former name BALTIC HORIZON, the vessel was renamed REEF, began broadcasting a Guinea flag reported by JFM as <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">false in registries</a>, and was subsequently renamed MARIS in 2026. During its voyages between the Persian Gulf and the Andaman Sea, the tanker was reported in documented instances to have manipulated its Automatic Identification System transponder to broadcast <a href="https://gcaptain.com/sanctions-seizures-and-the-limits-of-maritime-visibility/">false locations</a> near Iraq and Bangladesh while physically loading at Iranian state oil berths and discharging aviation fuel into Myanmar storage infrastructure.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>2026 Vessel Renaming and Gulf of Oman Operations</h3>
+      <p>In 2026, IMO 9263382 was renamed <a href="https://www.vesselfinder.com/vessels/details/9263382">MARIS</a> while retaining its broadcast Guinea flag, MMSI 632001083, and callsign 3X2058. Automatic Identification System records report the tanker departing <a href="https://www.marinetraffic.com/en/ais/details/ships/shipid:8849399/mmsi:632001083/imo:9263382/vessel:MARIS">Sohar Anchorage</a> in Oman on 25 August 2026 and later transmitting signals off Shinas, Oman in the Gulf of Oman in November 2026. However, a SynMax social media post reportedly showed <a href="https://x.com/SynMaxInt/status/2117665787842294106">MARIS berthed in Yangon</a> on 12 September 2026 while its transponder reportedly broadcast false coordinates. The sighting alone does not establish cargo contents. Despite its sequential name changes, the United States Office of Foreign Assets Control Specially Designated Nationals List still records the tanker under its former names <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=47321">BALTIC HORIZON</a> and PETRA, the permanent IMO number identifies the same vessel despite subsequent renaming.</p>
+
+      <p><a href="https://rynda.io/vessels/9263382-reef">Rynda's record for IMO 9263382</a> under the former name REEF reports 25 inspections and zero recorded detentions over the preceding 36 months. Its unusually high reported count of 989 deficiencies is uncorroborated and should not be treated as definitive.</p>
+
+      <h3>December 2025 Iranian Jet Fuel Delivery and Trade Fraud</h3>
+      <p>In December 2025, MARIS (then named REEF) arrived at the Myan Oil Terminal in Thilawa carrying approximately <a href="https://www.jpost.com/middle-east/iran-news/article-912857">113,000 barrels</a>, or roughly 15,000 metric tonnes, of Iranian aviation fuel. According to Reuters and JFM, Myanmar energy broker <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Dynamic Wave</a> Company Limited was involved in a reported 15.8 million United States dollar sales contract with Thailand registered Tawan-Oil Trading Co., Ltd. describing the fuel as South African diesel. The contractual authorization covered 121,200 barrels, distinct from the approximately 113,000 barrels reportedly delivered. Reuters reported that United Nations trade statistics and Vortexa shipping data showed no recorded diesel trade between South Africa and Myanmar in 2025. Following a confidential meeting on 26 November 2025, the Myanmar military junta's <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Foreign Exchange Supervisory Committee</a> issued a letter dated <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">30 November 2025</a> concerning import documentation that would describe the shipment as diesel rather than jet fuel. The authorization does not itself prove payment completion. The fuel arrived in Myanmar during a month of intensified military bombardment, including the 10 December 2025 airstrike on Mrauk U General Hospital in Rakhine State that killed at least 33 civilians. The timing does not establish that this cargo was used in that attack.</p>
+
+      <h3>2024 to 2026 Covert Shipments and AIS Spoofing</h3>
+      <p>The investigations document <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">four confirmed aviation fuel deliveries through December 2025</a> (including the December shipment documented by Reuters), and two further reported or suspected deliveries in 2026:</p>
+      <ul>
+        <li><strong>September 2026 Reported Sighting:</strong> SynMax reportedly identified the vessel, newly renamed MARIS, berthed alongside in Yangon on <a href="https://x.com/SynMaxInt/status/2117665787842294106">12 September 2026</a> while its Automatic Identification System transponder reportedly broadcast false positions. Cargo contents are not established by this sighting alone, <a href="https://www.reuters.com/business/energy/iran-ships-some-lpg-jet-fuel-despite-us-blockade-data-shows-2026-10-16/">Reuters separately reported continued Iranian jet fuel deliveries to Myanmar in 2026</a>.</li>
+        <li><strong>February 2026 Suspected Shipment:</strong> SynMax analysis reported the tanker loading at the National Iranian Oil Refining and Distribution Company berth in Bandar Abbas on 20 and 21 January 2026 and subsequently berthed in Yangon from <a href="https://gcaptain.com/sanctions-seizures-and-the-limits-of-maritime-visibility/">10 to 12 February 2026</a> while broadcasting spoofed coordinates off Chittagong, Bangladesh. The reported movement is consistent with fuel supply activity, but cargo contents are not independently confirmed.</li>
+        <li><strong>December 2025 Shipment:</strong> Loaded aviation fuel in Iran and discharged approximately <a href="https://www.jpost.com/middle-east/iran-news/article-912857">15,000 metric tonnes</a> (113,000 barrels) at the Myan Oil Terminal in Thilawa using falsified South African diesel import documentation.</li>
+        <li><strong>October 2025 Shipment:</strong> Loaded fuel at Bandar Abbas, Iran from 15 to 17 September 2025 while broadcasting geometric loitering tracks more than 750 kilometres away off Iraq, then delivered <a href="https://www.reuters.com/graphics/IRAN-MYANMAR/JET-FUEL/jnpwkonqrpw/">more than 16,000 metric tonnes</a> of aviation fuel to Thilawa on 2 October 2025.</li>
+        <li><strong>July 2025 Shipment:</strong> Completed a confirmed aviation fuel delivery to the Myan Oil Terminal in Thilawa while disguising its route between the Persian Gulf and Myanmar through <a href="https://gcaptain.com/sanctions-seizures-and-the-limits-of-maritime-visibility/">transponder manipulation</a>.</li>
+        <li><strong>October 2024 Shipment:</strong> Delivered its first documented aviation fuel cargo to Myanmar four months after the United States designated the vessel under Iran sanctions.</li>
+      </ul>
+      <p>In documented instances, SynMax reported that the tanker transmitted falsified positions off <a href="https://gcaptain.com/sanctions-seizures-and-the-limits-of-maritime-visibility/">Iraq and Bangladesh</a> while loading at Iranian state oil berths and discharging in Yangon.</p>
+
+      <h3>June 2024 United States Sanctions Designation</h3>
+      <p>On 27 June 2024, the United States Office of Foreign Assets Control designated IMO 9263382, then named BALTIC HORIZON, pursuant to <a href="https://ofac.treasury.gov/recent-actions/20240627">Executive Order 13846</a> for operating in Iran's petroleum and petrochemical sector. Following the designation, the vessel changed its name to REEF, began broadcasting a Guinea flag reported by JFM as <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">false in registries</a>, and subsequently adopted the name MARIS while continuing to service sanctioned supply routes.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Amethyst Maritime Ventures SA:</strong> Registered owner of MARIS (IMO 9263382), domiciled in the Hamriyah Free Zone in Sharjah, United Arab Emirates, at the same reported address as Sea Hill Maritime SA. Its jurisdiction of incorporation remains unverified.</li>
+        <li><strong>Sea Route Ship Management FZE:</strong> Commercial and International Safety Management operator of MARIS, as reported by <a href="https://magicport.ai/owners-managers/united-arab-emirates/sea-route-ship-management-fze">MagicPort</a>, based in the Hamriyah Free Zone in Sharjah, United Arab Emirates (IMO company number 6233526), which is identified as managing both MARIS and the tanker <a href="https://www.business-humanrights.org/en/latest-news/myanmar-justice-for-myanmar-calls-for-coordinated-sanctions-on-vessels-and-companies-allegedly-linked-to-aviation-fuel-supply-to-the-junta-incl-cos-non-responses/">NOBLE</a>.</li>
+        <li><strong>NOBLE and Sea Hill Maritime SA:</strong> Chemical and oil products tanker under the same reported management (IMO 9162928) and its registered owner, which share corporate registration addresses and ship management with MARIS and have been identified in investigations of Iranian aviation fuel deliveries to Myanmar.</li>
+        <li><strong>National Iranian Oil Refining and Distribution Company and National Iranian Oil Company:</strong> Iranian state oil entities associated with the Bandar Abbas petroleum sector, the precise operator of each loading berth has not been independently established.</li>
+        <li><strong>Myan Oil Terminal Company Limited:</strong> Operator of the Thilawa Port storage facility near Yangon where MARIS discharged its Iranian aviation fuel cargoes into Myanmar's military supply network.</li>
+        <li><strong>Dynamic Wave Company Limited and Tawan-Oil Trading Co., Ltd.:</strong> Myanmar proxy importer and Thailand registered trading intermediary identified in the <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">reported trade fraud</a> involving documentation describing MARIS's December 2025 Iranian aviation fuel cargo as South African diesel.</li>
+        <li><strong>Foreign Exchange Supervisory Committee:</strong> Myanmar military junta authorization body that approved <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">foreign currency allocation</a> and falsified diesel import documentation for MARIS's December 2025 aviation fuel shipment.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>MARIS (IMO 9263382)</strong>
+              <span class="sd">Designated by the United States in June 2024 under former name BALTIC HORIZON for Iranian petroleum transport.</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Amethyst Maritime Ventures SA</strong>
+              <span class="sd">UAE-domiciled registered owner of MARIS sharing a reported Sharjah Free Zone address with Sea Hill Maritime SA.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Sea Route Ship Management FZE</strong>
+              <span class="sd">Designated by the United States on 27 June 2024 under <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=47325">Executive Order 13846</a> in connection with Iranian petroleum and petrochemical transactions, identified as manager of MARIS and NOBLE.</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>NOBLE (IMO 9162928)</strong>
+              <span class="sd">Designated by the United States in 2024 under the former name <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=47319">ASTRA</a>, tanker under the same reported management.</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> United States Office of Foreign Assets Control listings for IMO 9263382 still reflect the legacy name BALTIC HORIZON rather than its newer names REEF and MARIS, although its permanent IMO number remains identifiable. Registered owner Amethyst Maritime Ventures SA has no identified designation in the five profiled jurisdictions. Furthermore, the United Kingdom, European Union, Canada, and Australia have not designated these entities, leaving a multilateral enforcement gap.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>26 October 2026:</strong> Justice For Myanmar <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">exposed fraudulent trade documentation</a> used to mask MARIS's Iranian jet fuel deliveries and demanded multi-jurisdictional sanctions.</li>
+        <li><strong>9 March 2026:</strong> The Business &amp; Human Rights Resource Centre <a href="https://www.business-humanrights.org/en/latest-news/myanmar-justice-for-myanmar-calls-for-coordinated-sanctions-on-vessels-and-companies-allegedly-linked-to-aviation-fuel-supply-to-the-junta-incl-cos-non-responses/">recorded contact difficulties</a>: <a href="https://www.business-humanrights.org/en/latest-news/amethyst-maritime-ventures-sa-could-not-be-contacted/">Amethyst Maritime Ventures SA</a> and <a href="https://www.business-humanrights.org/en/latest-news/sea-route-ship-management-fze-could-not-be-contacted/">Sea Route Ship Management FZE</a> could not be contacted regarding fuel supply queries.</li>
+        <li><strong>23 February 2026:</strong> Justice For Myanmar <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">called for coordinated sanctions</a> across five jurisdictions. JFM separately submitted evidence to the Australian Parliament, the precise submission date is unverified.</li>
+        <li><strong>25 January 2026:</strong> Amnesty International <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">published satellite tracking</a> documenting multiple Iranian fuel deliveries to Myanmar by the vessel.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Impose Multilateral Sanctions:</strong> The United Kingdom, European Union, Canada, and Australia should consider designating MARIS, Amethyst Maritime Ventures SA, and Sea Route Ship Management FZE, the United States should assess Amethyst for designation where legal criteria are met.</li>
+        <li><strong>Update United States Records:</strong> The Office of Foreign Assets Control should update Entry 47321 with current vessel aliases REEF and MARIS and assess the registered owner for designation where legal criteria are met.</li>
+        <li><strong>Enact Export Bans:</strong> Partner governments should formalize comprehensive bans on aviation fuel transfers targeting deceptive shipping routes.</li>
+        <li><strong>Revoke Certifications:</strong> Flag states and classification registries should investigate documented Automatic Identification System manipulation and consider certification revocation where legally warranted.</li>
+        <li><strong>Strengthen Transit Oversight:</strong> Persian Gulf and Indian Ocean transit states should consider inspections and asset restrictions where authorized by applicable law.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>November 2026</td>
+            <td>Automatic Identification System records show IMO 9263382 operating under its new name MARIS in the <a href="https://www.marinetraffic.com/en/ais/details/ships/shipid:8849399/mmsi:632001083/imo:9263382/vessel:MARIS">Gulf of Oman</a> and Arabian Sea following its return from Southeast Asia.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Investigative reporting reveals that MARIS's December 2025 cargo of approximately <a href="https://www.jpost.com/middle-east/iran-news/article-912857">113,000 barrels</a> of Iranian jet fuel was disguised as South African diesel under a fraudulent 15.8 million United States dollar contract between Dynamic Wave Company Limited and Tawan-Oil Trading Co., Ltd.</td>
+          </tr>
+          <tr>
+            <td>12 September 2026</td>
+            <td>SynMax reportedly identifies <a href="https://x.com/SynMaxInt/status/2117665787842294106">MARIS berthed</a> alongside in Yangon while its transponder reportedly broadcasts false coordinates, the sighting does not establish cargo contents.</td>
+          </tr>
+          <tr>
+            <td>25 August 2026</td>
+            <td>MARIS departs <a href="https://www.marinetraffic.com/en/ais/details/ships/shipid:8849399/mmsi:632001083/imo:9263382/vessel:MARIS">Sohar Anchorage</a> in Oman under its broadcast Guinea flag and callsign 3X2058.</td>
+          </tr>
+          <tr>
+            <td>9 March 2026</td>
+            <td>Business &amp; Human Rights Resource Centre records <a href="https://www.business-humanrights.org/en/latest-news/myanmar-justice-for-myanmar-calls-for-coordinated-sanctions-on-vessels-and-companies-allegedly-linked-to-aviation-fuel-supply-to-the-junta-incl-cos-non-responses/">contact difficulties</a>: <a href="https://www.business-humanrights.org/en/latest-news/amethyst-maritime-ventures-sa-could-not-be-contacted/">Amethyst Maritime Ventures SA</a> and <a href="https://www.business-humanrights.org/en/latest-news/sea-route-ship-management-fze-could-not-be-contacted/">Sea Route Ship Management FZE</a> could not be contacted.</td>
+          </tr>
+          <tr>
+            <td>23 February 2026</td>
+            <td>Justice For Myanmar calls for <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> across five jurisdictions, evidence was separately submitted to the Australian Parliament (precise submission date unverified).</td>
+          </tr>
+          <tr>
+            <td>10 to 12 February 2026</td>
+            <td>SynMax analysis reports the vessel, then named REEF, <a href="https://gcaptain.com/sanctions-seizures-and-the-limits-of-maritime-visibility/">berthed in Yangon</a> after loading fuel at Bandar Abbas, Iran on 20 and 21 January 2026 while reportedly spoofing positioning signals off Chittagong, Bangladesh, cargo contents are not independently confirmed.</td>
+          </tr>
+          <tr>
+            <td>25 January 2026</td>
+            <td>Amnesty International publishes <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">satellite imagery</a> and maritime tracking verifying covert shipments of Iranian aviation fuel transported by the vessel to Myanmar while spoofing positioning signals.</td>
+          </tr>
+          <tr>
+            <td>December 2025</td>
+            <td>MARIS (then named REEF) discharges approximately <a href="https://www.jpost.com/middle-east/iran-news/article-912857">15,000 metric tonnes</a> of Iranian aviation fuel at the Myan Oil Terminal in Thilawa before intensified junta bombardment, including the 10 December 2025 airstrike on Mrauk U General Hospital that killed at least 33 civilians, use of this particular cargo in the attack is not established.</td>
+          </tr>
+          <tr>
+            <td>26 to 30 November 2025</td>
+            <td>The Myanmar junta's Foreign Exchange Supervisory Committee meets on 26 November and issues formal approval on <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">30 November 2025</a> concerning import documentation describing the incoming fuel as diesel instead of jet fuel.</td>
+          </tr>
+          <tr>
+            <td>2 October 2025</td>
+            <td>MARIS (then named REEF) discharges <a href="https://www.reuters.com/graphics/IRAN-MYANMAR/JET-FUEL/jnpwkonqrpw/">more than 16,000 metric tonnes</a> of aviation fuel at Thilawa Port after satellite imagery captures the vessel loading at Bandar Abbas, Iran from 15 to 17 September 2025 while broadcasting false positions off Iraq.</td>
+          </tr>
+          <tr>
+            <td>July 2025</td>
+            <td>MARIS (then named REEF) completes its second documented aviation fuel delivery (suspected Iranian origin) to the Myan Oil Terminal in Thilawa.</td>
+          </tr>
+          <tr>
+            <td>October 2024</td>
+            <td>MARIS (then named REEF) delivers its first documented shipment of aviation fuel associated with suspected Iranian origin to Myanmar four months after United States sanctions designation.</td>
+          </tr>
+          <tr>
+            <td>27 June 2024</td>
+            <td>The United States Office of Foreign Assets Control designates IMO 9263382, then named BALTIC HORIZON, pursuant to <a href="https://ofac.treasury.gov/recent-actions/20240627">Executive Order 13846</a> for operating in Iran's petroleum sector.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>SynMax Maritime, <a href="https://x.com/SynMaxInt/status/2117665787842294106"><em>Social media post concerning reported MARIS sighting in Yangon (descriptive title)</em></a>, publication date unverified.</li>
+        <li>Reuters (via Baird Maritime), <a href="https://www.bairdmaritime.com/security/incidents/piracy/feature-how-a-ghost-tanker-and-fake-contracts-sneaked-iranian-jet-fuel-past-sanctions-to-myanmar"><em>How a ghost tanker and fake contracts sneaked Iranian jet fuel past sanctions to Myanmar</em></a>, 27 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>Reuters (via The Jerusalem Post), <a href="https://www.jpost.com/middle-east/iran-news/article-912857"><em>How purchases of sanctioned Iranian jet fuel were disguised by Myanmar</em></a>, 26 October 2026.</li>
+        <li>Business &amp; Human Rights Resource Centre, <a href="https://www.business-humanrights.org/en/latest-news/myanmar-justice-for-myanmar-calls-for-coordinated-sanctions-on-vessels-and-companies-allegedly-linked-to-aviation-fuel-supply-to-the-junta-incl-cos-non-responses/"><em>Myanmar: Justice For Myanmar calls for coordinated sanctions on vessels and companies allegedly linked to aviation fuel supply to the junta (incl. cos. non-responses)</em></a>, 23 February 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice For Myanmar calls for new and coordinated sanctions on junta's aviation fuel supply chain</em></a>, 23 February 2026.</li>
+        <li>gCaptain (sponsored SynMax analysis), <a href="https://gcaptain.com/sanctions-seizures-and-the-limits-of-maritime-visibility/"><em>Sanctions, Seizures, and the Limits of Maritime Visibility</em></a>, 23 February 2026.</li>
+        <li>The Maritime Executive, <a href="https://maritime-executive.com/article/iranian-jet-fuel-is-powering-myanmar-junta-s-civil-war"><em>Iranian Jet Fuel is Powering Myanmar Junta's Civil War</em></a>, 27 January 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet fuel used in deadly air strikes flowing in on 'ghost ships' with suspected links to Iran</em></a>, 25 January 2026.</li>
+        <li>U.S. Department of the Treasury, <a href="https://ofac.treasury.gov/recent-actions/20240627"><em>Iran-related Designations</em></a>, 27 June 2024.</li>
+        <li>U.S. Department of the Treasury, <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=47321"><em>Sanctions List Search: BALTIC HORIZON (IMO 9263382)</em></a>, accessed 2026.</li>
+        <li>MarineTraffic, <a href="https://www.marinetraffic.com/en/ais/details/ships/shipid:8849399/mmsi:632001083/imo:9263382/vessel:MARIS"><em>MARIS (IMO 9263382) Vessel Details and AIS Tracking</em></a>, accessed 2026.</li>
+        <li>VesselFinder, <a href="https://www.vesselfinder.com/vessels/details/9263382"><em>MARIS, Chemical/Oil Products Tanker (IMO 9263382)</em></a>, accessed 2026.</li>
+        <li>Reuters, <a href="https://www.reuters.com/graphics/IRAN-MYANMAR/JET-FUEL/jnpwkonqrpw/"><em>Iran’s shadow fleet is fueling the Myanmar junta’s air war</em></a>, 26 January 2026.</li>
+        <li>U.S. Department of the Treasury, <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=47325"><em>Sanctions List Search: Sea Route Ship Management FZE</em></a>, accessed 2026.</li>
+        <li>U.S. Department of the Treasury, <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=47319"><em>Sanctions List Search: ASTRA (IMO 9162928)</em></a>, accessed 2026.</li>
+        <li>MagicPort, <a href="https://magicport.ai/owners-managers/united-arab-emirates/sea-route-ship-management-fze"><em>Sea Route Ship Management FZE — Fleet, Contacts &amp; Sanctions</em></a>, undated vessel-management database.</li>
+        <li>Business &amp; Human Rights Resource Centre, <a href="https://www.business-humanrights.org/en/latest-news/amethyst-maritime-ventures-sa-could-not-be-contacted/"><em>Amethyst Maritime Ventures SA could not be contacted</em></a>, 9 March 2026.</li>
+        <li>Business &amp; Human Rights Resource Centre, <a href="https://www.business-humanrights.org/en/latest-news/sea-route-ship-management-fze-could-not-be-contacted/"><em>Sea Route Ship Management FZE could not be contacted</em></a>, 9 March 2026.</li>
+        <li>Rynda, <a href="https://rynda.io/vessels/9263382-reef"><em>REEF (IMO 9263382)</em></a>, undated vessel record.</li>
+        <li>Reuters, <a href="https://www.reuters.com/business/energy/iran-ships-some-lpg-jet-fuel-despite-us-blockade-data-shows-2026-10-16/"><em>Iran ships some LPG, jet fuel despite US blockade, data shows</em></a>, 16 October 2026.</li>
+      </ul>
+    </section>
+
+  </div>
+
+ 
+</article>
+</body>
+</html>
