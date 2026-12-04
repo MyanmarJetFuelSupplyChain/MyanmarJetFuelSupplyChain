@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 4.2: Krung Thai Bank Public Company Limited</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Krung Thai Bank Public Company Limited</h1>
+    <div class="entity-aka">Also known as Krungthai Bank (KTB)</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Krung Thai Bank Public Company Limited (KTB) is a Thai state owned commercial bank whose direct majority shareholder is the <a href="https://krungthai.com/en/investor-relations/shareholders-information/shareholders-list">Financial Institutions Development Fund</a>. CB Energy Co. Ltd., a primary Thailand registered supplier in Myanmar's aviation fuel network, held accounts at KTB that received <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">over US$40 million</a> from National Energy Prime Aviation Services Co. Ltd. (NEPAS) and additional payments from Asia Sun Group affiliates Swan Energy and Myan-Oil routed via United Amara Bank in 2023. Basic due diligence on Myanmar corporate records could have revealed that these buyers were directly tied to the military junta's aviation fuel supply chain. Separately, KTB maintained <a href="https://www.banktrack.org/article/banking_on_terror_asean_banks_fuelling_myanmar_junta_s_international_crimes">nostro accounts</a> for junta controlled state banks Myanma Foreign Trade Bank (MFTB) and Myanma Economic Bank (MEB) and was reported to operate a <a href="https://krungthai.com/en/contact-us/foreign-branch">representative office</a> in Yangon. The current status of the office and both correspondent relationships has not been independently confirmed. KTB has not been sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Krung Thai Bank Public Company Limited (also known as Krungthai Bank)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>State owned commercial bank listed on the Stock Exchange of Thailand (SET)</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Bangkok, Thailand. Registered address: Nana Nua Building, Floor 6, 35 Sukhumvit Road, Bangkok 10110, Thailand. Yangon Representative Office: CentrePoint Tower, 7th Floor, No. 65 Corner of Sule Pagoda Road and Merchant Street, Kyauktada Township, Yangon, Myanmar. SWIFT/BIC: KRTHTHBK. GIIN: I4QCEN.00000.LE.764</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Direct majority shareholder: Financial Institutions Development Fund (FIDF), a statutory fund established within the <a href="https://www.fpo.go.th/main/getattachment/Department/Bureau-of-Legal-Affairs/11/2494/CNT0017288-1.pdf.aspx">Bank of Thailand</a> with separate legal personality. FIDF holds <a href="https://financialfilings.com/filings/krung-thai-bank-public-company-limited/audit-report-information/2026/48691588/">55.05 percent of paid-up ordinary and preferred shares (7,696,248,833 ordinary shares)</a>, confirmed in the 2025 financial statements, the reported 23 September 2026 record date has not been independently verified. Chairman of the Board of Directors: <a href="https://www.sec.or.th/EN/Pages/AboutUs/SEC_Lavaron.aspx">Lavaron Sangsnit</a></td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>KTB served as the Thai receiving bank for the documented CB Energy aviation fuel payments during calendar year 2023. Thailand registered aviation fuel broker CB Energy Co. Ltd. maintained corporate accounts at KTB into which Myanmar based importers deposited payments routed through <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">United Amara Bank</a> (UAB). Through this banking channel, KTB processed more than US$40 million in direct payments from NEPAS to CB Energy, alongside portions of over US$15 million transferred by Asia Sun Group proxy buyers Swan Energy Company Limited and Myan-Oil Company Limited.</p>
+      <p>Although KTB did not transact directly with the Myanmar buyers, standard counterparty due diligence on CB Energy's customers could have exposed their central role in supplying jet fuel to the Myanmar military. Swan Energy publicly advertised on its own website that it supplied 10,000 metric tons of aviation fuel monthly, which it claimed represented 100 percent of Myanmar's market share. Basic checks of Myanmar corporate registry filings could also have identified that NEPAS, Swan Energy, and Myan-Oil operated within the junta controlled aviation fuel network supplying fuel to the military, raising risks of use in unlawful airstrikes against civilians.</p>
+      <p>Beyond the aviation fuel payment channel, KTB provided international financial connectivity to Myanmar's military authorities by holding <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">nostro accounts</a> for both MFTB and MEB. These foreign exchange intermediary accounts enabled junta controlled state banks to execute cross border transactions and repatriate state revenues. Following intense international scrutiny of Thai banks in 2024 and updated Thai regulatory directives, subsequent investigations documented Myanmar's military procurement network misclassifying aviation fuel as high speed diesel and routing payments through layered proxy companies in Thailand and the United Arab Emirates, while May 2025 reporting did not identify public confirmation that KTB had terminated its <a href="https://www.banktrack.org/article/banking_on_terror_asean_banks_fuelling_myanmar_junta_s_international_crimes">MFTB and MEB</a> nostro relationships. Their current status has not been independently established.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+      <h3>Shift to Trade Fraud and Proxy Networks Following 2024 Banking Scrutiny (2024 to 2026)</h3>
+      <p>Following heightened scrutiny of Thai financial institutions in 2024, investigations documented misleading trade documentation and payment arrangements in Myanmar's military procurement network, a direct causal link to that scrutiny has not been established. From December 2024 to November 2025, six commercial import records for junta linked entities documented over <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">843,000 barrels</a> of aviation fuel valued at US$109.5 million by misclassifying the cargo as high speed diesel. These records concern three Dynamic Wave contracts with Tawan-Oil Trading in Thailand and three PP Petroleum records, including documentation identifying NEC Trading LLC in the United Arab Emirates. The seller is not independently established for every PP Petroleum record. Contractual payment instructions and foreign exchange approvals do not establish completed transfers, and the investigation does not establish that these arrangements replaced KTB's earlier payment channel. May 2025 reporting identified KTB's <a href="https://www.banktrack.org/article/banking_on_terror_asean_banks_fuelling_myanmar_junta_s_international_crimes">Yangon representative office</a>, the current status of that office and CB Energy's accounts has not been independently confirmed.</p>
+
+      <h3>Historical Nostro Accounts for Sanctioned State Banks and Unconfirmed Current Status (2021 to 2026)</h3>
+      <p>KTB provided <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">nostro accounts</a> for the junta controlled Myanma Foreign Trade Bank (MFTB) and Myanma Economic Bank (MEB), facilitating cross border settlements and foreign currency repatriation. While MFTB and MEB faced international sanctions from Canada, the United States, and Australia, and CIMB terminated accounts with MFTB and Myanma Investment and Commercial Bank (MICB), and Kasikorn Bank terminated services to MFTB, May 2025 reporting stated that KTB <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes">had not publicly confirmed</a> closing its relationships with MFTB or MEB. Their status as of December 2026 remains unverified.</p>
+
+      <h3>Facilitation of 2023 Aviation Fuel Proceeds Through CB Energy Accounts</h3>
+      <p>In 2023, KTB acted as the Thai receiving bank for CB Energy Co. Ltd., processing over <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">US$40 million</a> from NEPAS and a share of more than US$15 million from Asia Sun Group proxies Swan Energy Company Limited and Myan-Oil Company Limited sent via United Amara Bank (UAB). Standard due diligence could have flagged these buyers' deep integration with the military's fuel network, given that Swan Energy publicly advertised supplying <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">10,000 metric tons</a> of jet fuel monthly, which it claimed represented 100 percent of Myanmar's market share.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>CB Energy Co. Ltd.:</strong> Thailand registered fuel supplier holding KTB accounts that received <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">over US$40 million</a> from NEPAS and additional funds from Asia Sun affiliates in 2023.</li>
+        <li><strong>United Amara Bank (UAB):</strong> Myanmar private commercial bank managing outgoing wire transfers from NEPAS and Asia Sun proxies into CB Energy's KTB accounts.</li>
+        <li><strong>National Energy Prime Aviation Services Co. Ltd. (NEPAS):</strong> Primary Myanmar aviation fuel importer, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">reported to be owned 51 percent by Myanma Petrochemical Enterprise and 49 percent by Prime Aviation Services Company Limited</a>, following the transfer of the former Shoon-linked shareholding, transferring <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">more than US$40 million</a> via UAB to KTB in 2023.</li>
+        <li><strong>Swan Energy Company Limited and Myan-Oil Company Limited:</strong> Asia Sun Group proxy importers channeling a combined share of <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">over US$15 million</a> to CB Energy's KTB accounts in 2023.</li>
+        <li><strong>Myanma Foreign Trade Bank (MFTB) and Myanma Economic Bank (MEB):</strong> Junta controlled state banks for which KTB maintained <a href="https://www.banktrack.org/article/banking_on_terror_asean_banks_fuelling_myanmar_junta_s_international_crimes">nostro accounts</a> with no public confirmation of termination identified in May 2025 reporting, current status unverified.</li>
+        <li><strong>Kasikorn Bank:</strong> Thai commercial bank handling parallel flows for Tawan-Oil Trading and reported to have terminated services to MFTB, closure of a MICB account is not established by the cited UN passage.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Krung Thai Bank Public Company Limited</strong>
+              <span class="sd">Thai state owned commercial bank majority owned by FIDF that received CB Energy aviation fuel proceeds and held MFTB and MEB nostro accounts.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>CB Energy Co. Ltd.</strong>
+              <span class="sd">Thailand registered fuel broker whose KTB accounts received over US$40 million from NEPAS and additional payments from Swan Energy and Myan-Oil during 2023.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>United Amara Bank (UAB)</strong>
+              <span class="sd">Myanmar private bank that routed outgoing aviation fuel payments from NEPAS and Asia Sun proxies to CB Energy at KTB.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>National Energy Prime Aviation Services Co. Ltd. (NEPAS)</strong>
+              <span class="sd">Primary Myanmar aviation fuel importer jointly operated by MPE and Asia Sun Group that sent over US$40 million to CB Energy at KTB.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Foreign Trade Bank (MFTB)</strong>
+              <span class="sd">Junta controlled state bank designated by Canada in 2012, the United States in June 2023, and Australia in February 2024 that held nostro accounts at KTB.</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Economic Bank (MEB)</strong>
+              <span class="sd">Junta controlled state bank designated by Canada in October 2023 that became the military's primary foreign currency bank and held nostro accounts at KTB.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> No direct designation of KTB, CB Energy, UAB or NEPAS has been identified by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026. Despite the United States issuing an official <a href="https://home.treasury.gov/news/press-releases/jy1701">jet fuel determination</a> in August 2023 authorizing sanctions against any person operating in Myanmar's jet fuel sector, authorities have not directly designated CB Energy or NEPAS in the five profiled jurisdictions. <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates">The United Kingdom designated Swan Energy and Myan-Oil in October 2024</a>, Swan Energy is also designated by Canada.</p>
+        <p><strong>Correspondent Banking and Control Rule Failures:</strong> Major coordination gaps also persist across the Myanmar state banks that held nostro accounts at KTB. While the United States, Canada, and Australia sanctioned MFTB, the United Kingdom and European Union have not explicitly listed MFTB or MEB. Although both the United Kingdom and European Union designated the State Administration Council and apply legal <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">control principles</a> to junta controlled state enterprises, the applicability of ownership and control restrictions depends on the relevant legal tests, and current regional banking relationships with MEB require verification.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>26 October 2026:</strong> Justice For Myanmar published a <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">supply chain investigation</a> documenting six commercial import records worth US$109.5 million involving aviation fuel misdescribed as high speed diesel, with Dynamic Wave and PP Petroleum as proxy importers and Tawan-Oil Trading and NEC Trading LLC identified in contractual records, calling on governments to sanction all brokers, shippers, and banks facilitating the trade.</li>
+        <li><strong>24 May 2025:</strong> Justice For Myanmar published an <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes">investigative report</a>, republished by <a href="https://www.banktrack.org/article/banking_on_terror_asean_banks_fuelling_myanmar_junta_s_international_crimes">BankTrack</a> on 4 June 2025, reporting that KTB maintained a Yangon representative office and that public confirmation of closure of its MFTB and MEB nostro accounts had not been identified, urging regional banks to sever all ties with junta controlled financial institutions.</li>
+        <li><strong>30 December 2024:</strong> The Bank of Thailand and Anti-Money Laundering Office issued a <a href="https://www.bot.or.th/en/news-and-media/news/news-20241230.html">joint statement</a> reporting that some Thai financial institutions transacted with parties identified in the UN report but that the regulators had not established links to arms procurement. They reported compliance with existing Thai regulations while acknowledging uneven due diligence standards and described enhanced sanctions-related risk guidelines applicable from 27 December 2024. These findings do not constitute a bank-specific exoneration of KTB.</li>
+        <li><strong>July 2024:</strong> On 11 July 2024, KTB Senior Executive Vice President Pongsit Chaichutpornsuk spoke on behalf of the Thai Bankers' Association before Thailand's <a href="https://www.asahi.com/ajw/articles/15343547">parliamentary committee</a> on national security, stating that banks complied with existing rules but faced difficulties investigating indirect transactions and would comply with clearer government restrictions. Reuters reported that the five named banks did not respond to its requests for comment.</li>
+        <li><strong>26 June 2024:</strong> The United Nations Special Rapporteur on Myanmar published <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">Banking on the Death Trade</a>, naming KTB as the receiving bank for CB Energy's aviation fuel proceeds, documenting KTB's MFTB and MEB nostro accounts, and finding that basic corporate due diligence could have exposed the Myanmar buyers' military ties.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Engage FIDF and Relevant Thai Authorities:</strong> Governments maintaining bilateral relations with Thailand should engage FIDF, KTB's direct 55.05 percent shareholder, and relevant Thai authorities to seek verification of the status of MFTB and MEB nostro accounts and appropriate action on transactions linked to Myanmar aviation fuel.</li>
+        <li><strong>Require Public Disclosure of Account Closures and Myanmar Operations:</strong> Civil society organizations and institutional investors should formally demand that KTB's board of directors publish date specific verification of the status of MFTB and MEB correspondent accounts, the screening status of CB Energy's accounts, and human rights due diligence for its Yangon representative office.</li>
+        <li><strong>Publish Bank Specific Supervisory Audit Findings:</strong> The Bank of Thailand and Anti-Money Laundering Office should enforce their December 2024 <a href="https://www.bot.or.th/en/news-and-media/news/news-20241230.html">joint guidelines</a> by auditing KTB's Myanmar related trade finance and correspondent banking controls and publicly reporting compliance findings.</li>
+        <li><strong>Close Coordinated Sanctions Gaps Across Jurisdictions:</strong> The United States, United Kingdom, European Union, Canada, and Australia should harmonize sanctions against all Myanmar state owned banks including MEB and MFTB, consider designation of NEPAS and CB Energy and expansion of existing Swan Energy and Myan-Oil designations to remaining jurisdictions where legal criteria are met, and enforce ownership and control rules across financial intermediaries.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Justice For Myanmar publishes an <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">investigative report</a> documenting six commercial import records worth US$109.5 million for aviation fuel misdescribed as high speed diesel between December 2024 and November 2025, involving Dynamic Wave and PP Petroleum and contractual records identifying Tawan-Oil Trading and NEC Trading LLC. A direct causal link to earlier banking scrutiny or replacement of KTB's payment channel is not established.</td>
+          </tr>
+          <tr>
+            <td>23 September 2026</td>
+            <td>Official <a href="https://krungthai.com/en/investor-relations/shareholders-information/shareholders-list">shareholder disclosures</a> are reported to show FIDF holding 55.05 percent of KTB's paid-up ordinary and preferred shares, the precise record date has not been independently verified.</td>
+          </tr>
+          <tr>
+            <td>24 May 2025</td>
+            <td>Justice For Myanmar publishes investigative findings, republished by <a href="https://www.banktrack.org/article/banking_on_terror_asean_banks_fuelling_myanmar_junta_s_international_crimes">BankTrack</a> on 4 June 2025, reporting a Yangon representative office and no identified public confirmation of closure of KTB's MFTB and MEB nostro accounts.</td>
+          </tr>
+          <tr>
+            <td>30 December 2024</td>
+            <td>The Bank of Thailand and Anti-Money Laundering Office publish a <a href="https://www.bot.or.th/en/news-and-media/news/news-20241230.html">joint statement</a> describing their investigation and enhanced sanctions-related risk guidelines applicable from 27 December 2024.</td>
+          </tr>
+          <tr>
+            <td>11 July 2024</td>
+            <td>KTB Senior Executive Vice President Pongsit Chaichutpornsuk speaks on behalf of the Thai Bankers' Association before Thailand's <a href="https://www.asahi.com/ajw/articles/15343547">parliamentary committee</a> on national security that banks complied with existing rules but faced difficulties investigating indirect transactions and would comply with clearer government restrictions.</td>
+          </tr>
+          <tr>
+            <td>26 June 2024</td>
+            <td>The United Nations Special Rapporteur on Myanmar releases <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">Banking on the Death Trade</a>, identifying KTB as the Thai receiving bank for CB Energy's aviation fuel proceeds and documenting KTB's nostro accounts for MFTB and MEB.</td>
+          </tr>
+          <tr>
+            <td>27 October 2023</td>
+            <td>Canada imposes <a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html">targeted sanctions</a> on Myanma Economic Bank and prohibits shipping insurance for aviation fuel to Myanmar, extending the <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/myanmar.aspx?lang=eng">aviation fuel supply restrictions effective 27 January 2023</a>.</td>
+          </tr>
+          <tr>
+            <td>23 August 2023</td>
+            <td>The United States Department of the Treasury issues an official <a href="https://home.treasury.gov/news/press-releases/jy1701">jet fuel determination</a> authorizing sanctions against any individual or entity operating in Myanmar's jet fuel sector.</td>
+          </tr>
+          <tr>
+            <td>21 June 2023</td>
+            <td>The United States imposes <a href="https://ofac.treasury.gov/recent-actions/20230621">blocking sanctions</a> on Myanma Foreign Trade Bank and Myanma Investment and Commercial Bank, prompting the junta to shift international transactions to Myanma Economic Bank.</td>
+          </tr>
+          <tr>
+            <td>Calendar Year 2023</td>
+            <td>KTB receives <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">over US$40 million</a> from NEPAS and additional payments from Asia Sun Group proxies Swan Energy and Myan-Oil routed via United Amara Bank into corporate accounts held by CB Energy.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>Krungthai Bank Public Company Limited, <a href="https://krungthai.com/en/investor-relations/shareholders-information/shareholders-list"><em>Shareholders List</em></a>, 23 September 2026.</li>
+        <li>Justice For Myanmar (via BankTrack), <a href="https://www.banktrack.org/article/banking_on_terror_asean_banks_fuelling_myanmar_junta_s_international_crimes"><em>Banking on terror: ASEAN banks fuelling Myanmar junta's international crimes</em></a>, 4 June 2025.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes"><em>Companies in ASEAN Fuelling Myanmar Junta's International Crimes</em></a>, 24 May 2025.</li>
+        <li>Bank of Thailand and Anti-Money Laundering Office, <a href="https://www.bot.or.th/en/news-and-media/news/news-20241230.html"><em>Joint Statement Enhancing Policies and Operational Guidelines of Financial Institutions Regarding Transactions with High-Risk Countries and Managing Sanctions-Related Risks</em></a>, 30 December 2024.</li>
+        <li>Reuters (via Asahi Shimbun), <a href="https://www.asahi.com/ajw/articles/15343547"><em>Thai banks admit lack of capacity to investigate Myanmar weapon payments</em></a>, 12 July 2024.</li>
+        <li>United Nations Special Rapporteur on the situation of human rights in Myanmar, <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf"><em>Banking on the Death Trade: How Banks and Governments Enable the Military Junta in Myanmar</em></a>, UN Doc. A/HRC/56/CRP.7, 26 June 2024.</li>
+        <li>Government of Canada, <a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html"><em>Regulations Amending the Special Economic Measures (Burma) Regulations: SOR/2023-228</em></a>, 8 November 2023 (registered 27 October 2023).</li>
+        <li>U.S. Department of the Treasury, <a href="https://home.treasury.gov/news/press-releases/jy1701"><em>Treasury Expands Burma-Related Sanctions and Designates Additional Jet Fuel Suppliers in Burma</em></a>, 23 August 2023.</li>
+        <li>U.S. Department of the Treasury, <a href="https://ofac.treasury.gov/recent-actions/20230621"><em>Burma-related Designations and Designation Removal, Issuance of Burma-related General License</em></a>, 21 June 2023.</li>
+        <li>Nikkei Asia, <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore"><em>Myanmar military shifts arms financing to Thai banks from Singapore</em></a>, 26 June 2024.</li>
+        <li>Krungthai Bank, <a href="https://krungthai.com/en/contact-us/foreign-branch"><em>Foreign branch directory</em></a>, access not independently confirmed.</li>
+        <li>Krung Thai Bank (via FinancialFilings), <a href="https://financialfilings.com/filings/krung-thai-bank-public-company-limited/audit-report-information/2026/48691588/"><em>2025 audited financial statements</em></a>, 2026.</li>
+        <li>Government of Thailand, <a href="https://www.fpo.go.th/main/getattachment/Department/Bureau-of-Legal-Affairs/11/2494/CNT0017288-1.pdf.aspx"><em>Bank of Thailand Act, Section 29 ter</em></a>, undated English translation.</li>
+        <li>Securities and Exchange Commission, Thailand, <a href="https://www.sec.or.th/EN/Pages/AboutUs/SEC_Lavaron.aspx"><em>Lavaron Sangsnit</em></a>, accessed December 2026.</li>
+        <li>UK Foreign, Commonwealth and Development Office, <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates"><em>UK, EU and Canada impose new sanctions targeting Myanmar military regime and its associates</em></a>, 29 October 2024.</li>
+        <li>Global Affairs Canada, <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/myanmar.aspx?lang=eng"><em>Canadian Sanctions Related to Myanmar</em></a>, accessed December 2026.</li>
+        <li>United Nations Special Rapporteur (via Fair Finance Thailand), <a href="https://fairfinancethailand.org/media/hbvatsbm/a-hrc-56-crp-7.pdf"><em>Banking on the Death Trade: How Banks and Governments Enable the Military Junta in Myanmar</em></a>, 26 June 2024.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>

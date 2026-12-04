@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 4.1: United Amara Bank (UAB)</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">United Amara Bank (UAB)</h1>
+    <div class="entity-aka">UAB Bank Limited</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>United Amara Bank (UAB) is a private commercial bank in Myanmar that was the sole domestic financial intermediary identified in the UN-documented transactions totaling at least <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">USD 80 million</a> in documented Myanmar aviation fuel payments during 2023. UAB routed outgoing international transfers from five Myanmar purchasing entities, including National Energy Prime Aviation Services Co. Ltd. (NEPAS), its proxy Intraco, and three Asia Sun Group proxies, to Thai fuel sellers CB Energy Co. Ltd. and Tawan-Oil Trading Co. Ltd. via Krung Thai Bank and Kasikorn Bank. Founded by <a href="https://www.usasean.org/article/uk-canada-and-eu-imposed-more-sanctions">U Nay Aung</a>, who is also the founder of the sanctioned military conglomerate International Group of Entrepreneurs (IGE), UAB has documented historical links to IGE through overlapping board leadership, continuing beneficial control has not been established. In June 2024, the United Nations Special Rapporteur on the situation of human rights in Myanmar urged financial institutions to <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">freeze relationships</a> with UAB. Following a July 2025 inquiry by seven civil society organizations, Japanese payment network JCB Co. Ltd. faced <a href="https://www.justiceformyanmar.org/press-releases/japanese-payment-company-jcbs-silence-over-myanmar-military-linked-crony-bank-draws-civil-society-criticism">public criticism</a> in November 2025 for failing to address human rights risks tied to its partnership with UAB. UAB remains unsanctioned across all five major sanctioning jurisdictions as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>UAB Bank Limited (trading as United Amara Bank)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Private commercial bank (registered in Myanmar, privately owned)</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Myanmar, SWIFT/BIC UABMMMMY, UAB Tower, Times City, Kyun Taw Road, Kamayut Township, Yangon 11041, Myanmar</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Founded by U Nay Aung (Ne Aung) and Khin Moe Nyunt. Former board members included IGE CEO Than Win Swe and Thant Zin, neither appears on the current <a href="https://www.uab.com.mm/about-us/board-of-directors/">published board list</a>. Shares transferred on 8 March 2022 to Future Growth Investment Co. Ltd. and Capital Link Investment Co. Ltd.</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>United Amara Bank was the single domestic payment intermediary identified in the UN-documented transactions totaling at least <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">USD 80 million</a> in documented Myanmar aviation fuel purchases during calendar year 2023. Every payment mapped in the UN report moved from a Myanmar purchasing entity through UAB in Yangon to a commercial bank account in Thailand held by an aviation fuel supplier. By clearing outgoing international transfers for junta aligned fuel importers, UAB enabled the financial settlement of jet fuel shipments linked to the military procurement network that sustains <a href="https://www.justiceformyanmar.org/press-releases/japanese-payment-company-jcbs-silence-over-myanmar-military-linked-crony-bank-draws-civil-society-criticism">indiscriminate airstrikes</a> against civilians across Myanmar.</p>
+      <p>The <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">UN Special Rapporteur</a> mapped five Myanmar purchasers routing aviation fuel funds through UAB to two Thai suppliers. National Energy Prime Aviation Services Co. Ltd. (NEPAS) transferred more than USD 40 million directly through UAB to CB Energy Co. Ltd. at Krung Thai Bank. NEPAS proxy Intraco transferred more than USD 25 million through UAB to Tawan-Oil Trading Co. Ltd. at Kasikorn Bank. Three Asia Sun Group proxy entities, namely Swan Energy Company Limited, Myan-Oil Company Limited, and Rich Ray Trading Company Limited, transferred a combined total exceeding <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">USD 15 million</a> through UAB to CB Energy Co. Ltd. and Tawan-Oil Trading Co. Ltd. across the same Thai receiving banks.</p>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Myanmar Parent</th>
+            <th>Myanmar Purchaser</th>
+            <th>Myanmar Bank</th>
+            <th>Amount (Approx.)</th>
+            <th>Thai Fuel Seller</th>
+            <th>Receiving Bank</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>NEPAS</td>
+            <td>NEPAS (Direct)</td>
+            <td>United Amara Bank (UAB)</td>
+            <td>More than USD 40 million</td>
+            <td>CB Energy Co. Ltd.</td>
+            <td>Krung Thai Bank</td>
+          </tr>
+          <tr>
+            <td>NEPAS</td>
+            <td>Intraco (NEPAS proxy)</td>
+            <td>United Amara Bank (UAB)</td>
+            <td>More than USD 25 million</td>
+            <td>Tawan-Oil Trading Co. Ltd.</td>
+            <td>Kasikorn Bank</td>
+          </tr>
+          <tr>
+            <td>Asia Sun Group</td>
+            <td>Swan Energy</td>
+            <td>United Amara Bank (UAB)</td>
+            <td>More than USD 15 million (combined total for all three Asia Sun Group proxies)</td>
+            <td>CB Energy Co. Ltd.</td>
+            <td>Krung Thai Bank</td>
+          </tr>
+          <tr>
+            <td>Asia Sun Group</td>
+            <td>Myan-Oil</td>
+            <td>United Amara Bank (UAB)</td>
+            <td>Included in USD 15 million combined total above</td>
+            <td>CB Energy Co. Ltd.</td>
+            <td>Krung Thai Bank</td>
+          </tr>
+          <tr>
+            <td>Asia Sun Group</td>
+            <td>Rich Ray Trading</td>
+            <td>United Amara Bank (UAB)</td>
+            <td>Included in USD 15 million combined total above</td>
+            <td>Tawan-Oil Trading Co. Ltd.</td>
+            <td>Kasikorn Bank</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Basic corporate due diligence by UAB and its Thai correspondent counterparts could have identified the purchasers' ties to military aviation fuel procurement. Beyond its 2023 clearing role, UAB remains deeply embedded in Myanmar's military crony economy through its founding by <a href="https://www.irrawaddy.com/news/junta-crony/a-corrupt-business-empire-thrives-under-the-junta.html">U Nay Aung</a>, whose conglomerate IGE has supplied weapons, telecommunications infrastructure, and construction services to the Myanmar military.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>International Payment Network and Card Acquiring Ties (2025)</h3>
+      <p>United Amara Bank was reported in November 2025 to maintain international payment and card acquiring partnerships despite scrutiny over its ties to Myanmar military networks. UAB was identified in November 2025 as a local acquiring bank for Japanese payment company <a href="https://www.mekongwatch.org/PDF/pr_20251111_Eng.pdf">JCB Co. Ltd.</a> in Myanmar. In July 2025, seven civil society organizations raised human rights concerns with JCB regarding this relationship, followed by a public condemnation in November 2025 due to JCB's failure to respond as of November 2025. The partnership status and any subsequent response during 2026 have not been independently confirmed. Meanwhile, junta aligned fuel import operations shifted toward alternative proxy buyers and trade fraud schemes following earlier network exposures.</p>
+
+      <h3>February 2025 Foreign Currency Procurement</h3>
+      <p>Justice For Myanmar’s <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">October 2026 investigation</a> identifies UAB among four Myanmar banks involved in foreign currency procurement for Dynamic Wave’s 5 February 2025 aviation fuel purchase. The amount individually attributable to UAB and completion of any particular transfer have not been independently established. The wider six commercial records valued at USD 109.5 million should not be treated as UAB-specific payments.</p>
+
+      <h3>USD 80 Million in 2023 Aviation Fuel Transfers</h3>
+      <p>United Nations Special Rapporteur reporting documented approximately <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">USD 80 million</a> in aviation fuel transactions processed through UAB during 2023, which routed funds from Myanmar to commercial bank accounts in Thailand. Key transfers included over USD 40 million from National Energy Prime Aviation Services (NEPAS) to CB Energy Co. Ltd. at Krung Thai Bank, over USD 25 million from proxy Intraco to Tawan-Oil Trading Co. Ltd. at Kasikorn Bank, and over <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">USD 15 million</a> combined from Asia Sun Group proxies Swan Energy, Myan-Oil, and Rich Ray Trading. Swan Energy publicly reported supplying <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">10,000 metric tons</a> of aviation fuel monthly to Myanmar.</p>
+
+      <h3>Ownership Restructuring and Allegations of Continuing Control</h3>
+      <p>Founded in August 2010 by U Nay Aung and Khin Moe Nyunt, UAB originated as the financial arm of the <a href="https://www.financeuncovered.org/stories/euromoney-best-bank-award-myanmar">International Group of Entrepreneurs</a> (IGE), a conglomerate linked to the Myanmar military. Following European Union sanctions on IGE on 21 February 2022, U Nay Aung resigned from UAB's board on <a href="https://www.financeuncovered.org/stories/euromoney-best-bank-award-myanmar">25 February 2022</a>. On 8 March 2022, he and his wife transferred their shares to two newly formed holding companies, Future Growth Investment Co. Ltd. and Capital Link Investment Co. Ltd. Historical reporting identifies IGE Chief Executive Than Win Swe and Thant Zin as UAB directors. Neither appears on the bank's current <a href="https://www.uab.com.mm/about-us/board-of-directors/">published board list</a>, which lists Tint Thwin, Nay Aye, Win Htein Min, Koh Jit Kian (Philip Koh), George Lee Chern Chiang and Christopher Loh. Their departure dates have not been established. The bank's <a href="https://www.uab.com.mm/investors/our-reports/">2024 Sustainability Report</a> identifies the two investment companies in its ownership structure. Civil society organizations have raised concerns that the restructuring may preserve influence by Ne Aung and IGE, continuing beneficial ownership or control has not been independently established.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>National Energy Prime Aviation Services (NEPAS):</strong> Military junta joint venture that routed over <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">USD 40 million</a> directly through UAB to CB Energy Co. Ltd. in 2023.</li>
+        <li><strong>Intraco and Asia Sun Group Proxies:</strong> Network entities including Intraco, Swan Energy, Myan-Oil, and Rich Ray Trading that channeled over <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">USD 40 million</a> combined through UAB to Thai bank accounts.</li>
+        <li><strong>CB Energy Co. Ltd. and Tawan-Oil Trading Co. Ltd.:</strong> Fuel suppliers registered in Thailand receiving international payments routed from UAB.</li>
+        <li><strong>Krung Thai Bank and Kasikorn Bank:</strong> Commercial banks in Thailand receiving outgoing UAB transfers tied to aviation fuel imports.</li>
+        <li><strong>International Group of Entrepreneurs (IGE) and U Nay Aung:</strong> Sanctioned military conglomerate and founder whose senior leadership historically held board positions at UAB following an 8 March 2022 <a href="https://www.justiceformyanmar.org/press-releases/euromoney-gives-excellence-award-to-myanmar-military-linked-united-amara-bank">share transfer</a>.</li>
+        <li><strong>JCB Co. Ltd.:</strong> Japanese payment card company reported in November 2025 to maintain an <a href="https://www.mekongwatch.org/PDF/pr_20251111_Eng.pdf">acquiring partnership</a> with UAB.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>United Amara Bank (UAB)</strong>
+              <span class="sd">Private commercial bank in Myanmar that routed USD 80 million in 2023 aviation fuel payments.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>U Nay Aung (Ne Aung)</strong>
+              <span class="sd">UAB cofounder and IGE founder, sanctioned by <a href="https://www.canada.ca/en/global-affairs/news/2024/10/backgrounder--additional-sanctions.html">Canada in October 2024</a>.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>International Group of Entrepreneurs (IGE)</strong>
+              <span class="sd">Military conglomerate founded by U Nay Aung, sanctioned by the EU in February 2022, the <a href="https://www.gov.uk/government/news/uk-and-international-partners-target-myanmar-arms-dealers-and-military-financiers-with-new-sanctions">UK in October 2023</a>, and <a href="https://gazette.gc.ca/rp-pr/p2/2024/2024-11-06/html/sor-dors213-eng.html">Canada in October 2024</a>.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Asia Sun Group Company Limited</strong>
+              <span class="sd">Parent aviation fuel supplier sanctioned across all five jurisdictions between December 2022 and October 2024.</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Swan Energy, Myan-Oil, and Rich Ray Trading</strong>
+              <span class="sd">Asia Sun Group proxy entities sanctioned by the UK in October 2024, with the Canadian checkmark in this grouped row applying only to Swan Energy.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> United Amara Bank remains free of direct sanctions across the United States, United Kingdom, European Union, Canada, and Australia as of 1 December 2026. Although Canada sanctioned UAB cofounder U Nay Aung and the EU, UK, and Canada sanctioned his conglomerate IGE, the 8 March 2022 share transfers to holding entities raise questions about continuing ownership and control. Absence of an individual listing does not establish exemption from applicable ownership- or control-based restrictions. Furthermore, while the United Kingdom imposed asset freezes on UAB's four main aviation fuel clients in October 2024, UAB itself remains individually undesignated in the five profiled jurisdictions. The UN recommendation to freeze relationships is not a legally binding asset-freeze designation, the current status of international banking and card acquiring relationships requires verification.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>24 November 2026:</strong> Justice For Myanmar welcomed the United Kingdom's <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment">legislative pledge</a> to prohibit aviation fuel exports and supplies to Myanmar following the International Court of Justice genocide judgment, calling for coordinated sanctions across the entire fuel supply and financing chain.</li>
+        <li><strong>26 October 2026:</strong> Justice For Myanmar exposed <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> involving six commercial records worth USD 109.5 million for aviation fuel declared as high speed diesel through regional proxies, urging sanctions on junta financial and fuel networks.</li>
+        <li><strong>11 November 2025:</strong> Justice For Myanmar, Mekong Watch, and five Japanese civil society organizations issued a <a href="https://www.justiceformyanmar.org/press-releases/japanese-payment-company-jcbs-silence-over-myanmar-military-linked-crony-bank-draws-civil-society-criticism">joint statement</a> condemning JCB Co. Ltd. for ignoring a 17 July 2025 inquiry regarding its acquiring partnership with UAB.</li>
+        <li><strong>29 October 2024:</strong> The United Kingdom and Canada imposed <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates">coordinated sanctions</a> designating UAB cofounder U Nay Aung, IGE, and UAB's four key aviation fuel payment clients.</li>
+        <li><strong>26 June 2024:</strong> UN Special Rapporteur Tom Andrews published <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">report A/HRC/56/CRP.7</a> urging financial institutions to freeze relationships with UAB after documenting its role in routing USD 80 million in 2023 aviation fuel payments.</li>
+        <li><strong>16 August 2022:</strong> Justice For Myanmar criticized financial publisher Euromoney for awarding UAB an <a href="https://www.justiceformyanmar.org/press-releases/euromoney-gives-excellence-award-to-myanmar-military-linked-united-amara-bank">excellence prize</a> despite its military links, calling on Euromoney to revoke the award.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Targeted Sanctions Designation:</strong> The United States, United Kingdom, European Union, Canada, and Australia should impose direct financial sanctions on United Amara Bank for facilitating aviation fuel procurement payments for the Myanmar military.</li>
+        <li><strong>Beneficial Ownership Investigation:</strong> Sanctions enforcement authorities should investigate Future Growth Investment Co. Ltd. and Capital Link Investment Co. Ltd. to determine whether U Nay Aung and IGE retain effective control over UAB.</li>
+        <li><strong>Correspondent Banking and Payment Severance:</strong> International correspondent banks, SWIFT messaging partners, and Japanese payment card network JCB Co. Ltd. should review acquiring, clearing, and settlement relationships with UAB and consider suspension or termination in light of the UN Special Rapporteur's recommendation and human rights due diligence under the United Nations Guiding Principles on Business and Human Rights.</li>
+        <li><strong>Cross Border Regulatory Oversight:</strong> Financial regulators in Thailand and across the region should mandate enhanced due diligence on incoming transfers from Myanmar banks and take appropriate action on accounts linked to aviation fuel proxy traders where applicable legal grounds exist.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>23 November 2026</td>
+            <td>United Kingdom announces plans for <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">new legislation</a> targeting aviation fuel supplies to Myanmar following the International Court of Justice genocide ruling.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Justice For Myanmar exposes <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">aviation fuel trade fraud</a> involving six commercial records totaling USD 109.5 million, this is not an aggregate of UAB-specific payments.</td>
+          </tr>
+          <tr>
+            <td>11 November 2025</td>
+            <td>Seven civil society organizations <a href="https://www.justiceformyanmar.org/press-releases/japanese-payment-company-jcbs-silence-over-myanmar-military-linked-crony-bank-draws-civil-society-criticism">publicly criticize</a> JCB Co. Ltd. for failing to respond to inquiries regarding its card partnership with UAB.</td>
+          </tr>
+          <tr>
+            <td>17 July 2025</td>
+            <td>Civil society coalition sends <a href="https://www.mekongwatch.org/report/burma/mbusiness/inquiryJCB2025Jul/Q_20250717_JCB.pdf">formal human rights inquiry</a> to JCB Co. Ltd. over its acquiring agreement with UAB.</td>
+          </tr>
+          <tr>
+            <td>5 February 2025</td>
+            <td>UAB is identified among four Myanmar banks in <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">foreign currency procurement records</a> for Dynamic Wave’s aviation fuel purchase, the bank-specific amount is not established.</td>
+          </tr>
+          <tr>
+            <td>29 October 2024</td>
+            <td>Canada <a href="https://www.canada.ca/en/global-affairs/news/2024/10/backgrounder--additional-sanctions.html">designates UAB founder U Nay Aung and IGE</a> while the United Kingdom sanctions <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates">Asia Sun Group</a>, Swan Energy, Myan-Oil, and Rich Ray Trading.</td>
+          </tr>
+          <tr>
+            <td>26 June 2024</td>
+            <td>UN Special Rapporteur releases <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">report A/HRC/56/CRP.7</a> documenting UAB's routing of USD 80 million in 2023 aviation fuel payments and urging banks to freeze ties with UAB.</td>
+          </tr>
+          <tr>
+            <td>2023</td>
+            <td>UAB processes at least <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">USD 80 million</a> in documented Myanmar aviation fuel payments from five domestic buyers to Thai fuel suppliers.</td>
+          </tr>
+          <tr>
+            <td>8 March 2022</td>
+            <td>U Nay Aung and Khin Moe Nyunt <a href="https://www.financeuncovered.org/stories/euromoney-best-bank-award-myanmar">transfer UAB shares</a> to holding companies Future Growth Investment Co. Ltd. and Capital Link Investment Co. Ltd.</td>
+          </tr>
+          <tr>
+            <td>25 February 2022</td>
+            <td>U Nay Aung <a href="https://www.financeuncovered.org/stories/euromoney-best-bank-award-myanmar">resigns from UAB's board</a> four days after the European Union sanctions IGE.</td>
+          </tr>
+          <tr>
+            <td>August 2010</td>
+            <td>U Nay Aung and Khin Moe Nyunt establish United Amara Bank in Myanmar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>UK Foreign, Commonwealth &amp; Development Office, <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment"><em>UK leads global action with major new measures against Myanmar military following landmark genocide judgment</em></a>, 23 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar and Mekong Watch, <a href="https://www.justiceformyanmar.org/press-releases/japanese-payment-company-jcbs-silence-over-myanmar-military-linked-crony-bank-draws-civil-society-criticism"><em>Japanese payment company JCB's silence over Myanmar military-linked crony bank draws civil society criticism</em></a>, 11 November 2025.</li>
+        <li>Mekong Watch, <a href="https://www.mekongwatch.org/PDF/pr_20251111_Eng.pdf"><em>Japanese payment company JCB’s silence over Myanmar military-linked crony bank draws civil society criticism</em></a>, 11 November 2025.</li>
+        <li>US-ASEAN Business Council, <a href="https://www.usasean.org/article/uk-canada-and-eu-imposed-more-sanctions"><em>UK, Canada, and EU Imposed More Sanctions</em></a>, 19 November 2024.</li>
+        <li>UK Foreign, Commonwealth &amp; Development Office, <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates"><em>UK, EU and Canada impose new sanctions targeting Myanmar military regime and its associates</em></a>, 29 October 2024.</li>
+        <li>Office of the UN High Commissioner for Human Rights, <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf"><em>A/HRC/56/CRP.7: Banking on the Death Trade: How Banks and Governments Enable the Military Junta in Myanmar</em></a>, 26 June 2024.</li>
+        <li>Office of the UN High Commissioner for Human Rights, <a href="https://www.ohchr.org/en/press-releases/2024/06/myanmar-report-un-expert-spotlights-role-foreign-banks-facilitating-probable"><em>Myanmar: Report by UN expert spotlights role of foreign banks in facilitating probable war crimes and crimes against humanity</em></a>, 26 June 2024.</li>
+        <li>Nikkei Asia, <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore"><em>Myanmar military shifts arms financing to Thai banks from Singapore</em></a>, 26 June 2024.</li>
+        <li>The Irrawaddy, <a href="https://www.irrawaddy.com/news/junta-crony/a-corrupt-business-empire-thrives-under-the-junta.html"><em>A Corrupt Business Empire Thrives Under the Junta</em></a>, 11 October 2023.</li>
+        <li>Finance Uncovered, <a href="https://www.financeuncovered.org/stories/euromoney-best-bank-award-myanmar"><em>Myanmar: City publisher Euromoney gave 'best bank' award to a lender linked to military regime</em></a>, 16 August 2022.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/euromoney-gives-excellence-award-to-myanmar-military-linked-united-amara-bank"><em>Euromoney gives excellence award to Myanmar military-linked United Amara Bank</em></a>, 16 August 2022.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment"><em>JFM welcomes UK pledge for action on aviation fuel following ICJ genocide judgment</em></a>, 24 November 2026.</li>
+        <li>Mekong Watch and civil society partners, <a href="https://www.mekongwatch.org/report/burma/mbusiness/inquiryJCB2025Jul/Q_20250717_JCB.pdf"><em>Letter of inquiry to JCB</em></a>, 17 July 2025.</li>
+        <li>UAB Bank, <a href="https://www.uab.com.mm/about-us/board-of-directors/"><em>Board of Directors</em></a>, accessed December 2026.</li>
+        <li>UAB Bank, <a href="https://www.uab.com.mm/investors/our-reports/"><em>Our Reports: Sustainability Report 2024</em></a>, report listing, full PDF not independently retrieved.</li>
+        <li>Global Affairs Canada, <a href="https://www.canada.ca/en/global-affairs/news/2024/10/backgrounder--additional-sanctions.html"><em>Backgrounder – Additional sanctions</em></a>, 29 October 2024.</li>
+        <li>Canada Gazette, <a href="https://gazette.gc.ca/rp-pr/p2/2024/2024-11-06/html/sor-dors213-eng.html"><em>Regulations Amending the Special Economic Measures (Burma) Regulations (SOR/2024-213)</em></a>, 6 November 2024.</li>
+        <li>UK Foreign, Commonwealth &amp; Development Office, <a href="https://www.gov.uk/government/news/uk-and-international-partners-target-myanmar-arms-dealers-and-military-financiers-with-new-sanctions"><em>UK and international partners target Myanmar arms dealers and military financiers with new sanctions</em></a>, 31 October 2023.</li>
+        <li>Online Burma/Myanmar Library, <a href="https://www.burmalibrary.org/en/banking-on-the-death-trade-how-banks-and-governments-enable-the-military-junta-in-myanmar-special"><em>Banking on the Death Trade (A/HRC/56/CRP.7), archival access</em></a>, 26 June 2024.</li>
+      </ul>
+    </section>
+
+  </div>
+
+ 
+</article>
+</body>
+</html>

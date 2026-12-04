@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 4.7: Foreign Exchange Supervisory Committee (FESC) and Nyo Saw</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Foreign Exchange Supervisory Committee (FESC) and Nyo Saw</h1>
+    <div class="entity-aka">Myanmar Military Junta Foreign Currency Regulator and FESC Chair</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>The Foreign Exchange Supervisory Committee (FESC) serves as the Myanmar military junta's central foreign currency supervisory and approval authority, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">chaired since May</a> 2024 by retired Lieutenant General and Vice President (1) Nyo Saw. Between December 2024 and November 2025, commercial import records examined by Justice For Myanmar (JFM) covered over <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">843,000 barrels</a> of aviation fuel valued at <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">US$109.5 million</a> under the false customs classification of high speed diesel. FESC authorizations document the involvement of proxy importers, including Dynamic Wave acting for National Energy Prime Aviation Services Company Limited (NEPAS). These arrangements support military access to aviation fuel, although individual cargoes have not been traced to specific airstrikes. FESC remains <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">without a direct designation</a> across the five profiled jurisdictions, while Nyo Saw is designated by Canada and the European Union among those jurisdictions.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Foreign Exchange Supervisory Committee (FESC) and U Nyo Saw</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Military junta state regulatory committee and senior regime official</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Naypyidaw, Myanmar (established 4 April 2022 via SAC Order No. 28/2022 and reconstituted in August 2025 and April 2026)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>U Nyo Saw (Chair and Vice President 1), alongside the Union Minister of Finance and Revenue (Vice-Chair), the Union Ministers of Commerce and National Planning, Investment and Foreign Economic Relations, the Union Auditor General, and the Governor of the Central Bank of Myanmar</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td><strong>Foreign Exchange Supervisory Committee (FESC):</strong> Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026<br><strong>U Nyo Saw:</strong> Sanctioned by <a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html">Canada on 27 October 2023</a> and the <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32023R2789">European Union on 11 December 2023</a>. Not sanctioned by the United States, United Kingdom, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>Established on <a href="https://www.tilleke.com/insights/myanmar-forms-foreign-exchange-supervisory-committee/">4 April 2022</a> and reconstituted under junta administrative orders in <a href="https://www.dfdl.com/insights/legal-and-tax-updates/myanmar-reconstitutes-foreign-exchange-supervisory-committee">August 2025</a> and <a href="https://www.dfdl.com/insights/legal-and-tax-updates/myanmar-reforms-foreign-exchange-supervisory-committee/">April 2026</a>, FESC exercises extensive supervisory and approval authority over foreign currency use, cross border remittances, and import-related foreign exchange in Myanmar, subject to applicable exemptions and regulatory arrangements. The Ministry of Commerce issues import licenses, including those pursuant to <a href="https://www.dfdl.com/insights/legal-and-tax-updates/myanmar-reforms-foreign-exchange-supervisory-committee/">FESC authorization</a>.</p>
+      <p>Under the chairmanship of Nyo Saw, FESC functions as the institutional nerve center of the junta's aviation fuel procurement network. Rather than merely processing routine trade applications, FESC has issued <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">confidential directives</a> concerning import permits and foreign exchange quotas for mislabeled fuel, according to JFM. Such arrangements raise concerns about circumvention of applicable sanctions, maritime insurance restrictions, and supplier due diligence.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>Institutionalization of Aviation Fuel Trade Fraud (December 2024 to November 2025)</h3>
+      <p>Leaked junta Ministry of Commerce records, FESC authorization letters, commercial invoices, and related maritime evidence examined by JFM document <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">six commercial import records</a> totaling more than 843,000 barrels of aviation fuel valued at approximately US$109.5 million between December 2024 and November 2025. Specific records describe misclassification as high speed diesel using customs tariff code <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">2710.19.72.00</a>. The records do not independently establish six corresponding physical deliveries or the military end use of each cargo.</p>
+      <p>FESC directives and commercial records examined by JFM identify <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Dynamic Wave</a> Company Limited and PP Petroleum as proxy importers. The relationship to National Energy Prime Aviation Services Company Limited (NEPAS) is specifically documented for Dynamic Wave, but equivalent evidence is not established for every PP Petroleum record. On 5 February 2025, FESC authorized additional foreign currency purchases exceeding US$8 million through KBZ Bank, UAB, CB Bank and Myanma Economic Bank in connection with a 204,424 barrel contract valued at US$26.58 million. The <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">26 November 2025</a> meeting approved a US$15.76 million payment for 121,200 barrels, involving NEPAS and Dynamic Wave accounts at KBZ Bank and Tawan-Oil Trading Co., Ltd. or an affiliate as intended beneficiary. Reuters identifies a subsequent letter dated 30 November 2025. Contract prices of <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">US$129.50 and US$130</a> per barrel appear in the relevant records, also discussed in <a href="https://fincrimecentral.com/myanmar-aviation-fuel-trade-fraud-109m-imports/">FinCrime Central’s secondary analysis</a>. Neither authorization independently establishes completed payment.</p>
+
+      <h3>Shadow Fleet Sourcing and Satellite Verification (June and December 2025)</h3>
+      <p>Reuters, drawing on satellite imagery and maritime tracking analysis by SynMax Intelligence, reported <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">Iranian jet fuel</a> deliveries associated with disguised diesel contracts, including evidence of loading at Bandar Abbas and misleading AIS signals. The tanker NOBLE delivered just under 200,000 barrels on 17 June 2025 against a contract for 202,000 barrels valued at US$26.16 million. REEF, now MARIS, delivered approximately 113,000 barrels in December 2025 against the November contract for 121,200 barrels. Both deliveries were linked to Dynamic Wave in the reporting. The December 2024 PP Petroleum commercial record does not establish a REEF arrival that month. Contracts named Siam Commercial Bank as the intended receiving bank, but SCB <a href="https://www.nationthailand.com/business/banking-finance/40072777">denied any account, transaction or business relationship with Tawan-Oil Trading</a>. Reuters could not establish whether the specified payments were made.</p>
+
+      <h3>Command Authority of Nyo Saw Across Military Conglomerates and FESC (May 2024 to April 2026)</h3>
+      <p>Retired Lieutenant General and former Quartermaster General Nyo Saw assumed leadership of FESC in <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">May 2024</a> while serving as chair of the military conglomerate Myanmar Economic Corporation (MEC) and special advisor to junta leader Min Aung Hlaing. After becoming Prime Minister on 31 July 2025, Nyo Saw was <a href="https://www.moi.gov.mm/moi%3Aeng/news/20642">elected Vice President on 3 April 2026</a> and retained the chairmanship of the six member FESC reconstituted on <a href="https://www.dfdl.com/insights/legal-and-tax-updates/myanmar-reforms-foreign-exchange-supervisory-committee/">21 April 2026</a>. These positions establish substantial institutional authority but do not independently establish exclusive personal control over every committee decision.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>National Energy Prime Aviation Services Company Limited (NEPAS):</strong> <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Actual buyer</a> and distributor identified in the Dynamic Wave procurement records, rather than necessarily the ultimate consumer of every cargo.</li>
+        <li><strong>Dynamic Wave Company Limited and PP Petroleum:</strong> Domestic <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">proxy importers</a> identified in JFM’s investigation, with the NEPAS relationship specifically documented for Dynamic Wave and not independently established for every PP Petroleum record.</li>
+        <li><strong>Tawan-Oil Trading Co., Ltd.:</strong> Thailand registered <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">broker identified by JFM as linked to the Asia Sun Group</a> and intended beneficiary of approved payments for mislabeled aviation fuel. Actual receipt of the authorized remittances is not independently established.</li>
+        <li><strong>Myan Oil Terminal Company Limited:</strong> Thilawa port <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">storage facility</a> in Yangon identified in reporting on the wider aviation fuel import network. The precise receiving terminal is not independently established for every FESC record.</li>
+        <li><strong>Siam Commercial Bank (SCB):</strong> Thai financial institution named as the intended receiving bank in commercial contracts involving Tawan-Oil Trading and Dynamic Wave in 2025. SCB <a href="https://www.nationthailand.com/business/banking-finance/40072777">denied that Tawan-Oil Trading had ever maintained an account, conducted transactions, or held a business relationship with the bank</a>. Execution of the specified payments has not been independently established.</li>
+        <li><strong>Myanma Petrochemical Enterprise (MPE):</strong> State owned enterprise involved in the wider distribution of <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">imported aviation fuel</a> alongside NEPAS, with documented risks of military end use.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Foreign Exchange Supervisory Committee (FESC)</strong>
+              <span class="sd">Junta foreign currency supervisory and approval authority</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>U Nyo Saw</strong>
+              <span class="sd">FESC Chair, Vice President (1), and MEC Chair</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>National Energy Prime Aviation Services (NEPAS)</strong>
+              <span class="sd">Buyer identified in documented Dynamic Wave procurement records</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Petrochemical Enterprise (MPE)</strong>
+              <span class="sd">State owned petroleum and aviation fuel distributor</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+      <p><strong>The Central Sanctions Gap:</strong> Although Nyo Saw was designated by <a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html">Canada on 27 October 2023</a> and the <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32023R2789">European Union on 11 December 2023</a>, no direct designation by the United States, United Kingdom, or Australia has been established as of 1 December 2026. The <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02013D0184-20260429">EU consolidated sanctions decision</a> provides supplementary designation evidence. FESC itself has not been directly designated by any of the five jurisdictions, but absence of listing does not establish that its activities or related transactions are unrestricted under applicable law. Canada enacted <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/myanmar.aspx?lang=eng">aviation fuel export, sale, supply and shipment restrictions</a> in January 2023 and separate maritime insurance and reinsurance restrictions in October 2023. The UK announced plans for aviation fuel legislation in November 2026. Gaps in existing restrictions raise concerns about <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">mislabeled diesel shipments</a> and intermediary networks.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>November 2026:</strong> The Sentry issued a <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/">public policy statement</a> following the International Court of Justice genocide ruling, calling on the United Kingdom and partner governments to impose immediate sanctions on FESC, Nyo Saw, MPE, and NEPAS to sever the junta's aviation fuel and foreign exchange lifelines.</li>
+        <li><strong>26 October 2026:</strong> Justice For Myanmar published <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">leaked FESC files</a> and Ministry of Commerce records exposing the US$109.5 million disguised aviation fuel scheme, calling for coordinated sanctions and investigations into the procurement network.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Designate FESC and Key Junta Officials:</strong> The United States, United Kingdom, European Union, Canada, and Australia should impose <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/">targeted financial sanctions</a> on the Foreign Exchange Supervisory Committee, while the United States, United Kingdom, and Australia should urgently align with Canada and the European Union by designating Nyo Saw.</li>
+        <li><strong>Sanction Front Importers and Brokers:</strong> Sanctions authorities across all five jurisdictions should designate <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Dynamic Wave</a> Company Limited, PP Petroleum, NEPAS, and Tawan-Oil Trading Co., Ltd., alongside enforcement of applicable Iran-related sanctions against vessels and brokers where the relevant legal criteria are met.</li>
+        <li><strong>Enact Comprehensive Aviation Fuel Prohibitions:</strong> The United States, United Kingdom, European Union, and Australia should adopt <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/">comprehensive sectoral bans</a> modeled on <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/myanmar.aspx?lang=eng">Canada’s January 2023 fuel supply restrictions and separate October 2023 maritime insurance and reinsurance restrictions</a>, with consideration of additional measures where appropriate. The UK’s November 2026 announcement concerns planned legislation.</li>
+        <li><strong>Enforce Financial and Customs Due Diligence:</strong> Regulatory authorities in Thailand, Singapore, and the United Arab Emirates should audit <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">documented payment authorizations and contractual instructions</a> involving KBZ Bank and Siam Commercial Bank, taking account of <a href="https://www.nationthailand.com/business/banking-finance/40072777">SCB’s denial</a> and the absence of independently verified completed transfers and scrutinize high speed diesel shipments bound for Myanmar ports for customs tariff fraud.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>November 2026</td>
+            <td>The Sentry calls on the UK and Western partners to <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/">sanction FESC</a>, Nyo Saw, MPE, and NEPAS following the ICJ genocide ruling.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Justice For Myanmar publishes leaked junta records documenting <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">US$109.5 million</a> in six commercial import records involving disguised aviation fuel.</td>
+          </tr>
+          <tr>
+            <td>21 April 2026</td>
+            <td>Junta <a href="https://www.dfdl.com/insights/legal-and-tax-updates/myanmar-reforms-foreign-exchange-supervisory-committee/">reconstitutes FESC</a> under the chairmanship of newly appointed Vice President (1) Nyo Saw alongside five senior financial and commerce officials.</td>
+          </tr>
+          <tr>
+            <td>3 April 2026</td>
+            <td>Nyo Saw is <a href="https://www.moi.gov.mm/moi%3Aeng/news/20642">elected Vice President</a>.</td>
+          </tr>
+          <tr>
+            <td>December 2025</td>
+            <td><a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">REEF, now MARIS</a> delivers approximately 113,000 barrels for Dynamic Wave against the November contract for 121,200 barrels.</td>
+          </tr>
+          <tr>
+            <td>26 November 2025</td>
+            <td>FESC meeting approves a <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">US$15.76 million</a> fuel payment involving KBZ Bank for Dynamic Wave to import 121,200 barrels for NEPAS. Reuters identifies a subsequent letter dated 30 November 2025. Payment execution remains unverified.</td>
+          </tr>
+          <tr>
+            <td>6 August 2025</td>
+            <td>National Defence and Security Council <a href="https://www.dfdl.com/insights/legal-and-tax-updates/myanmar-reconstitutes-foreign-exchange-supervisory-committee">Order No. 20/2025</a> restructures FESC with Nyo Saw serving as Prime Minister and committee chair.</td>
+          </tr>
+          <tr>
+            <td>31 July 2025</td>
+            <td>Nyo Saw becomes Prime Minister before the <a href="https://www.dfdl.com/insights/legal-and-tax-updates/myanmar-reconstitutes-foreign-exchange-supervisory-committee">August FESC reconstitution</a>.</td>
+          </tr>
+          <tr>
+            <td>June 2025</td>
+            <td>Reuters reports that <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">NOBLE</a> delivered just under 200,000 barrels for Dynamic Wave on 17 June 2025, against a contract for 202,000 barrels.</td>
+          </tr>
+          <tr>
+            <td>5 February 2025</td>
+            <td>FESC <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">authorizes additional foreign currency purchases</a> exceeding US$8 million through KBZ Bank, UAB, CB Bank and Myanma Economic Bank for a 204,424 barrel contract valued at US$26.58 million. Execution is not independently established.</td>
+          </tr>
+          <tr>
+            <td>December 2024</td>
+            <td>PP Petroleum commercial records include a US$20.80 million contract dated 10 December 2024 and a separate US$14.98 million purchase linked by JFM to <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">FESC Meeting 96/2024</a> in a letter dated 16 December 2024. These records do not establish a REEF arrival in December 2024.</td>
+          </tr>
+          <tr>
+            <td>May 2024</td>
+            <td>Retired Lieutenant General and MEC Chair Nyo Saw assumes <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">chairmanship of FESC</a>, centralizing military control over foreign exchange approvals.</td>
+          </tr>
+          <tr>
+            <td>11 December 2023</td>
+            <td>European Union imposes <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32023R2789">targeted sanctions</a> on Nyo Saw for his leadership of military conglomerates and support for regime operations.</td>
+          </tr>
+          <tr>
+            <td>27 October 2023</td>
+            <td>Canada <a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html">designates Nyo Saw</a> under its Special Economic Measures (Burma) Regulations.</td>
+          </tr>
+          <tr>
+            <td>4 April 2022</td>
+            <td>Military junta establishes FESC via <a href="https://www.tilleke.com/insights/myanmar-forms-foreign-exchange-supervisory-committee/">SAC Order No. 28/2022</a> to supervise foreign currency use and related approvals.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>The Sentry, <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/"><em>The Sentry Welcomes UK Action Following ICJ Genocide Judgment, Calls for Stronger Sanctions to Cut Aviation Fuel Supplies to Myanmar Junta</em></a>, November 2026.</li>
+        <li>FinCrime Central, <a href="https://fincrimecentral.com/myanmar-aviation-fuel-trade-fraud-109m-imports/"><em>Myanmar Jet Fuel Trade Fraud: $109.5M in Suspect Imports</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>DFDL Legal and Tax, <a href="https://www.dfdl.com/insights/legal-and-tax-updates/myanmar-reforms-foreign-exchange-supervisory-committee/"><em>Myanmar Reforms Foreign Exchange Supervisory Committee</em></a>, 23 April 2026.</li>
+        <li>Tilleke &amp; Gibbins, <a href="https://www.tilleke.com/insights/myanmar-forms-foreign-exchange-supervisory-committee/"><em>Myanmar Forms Foreign Exchange Supervisory Committee</em></a>, 24 May 2022.</li>
+        <li>Reuters, <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/"><em>How purchases of sanctioned Iranian jet fuel were disguised by Myanmar</em></a>, 26 October 2026.</li>
+        <li>The Nation Thailand, <a href="https://www.nationthailand.com/business/banking-finance/40072777"><em>SCB response concerning Tawan-Oil Trading</em></a>, 27 October 2026.</li>
+        <li>European Union, <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32023R2789"><em>Council Implementing Regulation (EU) 2023/2789</em></a>, 11 December 2023.</li>
+        <li>Government of Canada, <a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html"><em>Regulations Amending the Special Economic Measures (Burma) Regulations (SOR/2023-228)</em></a>, registered 27 October 2023, published 8 November 2023.</li>
+        <li>DFDL Legal and Tax, <a href="https://www.dfdl.com/insights/legal-and-tax-updates/myanmar-reconstitutes-foreign-exchange-supervisory-committee"><em>Myanmar Reconstitutes Foreign Exchange Supervisory Committee</em></a>, August 2025.</li>
+        <li>European Union, <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02013D0184-20260429"><em>Consolidated Council Decision 2013/184/CFSP</em></a>, 29 April 2026.</li>
+        <li>Myanmar Ministry of Information, <a href="https://www.moi.gov.mm/moi%3Aeng/news/20642"><em>Senior General Min Aung Hlaing Elected as President</em></a>, 4 April 2026.</li>
+        <li>Global Affairs Canada, <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/myanmar.aspx?lang=eng"><em>Canadian sanctions related to Myanmar</em></a>, accessed December 2026.</li>
+      </ul>
+    </section>
+
+  </div>
+
+</article>
+</body>
+</html>

@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 4.6: Siam Commercial Bank (SCB)</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Siam Commercial Bank (SCB)</h1>
+    <div class="entity-aka">The Siam Commercial Bank Public Company Limited &bull; Subsidiary of SCB X Public Company Limited &bull; Parent of Siam Commercial Bank Myanmar Limited</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>The Siam Commercial Bank Public Company Limited (SCB) is a major Thai commercial bank operating under SCB X Public Company Limited with a wholly owned subsidiary in Yangon. Following international sanctions targeting Myanmar's military junta after the February 2021 coup, United Nations reporting documented approximately US$5 million in military procurement transactions in FY2022 and more than <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">US$100 million</a> in approved payments to SCB accounts in FY2023, without verification of execution of all approved payments. SCB subsequently <a href="https://investor.scbx.com/en/newsroom/press-releases/108186/siam-commercial-bank-clarifies-financial-transactions-related-to-myanmar">disputed the arms procurement connection</a>. In October 2026, leaked 2025 contracts for mislabeled Iranian aviation fuel between a Myanmar broker and a Thai front company designated an <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">SCB account</a> for payments, though SCB formally <a href="https://www.nationthailand.com/business/banking-finance/40072777">denied any relationship</a> with the front company. The contractual payment instructions do not establish completed transfers through SCB.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>The Siam Commercial Bank Public Company Limited (SCB)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Public limited commercial bank (subsidiary of SCB X Public Company Limited and parent of Siam Commercial Bank Myanmar Limited)</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Thailand (Public Company Registration No. 0107536000102)<br><a href="https://www.scb.co.th/en/about-us/">Headquarters</a> at 9 Ratchadapisek Road, Jatujak, Bangkok 10900, Thailand<br>Myanmar subsidiary at Sule Square Tower, Unit 18-06/07, 221 Sule Pagoda Road, Kyauktada Township, Yangon, Myanmar</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td><a href="https://www.scbx.com/en/arthid-nanthawithaya/">Arthid Nanthawithaya</a> (Chief Executive Officer of SCB X Public Company Limited)<br><a href="https://investor.scbx.com/en/newsroom/press-releases/187779/scbx-group-appoints-sarut-ruttanaporn-as-new-ceo-of-siam-commercial-bank-effective-1-may-2026">Sarut Ruttanaporn</a> (Chief Executive Officer of The Siam Commercial Bank Public Company Limited)<br><a href="https://www.scbmm.com/en/about-us/contact-us">Worapong Utisayapongsa</a> (General Manager and Director of Siam Commercial Bank Myanmar Limited)</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>SCB historically provided correspondent banking services to junta controlled state banks and operates a Yangon subsidiary. The current status of the historical correspondent accounts has not been established. As Western sanctions restricted traditional Singaporean banking corridors after 2021, Myanmar military procurement shifted toward Thai financial institutions, with United Nations data showing over <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">US$100 million</a> in military procurement payments to SCB accounts were approved in FY2023, without verification of execution of all payments. In addition, 2025 sales contracts covering <a href="https://www.nationthailand.com/news/asean/40072756">Iranian jet fuel</a> routed through a Thailand registered front company listed an SCB account as the payment destination, an account reference <a href="https://www.nationthailand.com/business/banking-finance/40072777">SCB disputed</a> by stating the company held no account with the bank. Completed transfers through SCB have not been independently established.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>2025 to 2026 Aviation Fuel Trade Fraud Contracts and SCB Denial</h3>
+      <p>Leaked commercial records published on 26 October 2026 by <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Justice For Myanmar</a> and Reuters revealed two 2025 sales agreements involving Thai front company Tawan-Oil Trading Co., Ltd., Myanmar broker Dynamic Wave Company Limited, and junta controlled distributor National Energy Prime Aviation Services Co. Ltd. (NEPAS) for Iranian aviation fuel mislabeled as South African high speed diesel. A 29 May 2025 contract involving Tawan-Oil Trading and Dynamic Wave acting on behalf of NEPAS covered 202,000 barrels valued at approximately US$26 million (US$26.16 million in the commercial record). Reuters reported a June 2025 delivery of just under 200,000 barrels aboard NOBLE. The 26 November 2025 contractual record covered 121,200 barrels valued at US$15.76 million, reported as <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">US$15.8 million</a>, while the reported December delivery aboard REEF (now MARIS) was approximately 113,000 barrels. The associated contracts named an SCB account for payment. The Foreign Exchange Supervisory Committee authorized payment to Tawan-Oil Trading or an affiliate, which does not establish approval or verification of a specific SCB account. In reporting dated 27 October 2026, SCB <a href="https://www.nationthailand.com/business/banking-finance/40072777">denied any account or business relationship</a> or transaction history with Tawan-Oil Trading following its internal review and stated that it had verbally informed the Bank of Thailand. The original issuance date of the denial and execution of any payments through SCB remain unverified.</p>
+
+      <h3>2022 to 2024 Surge in Military Procurement Flows and Correspondent Accounts</h3>
+      <p>In a <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">June 2024 report</a>, the UN Special Rapporteur on the situation of human rights in Myanmar found that approximately US$5 million in military procurement transactions were processed through SCB in the year ending March 2023, compared with more than <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">US$100 million</a> in approved payments to SCB accounts in the year ending March 2024. Footnote 18 of the <a href="https://fairfinancethailand.org/media/hbvatsbm/a-hrc-56-crp-7.pdf">UN report</a> specifies that more than US$70 million of the latter amount relates to January–March 2024 payments whose approval, but not execution, was verified. The Special Rapporteur reported that SCB did not respond to multiple letters before publication. The UN Special Rapporteur also identified historical <a href="https://www.banktrack.org/article/banking_on_terror_asean_banks_fuelling_myanmar_junta_s_international_crimes">nostro accounts</a> for Myanma Foreign Trade Bank and Myanma Investment and Commercial Bank at some point following the coup. Continued activity after the June 2023 US sanctions and current account status are not independently established. On 1 July 2024, SCB issued a <a href="https://investor.scbx.com/en/newsroom/press-releases/108186/siam-commercial-bank-clarifies-financial-transactions-related-to-myanmar">public clarification</a> asserting that its Myanmar corporate transactions involved consumer products and energy payments conducted under anti money laundering rules rather than arms deals. SCB also stated that total transaction values had not significantly increased compared with the previous year.</p>
+      <p>On 30 December 2024, the <a href="https://www.bot.or.th/en/news-and-media/news/news-20241230.html">Bank of Thailand and Anti-Money Laundering Office</a> reported that Thai financial institutions had transacted with parties identified in the UN report, but their investigation had not established links between those transactions and arms procurement. They reported compliance with existing Thai regulations while identifying uneven due diligence standards. Enhanced sanctions-risk guidelines became applicable on 27 December 2024, with additional industry standards scheduled for January 2025. These findings were not a specific exoneration of SCB.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Tawan-Oil Trading Co., Ltd.:</strong> Thailand registered company described by JFM as linked to Asia Sun Group that listed an <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">SCB account</a> as its payment destination in 2025 sales contracts with NEPAS and Dynamic Wave, an account relationship <a href="https://www.nationthailand.com/business/banking-finance/40072777">SCB denied</a> in reporting dated 27 October 2026. Completed transfers remain unverified.</li>
+        <li><strong>Dynamic Wave Company Limited:</strong> Myanmar energy broker authorized by the junta to import mislabeled Iranian jet fuel on behalf of NEPAS with contractual instructions to remit funds to Tawan-Oil Trading naming SCB. Execution through SCB has not been established.</li>
+        <li><strong>National Energy Prime Aviation Services Co. Ltd. (NEPAS):</strong> Junta controlled aviation fuel distributor authorized by the Foreign Exchange Supervisory Committee to channel US dollar payments through Dynamic Wave toward Tawan-Oil Trading.</li>
+        <li><strong>Myanma Foreign Trade Bank (MFTB) and Myanma Investment and Commercial Bank (MICB):</strong> Sanctioned junta controlled state banks for which SCB historically maintained <a href="https://prachataienglish.com/node/10995">nostro accounts</a> facilitating multi currency international transactions. Current account status is unverified.</li>
+        <li><strong>Foreign Exchange Supervisory Committee (FESC):</strong> Junta regulatory body that authorized foreign currency procurement and payments in the 2025 fuel transactions. The specific SCB account reference appeared in associated contracts, not independent verification by FESC.</li>
+        <li><strong>Siam Commercial Bank Myanmar Limited:</strong> Wholly owned subsidiary operating in Yangon since January 2021 that maintains SCB's direct banking presence inside Myanmar.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>The Siam Commercial Bank Public Company Limited (SCB)</strong>
+              <span class="sd">Thai commercial bank and parent of Siam Commercial Bank Myanmar Limited</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Siam Commercial Bank Myanmar Limited</strong>
+              <span class="sd">Wholly owned Yangon subsidiary operating in Myanmar</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Foreign Trade Bank (MFTB)</strong>
+              <span class="sd">Junta controlled state bank historically identified as holding nostro accounts at SCB</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Investment and Commercial Bank (MICB)</strong>
+              <span class="sd">Junta controlled state bank historically identified as holding nostro accounts at SCB</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Tawan-Oil Trading Co., Ltd.</strong>
+              <span class="sd">Thai company described by JFM as a front company whose 2025 fuel contracts named an SCB account</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Dynamic Wave Company Limited</strong>
+              <span class="sd">Myanmar fuel broker named as counterparty in 2025 contracts citing SCB</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> Neither SCB nor its Yangon subsidiary has been identified as directly designated in the five profiled jurisdictions as of 1 December 2026. The United States <a href="https://home.treasury.gov/news/press-releases/jy1555">designated MFTB and MICB</a> in June 2023, generally prohibiting dealings in blocked property by US persons or within US jurisdiction unless authorized. Applicable restrictions on other financial institutions depend on jurisdiction, ownership, control and transaction participants. US dollar denomination alone does not establish use of US clearing. Tawan-Oil Trading Co., Ltd. and Dynamic Wave Company Limited remain individually undesignated in the five profiled jurisdictions, raising compliance concerns regarding intermediary networks without establishing completed payments through SCB.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>October 2026:</strong> Following the publication of leaked 2025 jet fuel contracts naming SCB, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Justice For Myanmar</a> called on the Bank of Thailand and Thailand's Anti Money Laundering Office to audit Thai financial institutions and block financial flows supporting the junta's air campaign.</li>
+        <li><strong>24 May 2025:</strong> <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes">Justice For Myanmar</a>, in an investigation reproduced by <a href="https://www.banktrack.org/article/banking_on_terror_asean_banks_fuelling_myanmar_junta_s_international_crimes">BankTrack</a> on 4 June 2025, and regional civil society groups urged Thai commercial banks including SCB to terminate all correspondent banking services for MFTB and MICB and publish transparent human rights due diligence findings.</li>
+        <li><strong>30 December 2024:</strong> The <a href="https://www.bot.or.th/en/news-and-media/news/news-20241230.html">Bank of Thailand and Anti-Money Laundering Office</a> published their joint findings, reporting no established link between reviewed transactions and arms procurement while acknowledging uneven due diligence standards. Enhanced sanctions-risk guidelines became applicable on 27 December 2024.</li>
+        <li><strong>18 July 2024:</strong> <a href="https://fairfinancethailand.org/article/2024/eng-5-thai-bank-named-in-the-united-nations-special-rapporteurs-report/">Fair Finance Thailand</a> issued a public statement calling on SCB and peer Thai banks to suspend transactions connected to Myanmar military procurement and strengthen customer screening after UN disclosures.</li>
+        <li><strong>June 2024:</strong> The <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">UN Special Rapporteur</a> on the situation of human rights in Myanmar formally presented findings to the UN Human Rights Council identifying SCB as a primary channel for junta procurement funds and urged Thailand to enforce strict regulatory oversight.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Bank of Thailand and Thai Anti Money Laundering Office:</strong> Conduct an independent forensic audit of SCB and its Yangon subsidiary covering all correspondent accounts, trade finance instruments, and third party transfers linked to Myanmar state banks and front companies since February 2021, and determine whether restrictions apply and require appropriate remedial action under applicable law.</li>
+        <li><strong>The Siam Commercial Bank Public Company Limited and SCB X:</strong> Verify the status of historical correspondent and nostro banking relationships with Myanma Foreign Trade Bank and Myanma Investment and Commercial Bank, assess other Myanmar state owned enterprise relationships, and take appropriate action under applicable law, and publish verified third party due diligence reports detailing enhanced screening against aviation fuel front companies.</li>
+        <li><strong>United States, United Kingdom, European Union, Canada, and Australia:</strong> Designate front companies and domestic brokers named in aviation fuel trade fraud networks, including Tawan-Oil Trading Co., Ltd. and Dynamic Wave Company Limited, and issue targeted financial advisories warning regional banks of applicable sanctions and compliance risks tied to Myanmar aviation fuel procurement.</li>
+        <li><strong>International Correspondent Banks:</strong> Require enhanced transaction monitoring and beneficial ownership disclosures from Thai correspondent banking partners on all US dollar and regional currency transfers connected to Myanmar energy and aviation sectors.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>27 October 2026</td>
+            <td><a href="https://www.nationthailand.com/business/banking-finance/40072777">SCB denial reported by The Nation</a> states that Tawan-Oil Trading never held an account, conducted transactions or maintained a business relationship with the bank. SCB states that it verbally informed the Bank of Thailand.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td><a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Justice For Myanmar</a> and Reuters publish leaked 2025 sales contracts involving NEPAS, Dynamic Wave Company Limited, and Tawan-Oil Trading Co., Ltd. specifying an SCB account for mislabeled Iranian jet fuel payments. The contracts do not establish completed transfers through SCB.</td>
+          </tr>
+          <tr>
+            <td>1 May 2026</td>
+            <td><a href="https://investor.scbx.com/en/newsroom/press-releases/187779/scbx-group-appoints-sarut-ruttanaporn-as-new-ceo-of-siam-commercial-bank-effective-1-may-2026">Sarut Ruttanaporn</a> becomes CEO of Siam Commercial Bank.</td>
+          </tr>
+          <tr>
+            <td>December 2025</td>
+            <td>Reuters reports a delivery of approximately 113,000 barrels aboard REEF (now MARIS), associated with the earlier <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">US$15.8 million</a> contractual record naming SCB. Payment execution through SCB is not independently established.</td>
+          </tr>
+          <tr>
+            <td>26 November 2025</td>
+            <td>The <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">FESC authorization</a> covers payment of US$15.76 million for 121,200 barrels involving Dynamic Wave and Tawan-Oil Trading or an affiliate. Associated contractual instructions name SCB, without verification of payment execution.</td>
+          </tr>
+          <tr>
+            <td>29 May 2025</td>
+            <td>Dynamic Wave acting on behalf of NEPAS and Tawan-Oil Trading are associated with a <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">US$26 million</a> contract (US$26.16 million) for 202,000 barrels naming SCB in payment instructions. Reuters reports a June 2025 physical delivery of just under 200,000 barrels aboard NOBLE.</td>
+          </tr>
+          <tr>
+            <td>30 December 2024</td>
+            <td>The <a href="https://www.bot.or.th/en/news-and-media/news/news-20241230.html">BOT–AMLO joint statement</a> reports no established arms procurement link in reviewed transactions and acknowledges uneven due diligence. Enhanced sanctions-risk guidelines became applicable on 27 December 2024.</td>
+          </tr>
+          <tr>
+            <td>1 July 2024</td>
+            <td>SCB publishes a <a href="https://investor.scbx.com/en/newsroom/press-releases/108186/siam-commercial-bank-clarifies-financial-transactions-related-to-myanmar">formal clarification</a> stating that its Myanmar corporate transactions pertain to consumer goods and energy payments processed under anti money laundering rules, denies arms procurement links and states that total transaction values had not significantly increased.</td>
+          </tr>
+          <tr>
+            <td>26 June 2024</td>
+            <td>The <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">UN Special Rapporteur</a> on Myanmar reports that military procurement transactions amounted to approximately US$5 million in FY2022, compared with more than <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">US$100 million</a> in approved FY2023 payments to SCB accounts. Execution of all approved payments was not verified. Historical nostro accounts for MFTB and MICB were also identified.</td>
+          </tr>
+          <tr>
+            <td>21 June 2023</td>
+            <td>The United States <a href="https://home.treasury.gov/news/press-releases/jy1555">imposes sanctions</a> on MFTB and MICB, prompting junta procurement networks to rely more heavily on <a href="https://prachataienglish.com/node/10995">Thai banking channels</a> including SCB.</td>
+          </tr>
+          <tr>
+            <td>22 April 2022</td>
+            <td><a href="https://www.scb.co.th/en/about-us/affiliates-financial-business-group/?value=article-topics">SCB completes its corporate restructuring</a> under parent holding company SCB X Public Company Limited.</td>
+          </tr>
+          <tr>
+            <td>15 January 2021</td>
+            <td><a href="https://www.scbmm.com/en/about-us">Siam Commercial Bank Myanmar Limited launches full banking operations</a> in Yangon.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar Junta's Aviation Fuel Trade Fraud Exposed</em></a>, 26 October 2026.</li>
+        <li>The Nation Thailand, <a href="https://www.nationthailand.com/business/banking-finance/40072777"><em>SCB denies Tawan-Oil Trading ever held account with bank</em></a>, 27 October 2026.</li>
+        <li>The Nation Thailand, <a href="https://www.nationthailand.com/news/asean/40072756"><em>Myanmar disguised Iranian jet fuel as diesel, Reuters finds</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar (via BankTrack), <a href="https://www.banktrack.org/article/banking_on_terror_asean_banks_fuelling_myanmar_junta_s_international_crimes"><em>Banking on Terror: ASEAN Banks Fuelling Myanmar Junta's International Crimes</em></a>, 4 June 2025.</li>
+        <li>Prachatai English, <a href="https://prachataienglish.com/node/10995"><em>Thai banks facilitate Myanmar junta’s weapons trade, says new UN report</em></a>, July 2024.</li>
+        <li>Fair Finance Thailand, <a href="https://fairfinancethailand.org/article/2024/eng-5-thai-bank-named-in-the-united-nations-special-rapporteurs-report/"><em>Call to Action for Five Thai Financial Institutions Named in the UN Special Rapporteur's Report on Transactions Linked to the Myanmar Military, in Accordance with United Nations Guiding Principles on Business and Human Rights</em></a>, 18 July 2024.</li>
+        <li>SCB X Public Company Limited, <a href="https://investor.scbx.com/en/newsroom/press-releases/108186/siam-commercial-bank-clarifies-financial-transactions-related-to-myanmar"><em>Siam Commercial Bank Clarifies Financial Transactions Related to Myanmar</em></a>, 1 July 2024.</li>
+        <li>United Nations Special Rapporteur on the situation of human rights in Myanmar, <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf"><em>Banking on the Death Trade: How Banks and Governments Enable the Military Junta in Myanmar</em></a>, A/HRC/56/CRP.7, 26 June 2024.</li>
+        <li>Reuters, <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/"><em>How purchases of sanctioned Iranian jet fuel were disguised by Myanmar</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes"><em>Companies in ASEAN Fuelling Myanmar Junta's International Crimes</em></a>, 24 May 2025.</li>
+        <li>United Nations Special Rapporteur (via Fair Finance Thailand), <a href="https://fairfinancethailand.org/media/hbvatsbm/a-hrc-56-crp-7.pdf"><em>Banking on the Death Trade (archival copy)</em></a>, 26 June 2024.</li>
+        <li>Bank of Thailand and Anti-Money Laundering Office, <a href="https://www.bot.or.th/en/news-and-media/news/news-20241230.html"><em>Joint Statement Enhancing Policies and Operational Guidelines of Financial Institutions Regarding Transactions with High-Risk Countries and Managing Sanctions-Related Risks</em></a>, 30 December 2024.</li>
+        <li>U.S. Department of the Treasury, <a href="https://home.treasury.gov/news/press-releases/jy1555"><em>Treasury Sanctions Burma’s Ministry of Defense and Regime-Controlled Financial Institutions</em></a>, 21 June 2023.</li>
+        <li>SCBX, <a href="https://investor.scbx.com/en/newsroom/press-releases/187779/scbx-group-appoints-sarut-ruttanaporn-as-new-ceo-of-siam-commercial-bank-effective-1-may-2026"><em>SCBX Group Appoints Sarut Ruttanaporn as New CEO of Siam Commercial Bank, Effective 1 May 2026</em></a>, 4 March 2026.</li>
+        <li>Siam Commercial Bank, <a href="https://www.scb.co.th/en/about-us/"><em>Corporate and Management Information</em></a>, accessed December 2026.</li>
+        <li>SCBX, <a href="https://www.scbx.com/en/arthid-nanthawithaya/"><em>Arthid Nanthawithaya</em></a>, accessed December 2026.</li>
+        <li>Siam Commercial Bank, <a href="https://www.scb.co.th/en/about-us/affiliates-financial-business-group/?value=article-topics"><em>Affiliates and Financial Business Group</em></a>, accessed December 2026.</li>
+        <li>SCB Myanmar, <a href="https://www.scbmm.com/en/about-us/contact-us"><em>Contact and Management Information</em></a>, accessed December 2026.</li>
+        <li>SCB Myanmar, <a href="https://www.scbmm.com/en/about-us"><em>About Us</em></a>, accessed December 2026.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>
