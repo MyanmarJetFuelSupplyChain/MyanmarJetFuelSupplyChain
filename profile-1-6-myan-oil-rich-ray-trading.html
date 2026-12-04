@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 1.6: Myan-Oil Company Limited and Rich Ray Trading Company Limited</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Myan-Oil Company Limited and Rich Ray Trading Company Limited</h1>
+    <div class="entity-aka">Also known as Myan Oil, Myan-Oil, Rich Ray Trading, and Royal Rich Ray Company Limited</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Myan-Oil Company Limited and Rich Ray Trading Company Limited are Myanmar registered <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">front companies</a> operating within the Asia Sun Group corporate network to procure aviation fuel for the Myanmar military junta. During calendar year 2023, both firms acted alongside Swan Energy Company Limited to purchase aviation fuel from Thailand based trading intermediaries through United Amara Bank, routing approximately <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">US$15 million</a> in combined proxy transfers. Rich Ray Trading Company Limited is solely owned and directed by <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Chit Htwe</a>, who also solely owns and directs successor proxy PP Petroleum and serves as one of two directors of Myan Oil Terminal Company Limited, which operates the Myan Oil aviation fuel terminal at Thilawa Port. The United Kingdom imposed asset freezes on both companies on <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates">29 October 2024</a> and director disqualification sanctions on <a href="https://find-and-update.company-information.service.gov.uk/disqualified-officers/corporate/-CPfDxCUoYZLlKvIAtt0RSsBzCk">9 April 2025</a>, yet neither entity is sanctioned by the United States, European Union, Canada, or Australia as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <h3>Myan-Oil Company Limited</h3>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Myan-Oil Company Limited</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Private limited company, registered in Myanmar (Also known as Myan Oil and Myan-Oil)</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Bergayar Road, Sanchuang Township, Yangon, Myanmar</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Beneficial owners and directors undisclosed in public filings. Operates within the Asia Sun Group network controlled by Zaw Min Tun and shares registered premises and email contact with Swan Energy Company Limited</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Sanctioned by the United Kingdom in October 2024. Not sanctioned by the United States, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Rich Ray Trading Company Limited</h3>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Rich Ray Trading Company Limited</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Private limited company, registered in Myanmar (Also known as Rich Ray Trading, Rich Ray Trading Company, and Royal Rich Ray Company Limited)</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>No (7c) Myaygone Plaza, Sanchuang Township, Yangon, Myanmar</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Chit Htwe (Sole director and shareholder). Operates within the Asia Sun Group network controlled by Zaw Min Tun</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Sanctioned by the United Kingdom in October 2024. Not sanctioned by the United States, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>Myan-Oil Company Limited and Rich Ray Trading Company Limited functioned as domestic <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">proxy buyers</a> for the Asia Sun Group network, shielding international commodity sellers and correspondent banks from direct transactional links to sanctioned parent companies and the Myanmar military. By dispersing procurement orders across multiple front entities, Asia Sun Group sustained jet fuel deliveries used by the Myanmar Air Force to conduct <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">lethal airstrikes</a> against civilian populations.</p>
+      <p>In 2023, Myan-Oil Company Limited procured aviation fuel from Thailand registered <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">CB Energy</a>, while Rich Ray Trading Company Limited procured aviation fuel from Thailand registered Tawan-Oil Trading Co., Ltd. Both companies cleared international payments through Myanmar private lender United Amara Bank to Thai bank accounts held by the sellers. Following United Kingdom sanctions against both entities in October 2024, Rich Ray Trading sole director and shareholder Chit Htwe shifted active import contracting to undesignated proxy <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">PP Petroleum</a> while serving as one of two directors of Myan Oil Terminal Company Limited, which owns and operates the Myan Oil aviation fuel terminal at Thilawa Port. Myan-Oil Company Limited is a separate legal entity from Myan Oil Terminal Company Limited, though both operate within the Asia Sun Group network.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+      <h3>Post-Sanctions Network Adaptation and Trade Fraud (2024 to 2026)</h3>
+      <p>After the United Kingdom imposed asset freezes on Myan-Oil Company Limited and Rich Ray Trading Company Limited on <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates">29 October 2024</a> and added director disqualification sanctions on <a href="https://find-and-update.company-information.service.gov.uk/disqualified-officers/corporate/-CPfDxCUoYZLlKvIAtt0RSsBzCk">9 April 2025</a>, the Asia Sun Group network rotated procurement to undesignated front firms. Between December 2024 and November 2025, the network imported <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">six cargoes</a> totaling more than 843,000 barrels of aviation fuel, valued at <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">US$109.5 million</a>, into Myanmar under false customs declarations as high speed diesel.</p>
+      <p>Three of those mislabeled aviation fuel shipments, valued at <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">US$41.06 million</a>, were contracted between December 2024 and May 2025 by PP Petroleum, a successor proxy solely owned and directed by Rich Ray Trading controller Chit Htwe. Chit Htwe also serves as one of two directors of Myan Oil Terminal Company Limited, the owner and operator of the Myan Oil aviation fuel terminal at Thilawa Port, linking Rich Ray Trading directly to the physical storage and distribution hub receiving the misdeclared fuel.</p>
+
+      <h3>2023 Proxy Procurement and Payment Channels</h3>
+      <p>During calendar year 2023, Myan-Oil Company Limited, Rich Ray Trading Company Limited, and Swan Energy Company Limited collectively transferred approximately <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">US$15 million</a> for aviation fuel procurement, with no public per entity breakdown available. Myan-Oil Company Limited remitted funds through United Amara Bank to CB Energy's account at <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">Krung Thai Bank</a>, while Rich Ray Trading Company Limited remitted funds through United Amara Bank to Tawan-Oil Trading's account at <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">Kasikorn Bank</a>.</p>
+
+      <h3>Corporate Shared Premises and Sanctions Identifiers</h3>
+      <p>On the United Kingdom Sanctions List, Myan-Oil Company Limited is designated under reference <a href="https://search-uk-sanctions-list.service.gov.uk/designations/MYA0081/Entity">MYA0081</a> (OFSI Group ID 16620) at Bergayar Road, Sanchuang Township, Yangon, with the registered contact email Office.myanmar@swanenergy.co. That street address and contact email are identical to those recorded for Swan Energy Company Limited under reference MYA0085, confirming shared operations within the Asia Sun Group network. Rich Ray Trading Company Limited is designated under reference <a href="https://search-uk-sanctions-list.service.gov.uk/designations/MYA0084/Entity">MYA0084</a> (OFSI Group ID 16623) at No (7c) Myaygone Plaza, Sanchuang Township, Yangon, based on its association with Asia Sun Trading Company Limited and its role in making aviation fuel available to Myanmar security forces.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Asia Sun Group Company Limited (Shoon Group):</strong> Parent conglomerate controlled by Zaw Min Tun that orchestrated proxy aviation fuel procurement through Myan-Oil Company Limited and Rich Ray Trading Company Limited, sanctioned across all five major jurisdictions.</li>
+        <li><strong>Chit Htwe, PP Petroleum, and Myan Oil Terminal Company Limited:</strong> Chit Htwe is the sole director and shareholder of Rich Ray Trading Company Limited and successor proxy <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">PP Petroleum</a>, and serves as one of two directors of Myan Oil Terminal Company Limited, which owns and operates the Myan Oil aviation fuel terminal at Thilawa Port.</li>
+        <li><strong>Swan Energy Company Limited:</strong> Asia Sun Group proxy buyer that shared the Bergayar Road address and Office.myanmar@swanenergy.co contact email with Myan-Oil Company Limited and purchased aviation fuel from CB Energy in 2023.</li>
+        <li><strong>CB Energy (Thailand):</strong> Thailand registered trading intermediary that sold aviation fuel to Myan-Oil Company Limited in 2023, receiving payments through <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">Krung Thai Bank</a>.</li>
+        <li><strong>Tawan-Oil Trading Co., Ltd. (Thailand):</strong> Thailand registered trading intermediary that sold aviation fuel to Rich Ray Trading Company Limited in 2023, receiving payments through <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">Kasikorn Bank</a>.</li>
+        <li><strong>United Amara Bank (UAB):</strong> Myanmar private bank that processed <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">international payments</a> for both Myan-Oil Company Limited and Rich Ray Trading Company Limited in 2023.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Myan-Oil Company Limited</strong>
+              <span class="sd">Asia Sun Group proxy that purchased aviation fuel via CB Energy and United Amara Bank and shares registered premises with Swan Energy</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Rich Ray Trading Company Limited</strong>
+              <span class="sd">Asia Sun Group proxy owned and directed by Chit Htwe that purchased aviation fuel via Tawan-Oil Trading and United Amara Bank</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Asia Sun Group Company Limited</strong>
+              <span class="sd">Parent corporate network orchestrating proxy aviation fuel imports for the Myanmar military</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Swan Energy Company Limited</strong>
+              <span class="sd">Asia Sun Group proxy sharing a Yangon address and contact email with Myan-Oil Company Limited</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>PP Petroleum and Chit Htwe</strong>
+              <span class="sd">Successor Asia Sun Group proxy and individual sole director of Rich Ray Trading Company Limited</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>CB Energy (Thailand)</strong>
+              <span class="sd">Thailand trading intermediary that sold aviation fuel to Myan-Oil Company Limited via Krung Thai Bank</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Tawan-Oil Trading Co., Ltd.</strong>
+              <span class="sd">Thailand trading intermediary that sold aviation fuel to Rich Ray Trading Company Limited via Kasikorn Bank</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>United Amara Bank (UAB)</strong>
+              <span class="sd">Myanmar private bank that processed international aviation fuel payments for both proxy companies</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> Only the United Kingdom has designated Myan-Oil Company Limited and Rich Ray Trading Company Limited, imposing asset freezes on <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates">29 October 2024</a> and director disqualification sanctions on <a href="https://find-and-update.company-information.service.gov.uk/disqualified-officers/corporate/-CPfDxCUoYZLlKvIAtt0RSsBzCk">9 April 2025</a>. Although all five sanctioning jurisdictions have designated parent company Asia Sun Group Company Limited and both proxies fall within the August 2023 United States jet fuel sector determination under <a href="https://home.treasury.gov/news/press-releases/jy1701">Executive Order 14014</a>, the United States, European Union, Canada, and Australia have not listed either company. Because opaque Myanmar corporate registries obscure formal share ownership, financial institutions and suppliers cannot rely on standard 50 percent ownership rules to block transactions involving Asia Sun Group proxies. Furthermore, Rich Ray Trading sole director and shareholder Chit Htwe, successor proxy PP Petroleum, Thailand intermediaries CB Energy and Tawan-Oil Trading, and domestic payment bank United Amara Bank remain completely undesignated across all five jurisdictions.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>24 November 2026:</strong> Justice For Myanmar welcomed the <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment">pledge by</a> the United Kingdom and urged immediate sanctions against Myan Oil network companies, state importer Myanma Petrochemical Enterprise, and joint venture NEPAS.</li>
+        <li><strong>23 November 2026:</strong> Following the International Court of Justice ruling holding Myanmar responsible for genocide against the Rohingya, the United Kingdom Foreign Secretary announced plans to introduce <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">aviation fuel legislation</a> banning the supply of jet fuel to Myanmar alongside new designations of senior military commanders.</li>
+        <li><strong>26 October 2026:</strong> Justice For Myanmar published an <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">investigative report</a> exposing how Asia Sun Group deployed successor proxies directed by Rich Ray Trading owner Chit Htwe to import mislabeled aviation fuel after the 2024 United Kingdom sanctions, calling on governments to sanction the entire network.</li>
+        <li><strong>23 February 2026:</strong> Justice For Myanmar issued a <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">policy call</a> urging the European Union, United Kingdom, Canada, United States, and Australia to impose coordinated sanctions across the junta's aviation fuel supply chain, noting that earlier measures targeted only isolated Asia Sun Group proxies while leaving core state buyers and transit terminals undesignated.</li>
+        <li><strong>9 April 2025:</strong> The United Kingdom Office of Financial Sanctions Implementation added <a href="https://find-and-update.company-information.service.gov.uk/disqualified-officers/corporate/-CPfDxCUoYZLlKvIAtt0RSsBzCk">director disqualification</a> sanctions against both Myan-Oil Company Limited and Rich Ray Trading Company Limited under Section 3A of the Sanctions and Anti-Money Laundering Act 2018.</li>
+        <li><strong>29 October 2024:</strong> The United Kingdom sanctioned Myan-Oil Company Limited and Rich Ray Trading Company Limited as entities associated with Asia Sun Trading Company Limited, a move welcomed by <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-canadian-eu-and-uk-sanctions-on-the-myanmar-junta-and-its-cronies">JFM</a> alongside parallel European Union and Canadian sanctions.</li>
+        <li><strong>26 June 2024:</strong> United Nations Special Rapporteur Tom Andrews published <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">Banking on the Death Trade</a>, identifying Myan-Oil Company Limited and Rich Ray Trading Company Limited as Asia Sun Group proxy buyers and urging governments to freeze the international banking access of United Amara Bank.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Impose Coordinated Sanctions on Both Proxies and Chit Htwe:</strong> The United States, European Union, Canada, and Australia should designate Myan-Oil Company Limited and Rich Ray Trading Company Limited to align with the United Kingdom, and all five jurisdictions should designate Rich Ray Trading sole owner Chit Htwe and successor proxy PP Petroleum to halt network adaptation.</li>
+        <li><strong>Target Enabling Financial Institutions and Regional Intermediaries:</strong> Sanctioning governments should impose targeted financial restrictions on United Amara Bank to sever its international payment channels, while investigating and designating Thailand intermediaries CB Energy and Tawan-Oil Trading if they continue facilitating Myanmar military fuel procurement.</li>
+        <li><strong>Enforce Statutory Bans on Aviation Fuel Transfers:</strong> Governments should follow the United Kingdom's November 2026 legislative commitment by enacting comprehensive statutory prohibitions against the sale, supply, transport, insurance, and financing of aviation fuel destined for Myanmar, closing loopholes exploited through mislabeled diesel shipments.</li>
+        <li><strong>Issue Enhanced Compliance Advisories to Energy and Banking Sectors:</strong> Regulatory authorities should notify regional banks, commodity traders, and maritime insurers of the corporate overlap between sanctioned Asia Sun Group entities, Myan-Oil, Rich Ray Trading, and Chit Htwe's affiliated companies so compliance teams screen transactions by beneficial controllers and shared addresses rather than corporate names alone.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>24 November 2026</td>
+            <td>Justice For Myanmar welcomes the <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment">pledge by</a> the United Kingdom and urges immediate sanctions against Myan Oil network companies, state importer Myanma Petrochemical Enterprise, and joint venture NEPAS.</td>
+          </tr>
+          <tr>
+            <td>23 November 2026</td>
+            <td>Following the 19 November 2026 International Court of Justice ruling holding Myanmar responsible for genocide against the Rohingya, the United Kingdom announces <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">planned legislation</a> to ban the export and supply of aviation fuel to Myanmar.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Justice For Myanmar exposes <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Chit Htwe</a> as the sole director and shareholder of Rich Ray Trading Company Limited and successor proxy PP Petroleum, which imported mislabeled aviation fuel after the 2024 United Kingdom sanctions.</td>
+          </tr>
+          <tr>
+            <td>23 February 2026</td>
+            <td>Justice For Myanmar calls for <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> across the European Union, United Kingdom, Canada, United States, and Australia to close gaps left by partial listings of Asia Sun Group proxies.</td>
+          </tr>
+          <tr>
+            <td>December 2024 to May 2025</td>
+            <td>Successor proxy PP Petroleum, solely owned and directed by Rich Ray Trading controller Chit Htwe, contracts <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">three cargoes</a> of aviation fuel valued at US$41.06 million misdescribed as high speed diesel to evade sanctions scrutiny.</td>
+          </tr>
+          <tr>
+            <td>9 April 2025</td>
+            <td>The United Kingdom imposes <a href="https://find-and-update.company-information.service.gov.uk/disqualified-officers/corporate/-CPfDxCUoYZLlKvIAtt0RSsBzCk">director disqualification</a> sanctions on both Myan-Oil Company Limited and Rich Ray Trading Company Limited under Section 3A of the Sanctions and Anti-Money Laundering Act 2018.</td>
+          </tr>
+          <tr>
+            <td>29 October 2024</td>
+            <td>The United Kingdom imposes <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates">asset freezes</a> on Myan-Oil Company Limited and Rich Ray Trading Company Limited for their association with Asia Sun Trading Company Limited and their role in supplying aviation fuel to Myanmar security forces.</td>
+          </tr>
+          <tr>
+            <td>26 June 2024</td>
+            <td>United Nations Special Rapporteur Tom Andrews publishes <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">Banking on the Death Trade</a>, identifying Myan-Oil Company Limited and Rich Ray Trading Company Limited as Asia Sun Group proxy buyers using United Amara Bank to pay Thailand intermediaries.</td>
+          </tr>
+          <tr>
+            <td>23 August 2023</td>
+            <td>The United States Office of Foreign Assets Control issues a <a href="https://home.treasury.gov/news/press-releases/jy1701">sector determination</a> under Executive Order 14014 authorizing sanctions against any person operating in Myanmar's jet fuel sector.</td>
+          </tr>
+          <tr>
+            <td>Calendar year 2023</td>
+            <td>Myan-Oil Company Limited purchases aviation fuel from CB Energy via Krung Thai Bank and Rich Ray Trading Company Limited purchases from Tawan-Oil Trading via Kasikorn Bank, routing payments through United Amara Bank as part of <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">US$15 million</a> in combined proxy transfers.</td>
+          </tr>
+          <tr>
+            <td>2022</td>
+            <td>Justice For Myanmar first identifies Rich Ray Trading within the Asia Sun Group aviation fuel procurement network.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment"><em>JFM welcomes UK pledge for action on aviation fuel following ICJ genocide judgment</em></a>, 24 November 2026.</li>
+        <li>UK Foreign, Commonwealth &amp; Development Office, <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment"><em>UK leads global action with major new measures against Myanmar military following landmark genocide judgment</em></a>, 23 November 2026.</li>
+        <li>UK Foreign, Commonwealth &amp; Development Office, <a href="https://www.gov.uk/government/speeches/foreign-secretary-statement-to-the-house-of-commons-23-november-2026"><em>Foreign Secretary Statement to the House of Commons: 23 November 2026</em></a>, 23 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify"><em>Myanmar junta exposed using trade fraud to conceal aviation fuel imports as airstrikes intensify</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice For Myanmar calls for new and coordinated sanctions on junta's aviation fuel supply chain</em></a>, 23 February 2026.</li>
+        <li>UK Companies House, <a href="https://find-and-update.company-information.service.gov.uk/disqualified-officers/corporate/-CPfDxCUoYZLlKvIAtt0RSsBzCk"><em>Myan-Oil Company Limited Disqualification Details</em></a>, 9 April 2025.</li>
+        <li>UK Foreign, Commonwealth &amp; Development Office, <a href="https://search-uk-sanctions-list.service.gov.uk/designations/MYA0081/Entity"><em>Designation: Myan-Oil Company Limited (MYA0081)</em></a>, 9 April 2025.</li>
+        <li>UK Foreign, Commonwealth &amp; Development Office, <a href="https://search-uk-sanctions-list.service.gov.uk/designations/MYA0084/Entity"><em>Designation: Rich Ray Trading Company Limited (MYA0084)</em></a>, 9 April 2025.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-canadian-eu-and-uk-sanctions-on-the-myanmar-junta-and-its-cronies"><em>JFM welcomes Canadian, EU and UK sanctions on the Myanmar junta and its cronies</em></a>, 29 October 2024.</li>
+        <li>UK Foreign, Commonwealth &amp; Development Office, <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates"><em>UK, EU and Canada impose new sanctions targeting Myanmar military regime and its associates</em></a>, 29 October 2024.</li>
+        <li>Office of the United Nations High Commissioner for Human Rights, <a href="https://www.ohchr.org/en/press-releases/2024/06/myanmar-report-un-expert-spotlights-role-foreign-banks-facilitating-probable"><em>Myanmar: Report by UN expert spotlights role of foreign banks in facilitating probable war crimes and crimes against humanity</em></a>, 26 June 2024.</li>
+        <li>UN Special Rapporteur on the situation of human rights in Myanmar (Tom Andrews), <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf"><em>Banking on the Death Trade: How Banks and Governments Enable the Military Junta in Myanmar (A/HRC/56/CRP.7)</em></a>, 26 June 2024.</li>
+        <li>US Department of the Treasury, Office of Foreign Assets Control, <a href="https://home.treasury.gov/news/press-releases/jy1701"><em>Treasury Expands Burma-Related Sanctions and Designates Additional Jet Fuel Suppliers in Burma</em></a>, 23 August 2023.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>

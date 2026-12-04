@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 1.3: Myan Oil Terminal Company Limited</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Myan Oil Terminal Company Limited</h1>
+    <div class="entity-aka">Formerly Puma Energy Asia Sun Company Limited (PEAS) and Shoon Energy Thilawa Terminal Company Limited</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Myan Oil Terminal Company Limited owns and operates the petroleum products storage facility at <a href="https://www.amnesty.org/en/latest/news/2022/11/myanmar-amnesty-aviation-fuel/">Thilawa Port</a> in Yangon, which serves as the primary physical entry point for international aviation fuel shipments entering Myanmar. Built by Puma Energy between 2014 and 2017 at an approximate cost of <a href="https://www.prnewswire.co.uk/news-releases/puma-energy-asia-sun-opens-myanmars-largest-and-most-modern-petroleum-products-terminal-621587513.html">USD 92 million</a>, the terminal was transferred to the Asia Sun network in <a href="https://pumaenergy.com/update-puma-energy-fully-exits-myanmar/">December 2022</a> and is beneficially owned by <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">P.E.I. Energy Pte. Ltd.</a>, a United States sanctioned Singapore holding company controlled by <a href="https://home.treasury.gov/news/press-releases/jy1701">Khin Phyu Win</a>. Co managed with the junta controlled Myanma Petrochemical Enterprise, the facility received <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">140,306 metric tonnes</a> of aviation fuel in 2025 alongside continuing deliveries in 2026 that sustain deadly <a href="https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/">military air strikes</a> against civilians. Despite its indispensable role as Myanmar's sole dedicated large scale aviation fuel import terminal, Myan Oil Terminal Company Limited has not been sanctioned in any jurisdiction.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Myan Oil Terminal Company Limited (formerly Puma Energy Asia Sun Company Limited and Shoon Energy Thilawa Terminal Company Limited)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Terminal operating company, registered in Myanmar</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Plot 3, Thilawa Port, Yangon, Myanmar</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Beneficially owned by P.E.I. Energy Pte. Ltd. (Singapore, controlled by Khin Phyu Win), co managed with Myanma Petrochemical Enterprise, and directed by Chit Htwe</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>The Thilawa facility operated by Myan Oil Terminal Company Limited functions as the physical gateway for virtually all imported aviation fuel entering Myanmar. Product tankers berth at Plot 3 of Thilawa Port and discharge <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">Jet A-1</a> into dedicated bulk storage tanks before tanker trucks transport the fuel onward to airport storage depots and Air Force bases. Because Myanmar lacks alternative deep water import infrastructure equipped to handle specialized aviation fuel at commercial scale, every documented maritime aviation fuel shipment since the February 2021 military coup has passed through this terminal.</p>
+      <p>Puma Energy constructed the facility between 2014 and 2017 with a total storage capacity of <a href="https://www.prnewswire.co.uk/news-releases/puma-energy-asia-sun-opens-myanmars-largest-and-most-modern-petroleum-products-terminal-621587513.html">91,000 cubic metres</a> across 11 tanks, including three dedicated Jet A-1 tanks holding 7,000 cubic metres each. Originally operated as Puma Energy Asia Sun Company Limited, a joint venture between Puma Energy Irrawaddy Pte. Ltd. and Asia Sun Energy Co. Ltd., the terminal came under permanent military guard on the morning of the February 2021 coup. Three days after the coup, Puma Energy <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">suspended its operations</a> and bought out its local partner in the aviation distribution joint venture, later resuming limited terminal operations until completing its <a href="https://pumaenergy.com/update-puma-energy-fully-exits-myanmar/">full exit</a> in December 2022.</p>
+      <p>Following Puma Energy's exit, control of the terminal transferred to the <a href="https://www.amnesty.or.th/en/blog/2023/03/myanmar-new-shipments-of-aviation-fuel-revealed-despite-the-militarys-war-crimes/">Asia Sun conglomerate</a>, which also operates under the names Shoon and Myan Oil. The operating entity transitioned through the interim name Shoon Energy Thilawa Terminal Company Limited before registering as Myan Oil Terminal Company Limited, while its Singapore parent company renamed itself from Puma Energy Irrawaddy Pte. Ltd. to <a href="https://www.federalregister.gov/documents/2023/08/28/2023-18469/notice-of-ofac-sanctions-actions">P.E.I. Energy Pte. Ltd.</a> Despite <a href="https://home.treasury.gov/news/press-releases/jy1701">United States sanctions</a> imposed on P.E.I. Energy Pte. Ltd. and Khin Phyu Win in August 2023, the Myanmar registered terminal operator remains undesignated and continues to receive imported fuel alongside <a href="https://www.amnesty.org.uk/latest/myanmar-military-still-importing-aviation-fuel-despite-sanctions-three-years-coup/">co management</a> by Myanma Petrochemical Enterprise.</p>
+      <p>Within Myanmar's aviation fuel distribution network, Myan Oil Terminal Company Limited provides the indispensable physical infrastructure for National Energy Prime Aviation Services Company Limited, known as <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">NEPAS</a>, which holds the primary state license to import and distribute jet fuel. NEPAS is 51 percent owned by the junta controlled Myanma Petrochemical Enterprise and 49 percent owned by Prime Aviation Services Company Limited, a Myanmar entity directed by Khin Phyu Win. In 2025, vessels delivering fuel to the terminal offloaded cargoes disguised as <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">high speed diesel</a> for proxy importers Dynamic Wave Company Limited and PP Petroleum Company Limited, enabling Asia Sun subsidiaries to maintain uninterrupted deliveries to Myanmar Air Force bases through 2026.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+      <h3>Trade fraud, proxy importers, and ongoing deliveries in 2025 and 2026</h3>
+      <p>Between December 2024 and November 2025, the Myanmar military junta and the Asia Sun conglomerate executed at least six fraudulent import transactions exceeding <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">843,000 barrels</a> valued at <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">USD 109.5 million</a> by mislabelling aviation fuel as high speed diesel. Proxy buyers Dynamic Wave Company Limited and PP Petroleum Company Limited routed shipments through <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">Tawan-Oil Trading Co., Ltd.</a> in Thailand and NEC Trading LLC in the United Arab Emirates, including USD 41.06 million in PP Petroleum imports from NEC Trading LLC. Vessel arrival logs show these cargoes discharged at Yangon's Myan Oil terminal in 2025, while Asia Sun subsidiaries continued direct jet fuel deliveries to Air Force bases into 2026.</p>
+      <p>Corporate registry records link Myan Oil Terminal Company Limited directly to this proxy import network through <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Chit Htwe</a>, who serves as one of two directors of the terminal operating company while acting as sole director and shareholder of both PP Petroleum Company Limited and Rich Ray Trading Company Limited. In addition, the terminal serves as the Thilawa terminal link supporting <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Chinese backed efforts</a> to expand domestic jet fuel refining capacity at the adjacent Thanlyin refinery complex on the outskirts of Yangon.</p>
+
+      <h3>Shadow fleet shipments and record import volumes in 2024 and 2025</h3>
+      <p>Myanmar's documented aviation fuel imports surged to <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">140,306 metric tonnes</a> in 2025, more than double the <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">64,562 metric tonnes</a> imported in 2024 and the highest annual volume since the February 2021 coup. Between October 2024 and December 2025, nine shadow fleet shipments aboard the United States sanctioned tankers <a href="https://www.iranwatch.org/news-brief/irans-shadow-fleet-fueling-myanmar-juntas-air-war">NOBLE and REEF</a> (later renamed MARIS) delivered approximately <a href="https://www.iranwatch.org/news-brief/irans-shadow-fleet-fueling-myanmar-juntas-air-war">175,000 tons</a> of aviation fuel loaded at or near Bandar Abbas, Iran, directly to the Myan Oil terminal at Thilawa. These vessels disabled Automatic Identification System transponders and deployed <a href="https://www.iranwatch.org/news-brief/irans-shadow-fleet-fueling-myanmar-juntas-air-war">electronic spoofing</a> to conceal port calls in Iran and Myanmar, followed by a further Iranian tanker shipment in <a href="https://www.iranintl.com/en/202610166333">September 2026</a>. Six confirmed shipments totaling 64,562 metric tonnes arrived in 2024 aboard <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">BARAAWE 1</a> (formerly HUITONG 78), LS MERCURY (formerly YONG SHENG 56), and REEF via the Fujairah Offshore Anchorage Area, Vietnam, and Iran into Thilawa.</p>
+
+      <h3>Vietnam transit shipments and Singapore corporate ownership in 2023</h3>
+      <p>Following Puma Energy's December 2022 exit, <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">seven aviation fuel shipments</a> in 2023 transited Vietnam's Cai Mep Petroleum Terminal, operated by Hai Linh Co. Ltd., and discharged at the Thilawa terminal aboard YIDA 8 and HUITONG 78. Singapore corporate registry records confirm that <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">P.E.I. Energy Pte. Ltd.</a>, formerly Puma Energy Irrawaddy Pte. Ltd., remains active in Singapore and holds direct ownership of Myan Oil Terminal Company Limited despite United States sanctions imposed in August 2023.</p>
+
+      <h3>Physical infrastructure and early post coup deliveries, 2021 to 2022</h3>
+      <p>Constructed by Puma Energy between 2014 and 2017 for approximately USD 92 million on Plot 3 of Thilawa Port, the terminal spans 91,000 cubic metres across 11 storage tanks, including three dedicated Jet A-1 tanks of 7,000 cubic metres each, and historically handled 100 percent of Myanmar's jet fuel market. Between February 2021 and September 2022, at least <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">eight shipments</a> supplied by regional refiners and traders discharged at the terminal before Cargo Link Petroleum Logistics Company Limited distributed the fuel by tanker truck to civilian airports and Myanmar Air Force bases. In January 2022, the Myanma Port Authority ceased publishing <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">public berthing lists</a> for oil and gas vessels to obscure incoming deliveries.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>P.E.I. Energy Pte. Ltd. (formerly Puma Energy Irrawaddy Pte. Ltd.):</strong> Singapore registered holding company that owns Myan Oil Terminal Company Limited, controlled by Khin Phyu Win and <a href="https://home.treasury.gov/news/press-releases/jy1701">sanctioned</a> by the United States in August 2023.</li>
+        <li><strong>NEPAS and Prime Aviation Services Company Limited:</strong> Joint venture holding Myanmar's primary state aviation fuel import license, owned 51 percent by Myanma Petrochemical Enterprise and 49 percent by Prime Aviation Services Company Limited, which is directed by <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Khin Phyu Win</a> and relies exclusively on the terminal for import receipt and storage.</li>
+        <li><strong>Myanma Petrochemical Enterprise (MPE):</strong> Junta controlled state enterprise that <a href="https://www.amnesty.org.uk/latest/myanmar-military-still-importing-aviation-fuel-despite-sanctions-three-years-coup/">co manages</a> the Thilawa terminal alongside the Asia Sun network and holds the 51 percent majority stake in NEPAS.</li>
+        <li><strong>Asia Sun Group Company Limited and Shoon Energy Pte. Ltd.:</strong> Military linked conglomerate that assumed control of the terminal in December 2022 and coordinates aviation fuel procurement and distribution across Myanmar and Singapore.</li>
+        <li><strong>Dynamic Wave Company Limited, PP Petroleum Company Limited, and Rich Ray Trading Company Limited:</strong> Proxy import and affiliated companies linked to Myan Oil Terminal Company Limited through shared director <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Chit Htwe</a> to disguise aviation fuel imports as high speed diesel.</li>
+        <li><strong>Cargo Link Company Limited and Cargo Link Petroleum Logistics Company Limited:</strong> Asia Sun transport subsidiaries operating the <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">tanker truck fleet</a> that hauls aviation fuel from the Thilawa terminal to Air Force bases and airport storage depots.</li>
+        <li><strong>Shadow Fleet Tankers and Maritime Managers (BARAAWE 1, LS MERCURY, MARIS, NOBLE, Sea Route Ship Management FZE):</strong> Sanctioned and dark fleet product tankers and ship managers delivering Iranian and Gulf sourced aviation fuel to the Thilawa berth between 2023 and 2026.</li>
+        <li><strong>Puma Energy and Trafigura (Exited):</strong> Original developers and operators of the Thilawa terminal from 2014 until completing the <a href="https://pumaenergy.com/update-puma-energy-fully-exits-myanmar/">sale</a> of their Myanmar assets to the Asia Sun network in December 2022.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Myan Oil Terminal Company Limited</strong>
+              <span class="sd">Owner and operator of the Thilawa Port aviation fuel terminal</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>P.E.I. Energy Pte. Ltd.</strong>
+              <span class="sd">Singapore parent company of Myan Oil Terminal Company Limited</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Shoon Energy Pte. Ltd.</strong>
+              <span class="sd">Singapore holding company in the Asia Sun aviation fuel network</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>PEIA Pte. Ltd.</strong>
+              <span class="sd">Singapore holding entity owned by Khin Phyu Win</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Khin Phyu Win</strong>
+              <span class="sd">Beneficial owner of P.E.I. Energy and director of Prime Aviation Services</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myan-Oil Company Limited</strong>
+              <span class="sd">Separate Asia Sun fuel subsidiary designated by the United Kingdom in October 2024</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Cargo Link Petroleum Logistics Company Limited</strong>
+              <span class="sd">Tanker truck operator hauling fuel from Thilawa to air bases</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> Myan Oil Terminal Company Limited remains directly unlisted by the United States, United Kingdom, European Union, Canada, and Australia despite operating the single physical port facility through which virtually all imported aviation fuel enters Myanmar. While the United States sanctioned parent company <a href="https://home.treasury.gov/news/press-releases/jy1701">P.E.I. Energy Pte. Ltd.</a> in August 2023 and the United Kingdom sanctioned sister entity <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates">Myan-Oil Company Limited</a> in October 2024, omitting Myan Oil Terminal Company Limited by name from sanctions lists weakens automated compliance screening and allows non-US vessels, maritime insurers, and port service providers to interact with the Myanmar registered terminal operator without triggering direct named designation exposure.</p>
+        <p><strong>Sectoral and Statutory Prohibitions:</strong> Canada remains the only jurisdiction with a comprehensive statutory ban prohibiting the export, sale, supply, and shipment of aviation fuel and the provision of shipping insurance to Myanmar under <a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html">SOR/2023-228</a>, alongside ownership and control rules covering Asia Sun Group Company Limited subsidiaries. On 23 November 2026, following the International Court of Justice genocide ruling against Myanmar, the United Kingdom <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">pledged legislation</a> restricting the export and supply of aviation fuel to Myanmar, though formal enactment remained pending as of 1 December 2026.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>30 November 2026:</strong> Following military air strikes that killed more than 70 civilians across Magwe, Shan, and Rakhine states, Amnesty International demanded an <a href="https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/">urgent international suspension</a> of aviation fuel shipments to Myanmar.</li>
+        <li><strong>24 November 2026:</strong> Justice For Myanmar welcomed the United Kingdom's pledge to curb aviation fuel exports after the International Court of Justice genocide judgment and called for <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment">immediate sanctions</a> on Myanma Petrochemical Enterprise, NEPAS, and the Myan Oil network.</li>
+        <li><strong>26 October 2026:</strong> Justice For Myanmar published an investigation exposing USD 109.5 million in aviation fuel disguised as high speed diesel discharged at the Myan Oil terminal and urged the United States, United Kingdom, European Union, Canada, and Australia to impose coordinated sanctions and launch <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">customs fraud probes</a> in Singapore and Thailand.</li>
+        <li><strong>23 February 2026:</strong> Justice For Myanmar submitted evidence to the <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">Australian Senate</a> calling for targeted sanctions on Myan Oil Terminal Company Limited, Myanma Petrochemical Enterprise, and shadow fleet vessels.</li>
+        <li><strong>25 January 2026:</strong> Amnesty International documented <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">109,604 metric tonnes</a> of 2025 jet fuel imports arriving at Thilawa on suspected Iranian shadow fleet tankers and called for strict enforcement of sanctions and maritime bans.</li>
+        <li><strong>24 August 2023:</strong> After the United States designated P.E.I. Energy Pte. Ltd. and Khin Phyu Win, Justice For Myanmar urged governments to designate the <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-us-action-to-block-the-myanmar-juntas-access-to-jet-fuel">terminal operating company</a> directly alongside Myanma Petrochemical Enterprise.</li>
+        <li><strong>March 2023:</strong> Amnesty International, Global Witness, and Burma Campaign UK identified the <a href="https://www.amnesty.or.th/en/blog/2023/03/myanmar-new-shipments-of-aviation-fuel-revealed-despite-the-militarys-war-crimes/">Asia Sun conglomerate</a> as the buyer of Puma Energy's Thilawa terminal and called for targeted sanctions on the facility.</li>
+        <li><strong>October and November 2022:</strong> Amnesty International and Justice For Myanmar published <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/"><em>Deadly Cargo</em></a>, exposing the Thilawa terminal's role in supplying Myanmar Air Force bases and urging supply chain sanctions.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Designate Myan Oil Terminal Company Limited across all five jurisdictions:</strong> The United States, United Kingdom, European Union, Canada, and Australia should impose direct sanctions on Myan Oil Terminal Company Limited, Myanma Petrochemical Enterprise, NEPAS, Prime Aviation Services Company Limited, Dynamic Wave Company Limited, PP Petroleum Company Limited, and director Chit Htwe to create immediate legal exposure for any vessel, insurer, or port service provider engaging with the Thilawa facility.</li>
+        <li><strong>Enact comprehensive aviation fuel and maritime insurance bans:</strong> The United Kingdom should swiftly enact its November 2026 legislative pledge to ban aviation fuel exports and supply to Myanmar, and the United States, European Union, and Australia should adopt statutory embargoes on jet fuel transfers, brokering, and maritime insurance matching Canada's framework.</li>
+        <li><strong>Investigate trade fraud and enforce sanctions in Singapore and Thailand:</strong> Authorities in Singapore and Thailand should investigate customs declarations, corporate registries, and banking transactions involving P.E.I. Energy Pte. Ltd., Tawan-Oil Trading Co., Ltd., and proxy buyers Dynamic Wave Company Limited and PP Petroleum Company Limited to halt the mislabelling of aviation fuel as high speed diesel.</li>
+        <li><strong>Target shadow fleet tankers and maritime service providers:</strong> Sanctions authorities and flag states should designate and deregister shadow fleet tankers, ship managers, and classification or insurance providers facilitating Iranian and Gulf aviation fuel deliveries into Thilawa Port.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>30 November 2026</td>
+            <td>Amnesty International demands an <a href="https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/">urgent international suspension</a> of aviation fuel shipments to Myanmar after military air strikes kill more than 70 civilians.</td>
+          </tr>
+          <tr>
+            <td>23 November 2026</td>
+            <td>Following the International Court of Justice genocide judgment against Myanmar, the United Kingdom pledges to <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">introduce legislation</a> restricting aviation fuel exports and supply to Myanmar.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Justice For Myanmar exposes six fraudulent shipments of aviation fuel mislabelled as high speed diesel worth <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">USD 109.5 million</a> discharged at the Myan Oil terminal through proxy buyers Dynamic Wave Company Limited and PP Petroleum Company Limited, linking shared director Chit Htwe and reporting 140,306 metric tonnes of 2025 imports.</td>
+          </tr>
+          <tr>
+            <td>September 2026</td>
+            <td>A United States sanctioned tanker delivers an <a href="https://www.iranintl.com/en/202610166333">additional shipment</a> of Iranian jet fuel to Myanmar despite international scrutiny.</td>
+          </tr>
+          <tr>
+            <td>23 February 2026</td>
+            <td>Justice For Myanmar submits evidence to the <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">Australian Senate</a> calling for sanctions on Myan Oil Terminal Company Limited, Myanma Petrochemical Enterprise, and shadow fleet tankers.</td>
+          </tr>
+          <tr>
+            <td>25 January 2026</td>
+            <td>Amnesty International reports that Myanmar's 2025 aviation fuel imports reached <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">109,604 metric tonnes</a>, a 69 percent rise over 2024, delivered to Thilawa via seven shipments aboard suspected Iranian shadow fleet tankers NOBLE and REEF.</td>
+          </tr>
+          <tr>
+            <td>29 October 2024</td>
+            <td>The United Kingdom sanctions sister entity <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates">Myan-Oil Company Limited</a> alongside Asia Sun Group entities, leaving Myan Oil Terminal Company Limited undesignated.</td>
+          </tr>
+          <tr>
+            <td>2024 (Full Year)</td>
+            <td>Six confirmed aviation fuel shipments totaling <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">64,562 metric tonnes</a> discharge at the Thilawa terminal aboard BARAAWE 1 (formerly HUITONG 78), LS MERCURY (formerly YONG SHENG 56), and REEF.</td>
+          </tr>
+          <tr>
+            <td>27 October 2023</td>
+            <td>Canada's statutory embargo (<a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html">SOR/2023-228</a>) takes effect, prohibiting aviation fuel exports, supply, and maritime insurance to Myanmar.</td>
+          </tr>
+          <tr>
+            <td>23 August 2023</td>
+            <td>The United States designates <a href="https://home.treasury.gov/news/press-releases/jy1701">P.E.I. Energy Pte. Ltd.</a>, Khin Phyu Win, PEIA Pte. Ltd., and Shoon Energy Pte. Ltd., while leaving the Myanmar registered terminal operating company undesignated.</td>
+          </tr>
+          <tr>
+            <td>2023 (Full Year)</td>
+            <td>Seven shipments routed through Vietnam's <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Cai Mep Petroleum Terminal</a> discharge at the Thilawa facility aboard YIDA 8 and HUITONG 78 under Asia Sun conglomerate control.</td>
+          </tr>
+          <tr>
+            <td>25 December 2022</td>
+            <td>Puma Energy completes the <a href="https://pumaenergy.com/update-puma-energy-fully-exits-myanmar/">sale</a> of its Myanmar assets to the Asia Sun network, which renames the terminal operator Shoon Energy Thilawa Terminal Company Limited and subsequently Myan Oil Terminal Company Limited.</td>
+          </tr>
+          <tr>
+            <td>November 2022</td>
+            <td>Amnesty International and Justice For Myanmar publish <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/"><em>Deadly Cargo</em></a>, documenting eight post coup aviation fuel shipments offloaded at Thilawa between February 2021 and September 2022 and distributed to Myanmar Air Force bases.</td>
+          </tr>
+          <tr>
+            <td>January 2022</td>
+            <td>The Myanma Port Authority stops publishing <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">public berthing lists</a> for vessels transporting oil and gas cargoes into Yangon.</td>
+          </tr>
+          <tr>
+            <td>February 2021</td>
+            <td>Soldiers occupy the Thilawa terminal on the morning of the 1 February coup, and Puma Energy <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">buys out</a> its local partner in the aviation distribution joint venture three days later.</td>
+          </tr>
+          <tr>
+            <td>May 2017</td>
+            <td>Puma Energy Asia Sun Company Limited opens the <a href="https://www.prnewswire.co.uk/news-releases/puma-energy-asia-sun-opens-myanmars-largest-and-most-modern-petroleum-products-terminal-621587513.html">USD 92 million</a> Thilawa terminal with 91,000 cubic metres of storage capacity, including three dedicated Jet A-1 tanks.</td>
+          </tr>
+          <tr>
+            <td>25 June 2014</td>
+            <td>Puma Energy Irrawaddy Pte. Ltd. (80 percent) and Asia Sun Energy Co. Ltd. (20 percent) incorporate Puma Energy Asia Sun Company Limited to construct and operate the Plot 3 terminal at Thilawa Port.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/"><em>Myanmar: Wave of Deadly Air Strikes a 'Wake-Up Call' on Ongoing Military Violence</em></a>, 30 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment"><em>JFM Welcomes UK Pledge for Action on Aviation Fuel Following ICJ Genocide Judgment</em></a>, 24 November 2026.</li>
+        <li>UK Foreign, Commonwealth and Development Office, <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment"><em>UK Leads Global Action With Major New Measures Against Myanmar Military Following Landmark Genocide Judgment</em></a>, 23 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar Junta's Aviation Fuel Trade Fraud Exposed</em></a>, 26 October 2026.</li>
+        <li>The Nation Thailand, <a href="https://www.nationthailand.com/news/asean/40072756"><em>Myanmar disguised Iranian jet fuel as diesel, Reuters finds</em></a>, 26 October 2026.</li>
+        <li>Reuters, <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/"><em>How purchases of sanctioned Iranian jet fuel were disguised by Myanmar</em></a>, 26 October 2026.</li>
+        <li>Reuters / Iran International, <a href="https://www.iranintl.com/en/202610166333"><em>Iran shipped jet fuel to Myanmar despite US blockade - Reuters</em></a>, 16 October 2026.</li>
+        <li>Democratic Voice of Burma, <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/"><em>Chinese Firms Are Helping Myanmar's Military Build a Jet Fuel Refinery, Investigation Finds</em></a>, 1 August 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice For Myanmar Calls for New and Coordinated Sanctions on Junta's Aviation Fuel Supply Chain</em></a>, 23 February 2026.</li>
+        <li>Iran Watch, <a href="https://www.iranwatch.org/news-brief/irans-shadow-fleet-fueling-myanmar-juntas-air-war"><em>Iran's Shadow Fleet Fueling Myanmar Junta's Air War</em></a>, 26 January 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet Fuel Used in Deadly Air Strikes Flowing in on 'Ghost Ships' With Suspected Links to Iran</em></a>, 25 January 2026.</li>
+        <li>Reuters, <a href="https://www.reuters.com/world/asia-pacific/irans-shadow-fleet-is-fueling-myanmar-juntas-air-war-2026-01-26/"><em>Iran’s shadow fleet is fueling Myanmar junta’s air war</em></a>, 26 January 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes"><em>Companies in ASEAN Fuelling Myanmar Junta's International Crimes</em></a>, May 2025.</li>
+        <li>UK Foreign, Commonwealth and Development Office, <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates"><em>UK, EU and Canada impose new sanctions targeting Myanmar military regime and its associates</em></a>, 29 October 2024.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/"><em>Myanmar: New Data Suggests Military Still Importing Fuel for Deadly Air Strikes Despite Sanctions</em></a>, 31 January 2024.</li>
+        <li>Government of Canada, <a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html"><em>Regulations Amending the Special Economic Measures (Burma) Regulations (SOR/2023-228)</em></a>, 27 October 2023.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-us-action-to-block-the-myanmar-juntas-access-to-jet-fuel"><em>JFM Welcomes US Action to Block the Myanmar Junta's Access to Jet Fuel</em></a>, 24 August 2023.</li>
+        <li>US Department of the Treasury, <a href="https://home.treasury.gov/news/press-releases/jy1701"><em>Treasury Expands Burma-Related Sanctions and Designates Additional Jet Fuel Suppliers in Burma</em></a>, 23 August 2023.</li>
+        <li>Amnesty International, Global Witness, and Burma Campaign UK, <a href="https://www.amnesty.or.th/en/blog/2023/03/myanmar-new-shipments-of-aviation-fuel-revealed-despite-the-militarys-war-crimes/"><em>Myanmar: New Shipments of Aviation Fuel Revealed Despite the Military's War Crimes</em></a>, March 2023.</li>
+        <li>Puma Energy, <a href="https://pumaenergy.com/update-puma-energy-fully-exits-myanmar/"><em>Update: Puma Energy Fully Exits Myanmar</em></a>, 25 December 2022.</li>
+        <li>Amnesty International and Justice For Myanmar, <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/"><em>Deadly Cargo: Exposing the Supply Chain That Fuels War Crimes in Myanmar</em></a>, November 2022.</li>
+        <li>Safety4Sea, <a href="https://safety4sea.com/myanmars-largest-fuel-storage-terminal-opens-at-thilawa-port/"><em>Myanmar's Largest Fuel Storage Terminal Opens at Thilawa Port</em></a>, May 2017.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>
