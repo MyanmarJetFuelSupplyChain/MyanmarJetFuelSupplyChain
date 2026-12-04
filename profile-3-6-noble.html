@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 3.6: NOBLE (IMO 9162928)</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">NOBLE (IMO 9162928)</h1>
+    <div class="entity-aka">Formerly ASTRA, TRAA3, and HURON</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>NOBLE (IMO 9162928), formerly named ASTRA, TRAA3, and HURON, is a shadow fleet chemical and oil products tanker that delivered <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">four shipments</a> of aviation fuel to Myanmar between January and June 2025, with evidence of Iranian origin and a substantial risk of military end use. Although the United States designated the vessel under its <a href="https://ofac.treasury.gov/recent-actions/20240627">Iran sanctions</a> program in June 2024, the tanker continued operating throughout 2025 and 2026 following its name change, with documented Automatic Identification System irregularities and a reported Guinea flag described by JFM, citing Equasis, as a <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">false flag</a> of Guinea. Registered to UAE-domiciled Sea Hill Maritime SA and managed by US sanctioned Sea Route Ship Management FZE, NOBLE transported fuel reported by Reuters to have been disguised on junta import filings as <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">South African diesel</a> for domestic military linked brokers. Through 1 December 2026, the United Kingdom, European Union, Canada, and Australia have not sanctioned NOBLE (IMO 9162928).</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>NOBLE (IMO 9162928)</td>
+          </tr>
+          <tr>
+            <th>Former names:</th>
+            <td>ASTRA (name at June 2024 US designation), TRAA3 (prior name and call sign), HURON (built name), TAGUS, LADY SOFIA, and ARCTURUS</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Chemical and oil products tanker (Medium Range, built 1998 at Onomichi Dockyard Co. Ltd., Japan. 182.5 metres length overall, 32.2 metres beam, 47,198 DWT, 28,400 GT)</td>
+          </tr>
+          <tr>
+            <th>Identifiers and flag:</th>
+            <td><a href="https://www.vesselfinder.com/vessels/details/9162928">IMO 9162928</a>, MMSI 632001088, Call Sign 3X2063 (MagicPort; MaritimeOptima reports a different call sign). Reported flag: Guinea (registration identified as false by JFM citing Equasis) (flagged to Gabon at time of June 2024 US designation). Polish Register of Shipping classification reportedly suspended on 1 February 2023, according to Rynda; current status not independently verified. Distinct from separate Russia sanctioned tanker NOBLE (IMO 9333400)</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Registered owner Sea Hill Maritime SA, Hamriyah Free Zone, Sharjah, United Arab Emirates. ISM and commercial manager Sea Route Ship Management FZE, Office E-26F-15, P1-ELOB, Hamriyah Free Zone, Sharjah, United Arab Emirates (IMO company number 6233526)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Registered owner Sea Hill Maritime SA and manager Sea Route Ship Management FZE share the same Hamriyah Free Zone office address in Sharjah with Amethyst Maritime Ventures SA, raising questions about possible common beneficial ownership or operational control, which remain unverified</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Sanctioned by the United States in June 2024. Not sanctioned by the United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>NOBLE serves as a primary maritime transport vessel in the covert supply chain delivering <a href="https://www.reuters.com/world/asia-pacific/irans-shadow-fleet-is-fueling-myanmar-juntas-air-war-2026-01-26/">Iranian aviation fuel</a> to Myanmar's illegal military junta. Between January and June 2025, the tanker completed four documented aviation fuel voyages, with evidence of Iranian origin, to the <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Myan Oil Terminal</a> at Thilawa Port near Yangon, supplying fuel at substantial risk of use in military airstrikes against civilians and civilian infrastructure.</p>
+      <p>Investigations identify possible staging at the <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Fujairah Offshore Anchorage Area</a> in the United Arab Emirates, evidence of Iranian loading and documented AIS interruptions during voyages to Myanmar. Inside Myanmar, investigations link documented fuel imports to <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> schemes that misdeclare Iranian jet fuel as diesel from South Africa on behalf of junta linked importers including Dynamic Wave Company Limited, PP Petroleum, and Asia Sun Group.</p>
+      <p>Screening and enforcement bodies must verify the permanent identifier <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=47319">IMO 9162928</a> because a separate oil products tanker also named <a href="https://www.opensanctions.org/entities/NK-797JR3GHuMzApFXVAsbWT7/">NOBLE (IMO 9333400, formerly SCF NEVA and NEVA)</a> is sanctioned by the United Kingdom, European Union, Canada, and Australia under Russian oil sanctions programs and is unrelated to this vessel.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>Current Vessel Status and Gulf of Oman Movements (Late 2026)</h3>
+      <p>Maritime tracking records indicate that NOBLE (IMO 9162928, MMSI 632001088, call sign 3X2063) was reported operational in the Gulf of Oman through <a href="https://magicport.ai/vessels/tanker/noble-mmsi-632001088">29 November 2026</a>, with a reported departure from Shinas, Oman on <a href="https://maritimeoptima.com/public/vessels/pages/imo:9162928/mmsi:632001088/NOBLE.html">19 November 2026</a> for Fujairah in the United Arab Emirates. According to JFM, the international shipping database Equasis flags the vessel's Guinea registration as a <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">false flag</a>. Rynda reportedly records that the Polish Register of Shipping <a href="https://rynda.io/vessels/9162928-noble">suspended class</a> on 1 February 2023 due to an overdue survey. The reported absence of port state control inspections over the preceding 36 months and current classification status could not be independently verified. Despite its June 2024 United States sanctions designation, the vessel continues operating under UAE-domiciled registered owner Sea Hill Maritime SA and ISM manager Sea Route Ship Management FZE.</p>
+
+      <h3>Diesel Misdescription Trade Fraud and Financial Routing (2025 to 2026)</h3>
+      <p>On 26 October 2026, Justice For Myanmar and Reuters published parallel investigations exposing a <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> scheme documented in six commercial and authorization records for more than <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">843,000 barrels</a> of aviation fuel with a declared value of USD 109.5 million between December 2024 and November 2025, misdescribed as high speed diesel. These records do not independently establish completion of every shipment. A shipment arriving aboard NOBLE on <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">17 June 2025</a>, contracted on 29 May 2025, was covered by sham commercial paperwork declaring the Iranian fuel as <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">South African diesel</a> sold by Thailand based intermediary Tawan-Oil Trading Co., Ltd. to Myanmar proxy Dynamic Wave Company Limited. Reuters reports that NOBLE carried just under 200,000 barrels in June 2025, compared with 202,000 barrels specified in the 29 May contract. Commercial documents and foreign exchange authorizations specified payment through <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">Siam Commercial Bank</a> in Thailand, but Reuters could not establish whether payment was made. <a href="https://www.nationthailand.com/business/banking-finance/40072777">SCB subsequently denied</a> that Tawan-Oil Trading had ever held an account, maintained a business relationship or conducted a transaction with the bank; <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">Reuters incorporated the denial in its updated investigation</a>. Identical customs tariffs and Specific Goods Tax rates support the interpretation that the misdescription was intended to evade sanctions screening, but do not establish its exclusive purpose.</p>
+
+      <h3>Iranian Fuel Loading, AIS Evasion, and Documented Deliveries (2024 to 2026)</h3>
+      <p>Between January and June 2025, NOBLE completed <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">four confirmed deliveries</a> of aviation fuel to Myanmar. Amnesty reported suspected Iranian origins, possible offshore staging and AIS interruptions; subsequent Reuters reporting strengthened the evidence of Iranian supply. Satellite imagery placed NOBLE directly at <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Bandar Abbas</a> ahead of its June 2025 arrival in Myanmar, while Kpler maritime intelligence attributed the preceding three shipments to Iranian origin. A reported late January 2026 SynMax observation described NOBLE <a href="https://www.reuters.com/world/asia-pacific/irans-shadow-fleet-is-fueling-myanmar-juntas-air-war-2026-01-26/">spoofing its AIS</a> coordinates; the precise observation has not been independently verified. All four Myanmar voyages occurred at least six months after the United States sanctioned the vessel under its <a href="https://ofac.treasury.gov/recent-actions/20240627">ASTRA name</a> on 27 June 2024.</p>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Arrival Date</th>
+            <th>Load Port and Staging</th>
+            <th>Offloading Terminal</th>
+            <th>Linked Brokers and Intermediaries</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>17 June 2025 (1 voyage)</td>
+            <td>Bandar Abbas, Iran (satellite evidence; contracted 29 May 2025 as South African diesel; 202,000 barrels contracted, just under 200,000 reported delivered); UAE staging reported</td>
+            <td>Myan Oil Terminal, Thilawa, Yangon</td>
+            <td>Dynamic Wave Company Limited via Tawan-Oil Trading Co., Ltd.</td>
+          </tr>
+          <tr>
+            <td>January to May 2025 (3 voyages)</td>
+            <td>Iranian origin assessed by Kpler; precise loading and staging unconfirmed</td>
+            <td>Myan Oil Terminal, Thilawa, Yangon</td>
+            <td>Individual importers unconfirmed; Dynamic Wave, PP Petroleum and Asia Sun Group / NEPAS identified in the wider procurement network</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Sea Hill Maritime SA:</strong> Registered owner of NOBLE domiciled in the Hamriyah Free Zone, Sharjah, United Arab Emirates, sharing the exact same registered office address as Amethyst Maritime Ventures SA, the owner of companion tanker MARIS.</li>
+        <li><strong>Sea Route Ship Management FZE:</strong> ISM and commercial manager of NOBLE based at Office E-26F-15, P1-ELOB, Hamriyah Free Zone, Sharjah, United Arab Emirates, which was sanctioned by <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=47325">OFAC in June 2024</a> alongside NOBLE and MARIS.</li>
+        <li><strong>MARIS (formerly REEF and BALTIC HORIZON):</strong> Companion shadow fleet tanker (IMO 9263382) managed by Sea Route Ship Management FZE that executed parallel <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">diesel misdescription</a> deliveries of Iranian aviation fuel to Myanmar between 2024 and 2025.</li>
+        <li><strong>Dynamic Wave Company Limited, PP Petroleum, and Asia Sun Group:</strong> Myanmar junta linked proxy companies and domestic brokers identified in the broader procurement network using fraudulent <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">high speed diesel</a> declarations to conceal end user National Energy Prime Aviation Services Co. Ltd.</li>
+        <li><strong>Tawan-Oil Trading Co., Ltd. and NEC Trading:</strong> Thailand and UAE based trading intermediaries used on sham contracts to disguise Iranian aviation fuel shipments as <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">South African diesel</a>, with Tawan-Oil Trading Co., Ltd. identified as nominal seller for NOBLE's June 2025 shipment and NEC Trading operating in parallel scheme deliveries.</li>
+        <li><strong>Siam Commercial Bank and Foreign Exchange Supervisory Committee:</strong> Thai financial institution named in payment instructions, which <a href="https://www.nationthailand.com/business/banking-finance/40072777">denied any account, business relationship or transaction with Tawan-Oil Trading</a>, and the Myanmar junta body that approved <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">fraudulent import</a> permits and foreign exchange allocations.</li>
+        <li><strong>Myan Oil Terminal Company Limited:</strong> Storage facility at Thilawa Port, Yangon, where NOBLE offloaded all four confirmed <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">aviation fuel</a> shipments; AIS interruptions were documented, but not independently established for every discharge.</li>
+        <li><strong>Fujairah Offshore Anchorage Area and Bandar Abbas:</strong> UAE offshore staging anchorage and Iranian port near the Bandar Abbas Oil Refinery overseen by NIORDC and NIOC, where satellite imagery documented NOBLE ahead of its June delivery of <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Iranian fuel</a>.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>NOBLE (IMO 9162928)</strong>
+              <span class="sd">Formerly ASTRA, TRAA3, and HURON. Chemical and oil products tanker operating under a reported Guinea flag (registration validity disputed) that delivered four aviation fuel cargoes to Myanmar in 2025.</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Sea Hill Maritime SA</strong>
+              <span class="sd">Registered owner of NOBLE (IMO 9162928) domiciled in the Hamriyah Free Zone, Sharjah, United Arab Emirates.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Sea Route Ship Management FZE</strong>
+              <span class="sd">ISM and commercial manager of NOBLE (IMO 9162928) and MARIS (IMO 9263382) based in the Hamriyah Free Zone, Sharjah, United Arab Emirates.</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>MARIS (IMO 9263382)</strong>
+              <span class="sd">Formerly REEF and BALTIC HORIZON. Companion shadow fleet tanker managed by Sea Route Ship Management FZE that delivered Iranian aviation fuel to Myanmar.</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> The United States designated NOBLE under the name ASTRA on 27 June 2024 pursuant to Executive Order 13846 for transporting Iranian petrochemical products, alongside manager Sea Route Ship Management FZE and companion vessel MARIS, though OFAC SDN entry 47319 still lists the vessel under its prior name ASTRA without adding the NOBLE alias. Through 1 December 2026, the United Kingdom, European Union, Canada, and Australia have not designated NOBLE (IMO 9162928), Sea Route Ship Management FZE, or registered owner Sea Hill Maritime SA. This jurisdictional mismatch raises enforcement concerns given NOBLE's four documented Myanmar aviation fuel voyages in 2025 and reported continued activity in 2026. The absence of designation in other jurisdictions does not establish the cause of continued operations or absence of other applicable restrictions. Screening authorities must verify permanent identifier IMO 9162928 because the UK, EU, Canada, and Australia sanctioned a separate Russia linked tanker named NOBLE (IMO 9333400) in 2025.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>30 November 2026:</strong> Amnesty International documented ongoing deadly Myanmar military airstrikes in the context of the November 2026 International Court of Justice <a href="https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/">genocide ruling</a>, reiterated urgent calls for all states to suspend jet fuel supplies to Myanmar, and welcomed the United Kingdom government's pledge to stop the sale of jet fuel to Myanmar.</li>
+        <li><strong>26 October 2026:</strong> Justice For Myanmar exposed the junta's <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud scheme</a> disguising Iranian aviation fuel transported by NOBLE as high speed diesel, calling on governments, banks, insurers, and port authorities to enforce sanctions across the Myanmar aviation fuel supply chain.</li>
+        <li><strong>9 March 2026:</strong> The Business &amp; Human Rights Resource Centre recorded that <a href="https://www.business-humanrights.org/en/latest-news/sea-hill-maritime-sa-could-not-be-contacted/">Sea Hill Maritime SA</a> and <a href="https://www.business-humanrights.org/en/latest-news/sea-route-ship-management-fze-could-not-be-contacted/">Sea Route Ship Management FZE</a> could not be contacted regarding the fuel supply allegations.</li>
+        <li><strong>23 February 2026:</strong> Justice For Myanmar called for <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> across five jurisdictions, including the United States, with additional vessel designations sought against NOBLE (IMO 9162928), registered owner Sea Hill Maritime SA, and manager Sea Route Ship Management FZE.</li>
+        <li><strong>25 January 2026:</strong> Amnesty International published its <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Ghost Ships</a> investigation documenting NOBLE's four aviation fuel deliveries to Myanmar in 2025 and urging comprehensive international sanctions on the vessels and companies enabling the supply chain.</li>
+        <li><strong>January 2026:</strong> UN Special Rapporteur on the situation of human rights in Myanmar Tom Andrews warned that Iranian aviation fuel shipments aboard ghost fleet tankers like NOBLE are directly <a href="https://www.reuters.com/world/asia-pacific/irans-shadow-fleet-is-fueling-myanmar-juntas-air-war-2026-01-26/">fueling mass atrocities</a> and urged governments to hold suppliers accountable.</li>
+        <li><strong>27 June 2024:</strong> The United States Department of State and OFAC designated <a href="https://ofac.treasury.gov/recent-actions/20240627">ASTRA</a> (now NOBLE, IMO 9162928), Sea Route Ship Management FZE, and BALTIC HORIZON (now MARIS) under Executive Order 13846 for transporting sanctioned Iranian petroleum and petrochemical products.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Designate NOBLE (IMO 9162928) Across Allied Jurisdictions:</strong> The United Kingdom, European Union, Canada, and Australia should urgently impose coordinated sanctions on NOBLE, explicitly specifying permanent identifier IMO 9162928 and aliases ASTRA, TRAA3, and HURON to close cross jurisdictional loopholes and prevent confusion with separate vessel IMO 9333400.</li>
+        <li><strong>Sanction Sea Hill Maritime SA and Co-Located Shell Owners:</strong> The United States, United Kingdom, European Union, Canada, and Australia should designate registered owner Sea Hill Maritime SA alongside Amethyst Maritime Ventures SA, while the UK, EU, Canada, and Australia should align with the United States by designating Sea Route Ship Management FZE.</li>
+        <li><strong>Enforce UAE Free Zone and Flag Registry Accountability:</strong> Authorities in the United Arab Emirates, including the Hamriyah Free Zone Authority and the Executive Office for Control and Non-Proliferation, should investigate Sea Hill Maritime SA and Sea Route Ship Management FZE and revoke licences or freeze assets where legally warranted, while maritime authorities should verify flag and classification validity and take appropriate action under applicable law.</li>
+        <li><strong>Mandate Enhanced Commodity and Financial Due Diligence:</strong> Banks, marine insurers, classification societies, and port authorities in the Gulf, South Asia, and Southeast Asia should scrutinize diesel shipments bound for Myanmar, reject falsified certificates of origin, and block transactions involving junta linked brokers and intermediaries.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>29 November 2026</td>
+            <td>AIS tracking records indicate NOBLE (IMO 9162928) operating in the <a href="https://magicport.ai/vessels/tanker/noble-mmsi-632001088">Gulf of Oman</a> under its reported Guinea flag (registration validity disputed), with a reported departure from Shinas, Oman on 19 November 2026 toward Fujairah, United Arab Emirates.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Justice For Myanmar and Reuters publish investigations revealing that NOBLE transported Iranian aviation fuel to Myan Oil Terminal in 2025 under <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> paperwork misdeclaring the cargo as South African high speed diesel including the June shipment for Dynamic Wave Company Limited under a contract with Thailand's Tawan-Oil Trading Co., Ltd.; PP Petroleum was identified in the wider procurement network.</td>
+          </tr>
+          <tr>
+            <td>9 March 2026</td>
+            <td>The Business &amp; Human Rights Resource Centre recorded that <a href="https://www.business-humanrights.org/en/latest-news/sea-hill-maritime-sa-could-not-be-contacted/">Sea Hill Maritime SA</a> and <a href="https://www.business-humanrights.org/en/latest-news/sea-route-ship-management-fze-could-not-be-contacted/">Sea Route Ship Management FZE</a> could not be contacted.</td>
+          </tr>
+          <tr>
+            <td>23 February 2026</td>
+            <td>Justice For Myanmar issues a formal call for <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> across five jurisdictions, including the United States, with additional designations sought for NOBLE (IMO 9162928), registered owner Sea Hill Maritime SA, and manager Sea Route Ship Management FZE.</td>
+          </tr>
+          <tr>
+            <td>Late January 2026</td>
+            <td>A reported SynMax observation describes NOBLE <a href="https://www.reuters.com/world/asia-pacific/irans-shadow-fleet-is-fueling-myanmar-juntas-air-war-2026-01-26/">spoofing its AIS</a> transponder; the precise observation remains independently unverified.</td>
+          </tr>
+          <tr>
+            <td>25 January 2026</td>
+            <td>Amnesty International publishes its <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Ghost Ships</a> investigation documenting NOBLE's four aviation fuel deliveries with suspected Iranian origins to Myanmar between January and June 2025.</td>
+          </tr>
+          <tr>
+            <td>17 June 2025</td>
+            <td>Satellite imagery confirms NOBLE loading at <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Bandar Abbas</a>, Iran prior to arriving at Myan Oil Terminal in Thilawa, Yangon on 17 June 2025 for its fourth documented aviation fuel delivery (just under 200,000 barrels reported delivered versus 202,000 contracted) under a misdescribed <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">29 May 2025</a> sales contract declaring the cargo as South African diesel sold by Tawan-Oil Trading Co., Ltd. to Dynamic Wave Company Limited.</td>
+          </tr>
+          <tr>
+            <td>January to May 2025</td>
+            <td>Following renaming from ASTRA and reflagging, NOBLE completes <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">three documented deliveries</a> of aviation fuel to Myanmar; Iranian origin was assessed, but individual loading locations, staging and importer attribution remain unconfirmed.</td>
+          </tr>
+          <tr>
+            <td>27 June 2024</td>
+            <td>The United States designates <a href="https://ofac.treasury.gov/recent-actions/20240627">ASTRA</a> (call sign TRAA3, IMO 9162928, later renamed NOBLE), Sea Route Ship Management FZE, and BALTIC HORIZON (later MARIS) under Executive Order 13846 for transporting sanctioned Iranian petrochemical products.</td>
+          </tr>
+          <tr>
+            <td>1 February 2023</td>
+            <td>Rynda reportedly records that the Polish Register of Shipping <a href="https://rynda.io/vessels/9162928-noble">suspended classification</a> for IMO 9162928 due to an overdue survey; current status remains unverified.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/"><em>Myanmar: Wave of deadly air strikes a ‘wake-up call’ on ongoing military violence</em></a>, 30 November 2026.</li>
+        <li>MagicPort, <a href="https://magicport.ai/vessels/tanker/noble-mmsi-632001088"><em>NOBLE (IMO 9162928) Vessel Tracking and Ownership Record</em></a>, 29 November 2026.</li>
+        <li>U.S. Department of the Treasury (OFAC), <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=47319"><em>Sanctions List Search Details: ASTRA (IMO 9162928)</em></a>, 23 November 2026.</li>
+        <li>MaritimeOptima, <a href="https://maritimeoptima.com/public/vessels/pages/imo:9162928/mmsi:632001088/NOBLE.html"><em>NOBLE (IMO 9162928) AIS Voyage and Port Call Log</em></a>, 19 November 2026.</li>
+        <li>Rynda Maritime Intelligence, <a href="https://rynda.io/vessels/9162928-noble"><em>NOBLE (IMO 9162928) Classification and Inspection Profile</em></a>, November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>Reuters, <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/"><em>How purchases of sanctioned Iranian jet fuel were disguised by Myanmar</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice For Myanmar calls for new and coordinated sanctions on junta's aviation fuel supply chain</em></a>, 23 February 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet fuel used in deadly air strikes flowing in on 'ghost ships' with suspected links to Iran</em></a>, 25 January 2026.</li>
+        <li>Reuters, <a href="https://www.reuters.com/world/asia-pacific/irans-shadow-fleet-is-fueling-myanmar-juntas-air-war-2026-01-26/"><em>Iran's shadow fleet is fueling the Myanmar junta's air war</em></a>, 26 January 2026.</li>
+        <li>The Nation, <a href="https://www.nationthailand.com/business/banking-finance/40072777"><em>SCB denies Tawan-Oil Trading ever held account with bank</em></a>, 27 October 2026.</li>
+        <li>U.S. Department of the Treasury (OFAC), <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=47325"><em>Sanctions List Search: Sea Route Ship Management FZE</em></a>, accessed 2026.</li>
+        <li>VesselFinder, <a href="https://www.vesselfinder.com/vessels/details/9162928"><em>NOBLE (IMO 9162928)</em></a>, accessed 2026.</li>
+        <li>Business &amp; Human Rights Resource Centre, <a href="https://www.business-humanrights.org/en/latest-news/sea-hill-maritime-sa-could-not-be-contacted/"><em>Sea Hill Maritime SA could not be contacted</em></a>, 9 March 2026.</li>
+        <li>Business &amp; Human Rights Resource Centre, <a href="https://www.business-humanrights.org/en/latest-news/sea-route-ship-management-fze-could-not-be-contacted/"><em>Sea Route Ship Management FZE could not be contacted</em></a>, 9 March 2026.</li>
+        <li>OpenSanctions, <a href="https://www.opensanctions.org/entities/NK-797JR3GHuMzApFXVAsbWT7/"><em>NOBLE (IMO 9333400)</em></a>, accessed 2026.</li>
+        <li>U.S. Department of the Treasury (OFAC), <a href="https://ofac.treasury.gov/recent-actions/20240627"><em>Iran-related Designations</em></a>, 27 June 2024.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>
