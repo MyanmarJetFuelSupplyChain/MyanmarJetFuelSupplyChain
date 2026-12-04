@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 2.2: CB Energy (Thailand)</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">CB Energy (Thailand)</h1>
+    <div class="entity-aka">Thailand Registered Aviation Fuel Trading Intermediary</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>CB Energy is a Thailand registered trading company with Thai and Myanmar shareholders that served as the largest documented seller of aviation fuel to the Myanmar military procurement network in calendar year 2023. During that period, CB Energy received <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">more than USD 40 million</a> directly from National Energy Prime Aviation Services Co. Ltd. (NEPAS) and a share of USD 15 million paid by proxy companies linked to the junta affiliated <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Asia Sun Group</a>, including Swan Energy, Myan-Oil, and Rich Ray Trading, with the latter purchasing from Tawan-Oil Trading rather than CB Energy. Every documented payment to CB Energy cleared through United Amara Bank in Myanmar into CB Energy accounts at <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">Krung Thai Bank</a> in Thailand. By enabling steady Jet A-1 imports, CB Energy sustained the military junta aerial campaign of indiscriminate airstrikes against civilians across Myanmar. Despite its central role in supplying fuel used in war crimes, CB Energy remains unsanctioned by the United States, United Kingdom, European Union, Canada, and Australia as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>CB Energy</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Private trading company registered in Thailand</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Registered in Thailand. Public corporate registration number and physical headquarters address remain undisclosed.</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Jointly owned by Thai and Myanmar shareholders whose individual identities remain undisclosed in public corporate filings. Holds receiving accounts at Krung Thai Bank in Thailand.</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>CB Energy operated as the primary Thailand registered intermediary selling Jet A-1 aviation fuel to Myanmar buyers during calendar year 2023. Between fiscal years 2022 and 2023, Thailand replaced Singapore as the dominant jurisdiction facilitating Myanmar military procurement, with exports of military supplies by Thailand registered companies expanding from over USD 60 million to <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">over USD 120 million</a>. Within this shift, CB Energy and Tawan-Oil Trading were the only two Thailand registered sellers identified in documented 2023 aviation fuel transactions routed through Thai banks.</p>
+      <p>CB Energy supplied two distinct categories of Myanmar buyers in 2023. First, CB Energy sold <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">more than USD 40 million</a> of aviation fuel directly to NEPAS, the formal licensed importer then jointly controlled by the junta state enterprise Myanma Petrochemical Enterprise and Shoon Energy Pte. Ltd. through PEIA Pte. Ltd. Second, CB Energy sold aviation fuel to <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Swan Energy</a>, Myan-Oil, two of three domestic proxy companies within the Asia Sun Group network that accounted for a combined payment stream of approximately USD 15 million to Thai sellers CB Energy and Tawan-Oil Trading, with the third proxy, Rich Ray Trading, purchasing from Tawan-Oil Trading.</p>
+      <p>All Myanmar side payments to CB Energy were routed through United Amara Bank into CB Energy accounts held at <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">Krung Thai Bank</a>, a Thai state owned commercial lender. A basic compliance review of Myanmar corporate registries by Krung Thai Bank could have identified the direct links between NEPAS, Swan Energy, Myan-Oil, and the military aviation fuel trade. Subsequent investigations documented the junta procurement network’s use of <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> and shadow fleet shipments to disguise subsequent aviation fuel imports.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+      <h3>2023 Banking and Trade Transaction Records</h3>
+      <p>CB Energy served as the <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">primary seller</a> in Myanmar aviation fuel supply transactions routed through Thai banks during calendar year 2023. Prior to publishing the June 2024 report on military procurement networks, the UN Special Rapporteur formally communicated these transaction findings in writing to the <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">Government of Thailand</a>. No public corporate registry filings, individual beneficial ownership records, or shipping manifests naming CB Energy have been released in open sources through 1 December 2026.</p>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Myanmar Purchaser</th>
+            <th>Myanmar Bank</th>
+            <th>Transaction Value (2023)</th>
+            <th>Thai Seller</th>
+            <th>Thai Receiving Bank</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>NEPAS (direct purchase)</td>
+            <td>United Amara Bank</td>
+            <td>More than USD 40 million</td>
+            <td>CB Energy</td>
+            <td>Krung Thai Bank</td>
+          </tr>
+          <tr>
+            <td>Swan Energy</td>
+            <td>United Amara Bank</td>
+            <td>Share of combined USD 15 million</td>
+            <td>CB Energy</td>
+            <td>Krung Thai Bank</td>
+          </tr>
+          <tr>
+            <td>Myan-Oil</td>
+            <td>United Amara Bank</td>
+            <td>Share of combined USD 15 million</td>
+            <td>CB Energy</td>
+            <td>Krung Thai Bank</td>
+          </tr>
+          <tr>
+            <td>Rich Ray Trading</td>
+            <td>United Amara Bank</td>
+            <td>Share of combined USD 15 million</td>
+            <td>Tawan-Oil Trading</td>
+            <td>Kasikorn Bank</td>
+          </tr>
+        </tbody>
+      </table>
+      <h3>Supply Chain Volume and Compliance Failures</h3>
+      <p>Documented 2023 aviation fuel payments routed from Myanmar through Thai commercial banks totaled <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">USD 80 million</a>, with CB Energy accounting for the majority of sales through more than USD 40 million in direct receipts from NEPAS plus a share of USD 15 million paid by Asia Sun Group proxies. Across that transaction structure, <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">CB Energy</a> and Tawan-Oil Trading served as the only two Thailand registered sellers identified in documented 2023 aviation fuel transactions. A basic review of public Myanmar corporate records by <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">Krung Thai Bank</a> could have revealed that NEPAS, Swan Energy, and Myan-Oil were directly tied to Myanmar aviation fuel imports.</p>
+      <h3>Post 2024 Procurement Adaptation</h3>
+      <p>Following public exposure of CB Energy and Krung Thai Bank in June 2024 and subsequent international sanctions on Swan Energy, Myan-Oil, and Rich Ray Trading in October 2024, no new aviation fuel transfers through CB Energy have been recorded in public reporting through 1 December 2026. Separately, subsequent investigations documented the junta aviation fuel network’s use of <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> between December 2024 and November 2025, misclassifying Jet A-1 shipments as high speed diesel and routing payments through parallel Thai entities including Tawan-Oil Trading and Siam Commercial Bank.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>National Energy Prime Aviation Services Co. Ltd. (NEPAS):</strong> CB Energy largest documented customer in calendar year 2023, purchasing <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">over USD 40 million</a> in aviation fuel directly from CB Energy with payments cleared through United Amara Bank to Krung Thai Bank. NEPAS is a joint venture holding Myanmar formal aviation fuel import license, with a 51 percent stake held by the junta controlled Myanma Petrochemical Enterprise and a 49 percent private stake previously held by PEIA Pte. Ltd. under Shoon Energy Pte. Ltd. and subsequently transferred to Prime Aviation Services Company Limited. NEPAS remains unsanctioned across all five jurisdictions.</li>
+        <li><strong>Swan Energy Company Limited, Myan-Oil Company Limited, and Rich Ray Trading Company Limited:</strong> Three domestic proxy companies within the Asia Sun Group network that purchased aviation fuel from Thai sellers in 2023 as part of a combined <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">USD 15 million</a> payment stream, with Swan Energy and Myan-Oil transactions to CB Energy settled via United Amara Bank to Krung Thai Bank and Rich Ray Trading transactions directed to Tawan-Oil Trading at Kasikorn Bank. The United Kingdom sanctioned all three companies on 29 October 2024 and Canada sanctioned Swan Energy on the same date.</li>
+        <li><strong>Asia Sun Group Company Limited (Shoon Group):</strong> The parent conglomerate controlling proxy purchasers Swan Energy, Myan-Oil, and Rich Ray Trading, which sourced aviation fuel through CB Energy and Tawan-Oil Trading in 2023. Asia Sun Group is <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">sanctioned</a> by the United States, United Kingdom, European Union, Canada, and Australia.</li>
+        <li><strong>United Amara Bank (UAB):</strong> The private Myanmar commercial bank that processed every documented Myanmar side aviation fuel payment from NEPAS, Swan Energy, and Myan-Oil to CB Energy in 2023. The <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">UN Special Rapporteur</a> recommended freezing international correspondent banking relationships with UAB. UAB remains unsanctioned across all five jurisdictions.</li>
+        <li><strong>Krung Thai Bank:</strong> The Thai state owned commercial bank holding the accounts into which CB Energy received all documented 2023 aviation fuel payments from Myanmar. Krung Thai Bank was identified among 16 banks facilitating junta military procurement in fiscal year 2023 and held <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">nostro accounts</a> for junta state banks Myanma Foreign Trade Bank and Myanma Economic Bank. Krung Thai Bank remains unsanctioned across all five jurisdictions.</li>
+        <li><strong>Tawan-Oil Trading Co., Ltd.:</strong> The parallel Thailand registered aviation fuel trader documented in the 2023 transaction structure alongside CB Energy, receiving payments at Kasikorn Bank from NEPAS proxy Intraco and Asia Sun Group proxy Rich Ray Trading, and later used in <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> shipments through Siam Commercial Bank. Tawan-Oil Trading remains unsanctioned across all five jurisdictions.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>CB Energy</strong>
+              <span class="sd">Thailand registered trader receiving over USD 40 million directly from NEPAS plus a share of USD 15 million from proxies</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Krung Thai Bank</strong>
+              <span class="sd">Thai state owned lender holding accounts that received CB Energy Myanmar fuel payments</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>National Energy Prime Aviation Services Co. Ltd. (NEPAS)</strong>
+              <span class="sd">Myanmar licensed importer purchasing over USD 40 million directly from CB Energy in 2023</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Swan Energy Company Limited</strong>
+              <span class="sd">Asia Sun Group proxy purchasing aviation fuel from CB Energy via United Amara Bank</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myan-Oil Company Limited</strong>
+              <span class="sd">Asia Sun Group proxy purchasing aviation fuel from CB Energy via United Amara Bank</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Rich Ray Trading Company Limited</strong>
+              <span class="sd">Asia Sun Group proxy purchasing aviation fuel through Thai sellers in 2023</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>United Amara Bank (UAB)</strong>
+              <span class="sd">Private Myanmar bank clearing all documented 2023 payments to CB Energy</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> CB Energy served as the primary Thailand registered seller of aviation fuel to Myanmar military procurement networks in 2023, receiving payments from NEPAS, Swan Energy, and Myan-Oil through United Amara Bank and Krung Thai Bank. Despite detailed documentation in the June 2024 <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">UN Special Rapporteur</a> report and subsequent designations of domestic proxy buyers Swan Energy, Myan-Oil, and Rich Ray Trading, primary supply chain actors including CB Energy, NEPAS, United Amara Bank, and Krung Thai Bank remain unsanctioned across all five jurisdictions as of 1 December 2026. United States authorities hold explicit authority under the August 2023 <a href="https://home.treasury.gov/news/press-releases/jy1701">OFAC determination</a> pursuant to Executive Order 14014 to designate foreign entities operating in Myanmar jet fuel sector, while the United Kingdom announced a <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">November 2026 pledge</a> to legislate a full ban on aviation fuel exports and supplies to Myanmar following the International Court of Justice genocide ruling.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>24 November 2026:</strong> Following the International Court of Justice genocide ruling on 19 November 2026 and the United Kingdom legislative pledge on 23 November 2026 to ban aviation fuel exports and supplies, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment">Justice For Myanmar</a> welcomed the commitment and urged coordinated sanctions across the entire aviation fuel supply chain.</li>
+        <li><strong>26 October 2026:</strong> Justice For Myanmar published a detailed investigation exposing post 2024 junta <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> and calling for targeted sanctions against Thai intermediaries, banks, and corporate facilitators enabling Myanmar aviation fuel imports.</li>
+        <li><strong>23 February 2026:</strong> Justice For Myanmar issued a coordinated advocacy call urging the United States, United Kingdom, European Union, Canada, and Australia to impose <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">new sanctions</a> closing remaining gaps in the Myanmar junta aviation fuel network.</li>
+        <li><strong>24 May 2025:</strong> Justice For Myanmar published findings exposing <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes">ASEAN companies</a> and commercial lenders facilitating junta international crimes, including Krung Thai Bank’s role in aviation fuel transactions. BankTrack republished an excerpt on 4 June 2025.</li>
+        <li><strong>30 December 2024:</strong> The Bank of Thailand and the Anti-Money Laundering Office issued a <a href="https://www.bot.or.th/en/news-and-media/news/news-20241230.html">joint policy statement</a> directing Thai financial institutions to enforce stricter due diligence and sanctions risk controls on transactions linked to high risk jurisdictions.</li>
+        <li><strong>29 October 2024:</strong> The United Kingdom sanctioned domestic proxy purchasers <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates">Swan Energy</a>, Myan-Oil, and Rich Ray Trading, and Canada sanctioned Swan Energy on the same date, leaving CB Energy, NEPAS, United Amara Bank, and Krung Thai Bank undesignated.</li>
+        <li><strong>17 July 2024:</strong> <a href="https://fairfinancethailand.org/article/2024/eng-5-thai-bank-named-in-the-united-nations-special-rapporteurs-report/">Fair Finance Thailand</a> sent an open letter calling on Krung Thai Bank and four other Thai commercial banks named in the UN Special Rapporteur June 2024 report to conduct human rights due diligence and sever ties with Myanmar military procurement networks.</li>
+        <li><strong>8 November 2023:</strong> Canada published amendments to its <a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html">Special Economic Measures</a> Regulations (in force 27 October 2023) prohibiting maritime insurance and reinsurance for vessels transporting aviation fuel to Myanmar.</li>
+        <li><strong>23 August 2023:</strong> United States OFAC issued a <a href="https://home.treasury.gov/news/press-releases/jy1701">jet fuel determination</a> under Executive Order 14014 authorizing targeted sanctions against any foreign person determined to operate in Myanmar jet fuel sector.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Impose Coordinated Targeted Sanctions:</strong> The United States, United Kingdom, European Union, Canada, and Australia should designate CB Energy, NEPAS, United Amara Bank, and Krung Thai Bank using existing legal authorities including United States Executive Order 14014 and pending United Kingdom aviation fuel legislation.</li>
+        <li><strong>Conduct Supervisory Bank Audits:</strong> The Bank of Thailand and the Anti-Money Laundering Office should audit Krung Thai Bank historical and active accounts linked to CB Energy and enforce compliance with the December 2024 joint policy guidelines on high risk jurisdictions.</li>
+        <li><strong>Disclose Task Force Findings:</strong> Thai authorities should publicly report enforcement outcomes and investigative findings from Thailand Myanmar Arms Finance Task Force regarding commercial banks and registered energy traders.</li>
+        <li><strong>Enforce Beneficial Ownership Transparency:</strong> Thai corporate regulators should require public disclosure of beneficial owners and directors for energy trading entities conducting cross border transactions with high risk jurisdictions.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>24 November 2026</td>
+            <td><a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment">Justice For Myanmar</a> welcomes the United Kingdom legislative pledge on aviation fuel and calls for coordinated sanctions across the full junta aviation fuel supply chain.</td>
+          </tr>
+          <tr>
+            <td>23 November 2026</td>
+            <td>Following the International Court of Justice genocide ruling on 19 November 2026, the <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">United Kingdom</a> announces new legislation to ban aviation fuel exports and supplies to Myanmar.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td><a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Justice For Myanmar</a> documents subsequent junta aviation fuel procurement involving misclassified diesel shipments through Tawan-Oil Trading and Siam Commercial Bank.</td>
+          </tr>
+          <tr>
+            <td>23 February 2026</td>
+            <td><a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">Justice For Myanmar</a> urges the United States, United Kingdom, European Union, Canada, and Australia to impose coordinated sanctions closing gaps in Myanmar aviation fuel procurement.</td>
+          </tr>
+          <tr>
+            <td>24 May 2025</td>
+            <td><a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes">Justice For Myanmar</a> publishes reporting on ASEAN banks and companies facilitating junta crimes; <a href="https://www.banktrack.org/article/banking_on_terror_asean_banks_fuelling_myanmar_junta_s_international_crimes">BankTrack</a> republishes an excerpt on 4 June 2025.</td>
+          </tr>
+          <tr>
+            <td>20 March 2025</td>
+            <td><a href="https://prachataienglish.com/node/11342">Prachatai English</a> reports on ongoing accountability gaps surrounding the five Thai banks named in the June 2024 UN report and highlights CB Energy and Tawan-Oil Trading as the sole documented Thai aviation fuel sellers in 2023.</td>
+          </tr>
+          <tr>
+            <td>30 December 2024</td>
+            <td>The <a href="https://www.bot.or.th/en/news-and-media/news/news-20241230.html">Bank of Thailand</a> and Anti-Money Laundering Office issue a joint policy statement requiring enhanced due diligence and sanctions risk controls for high risk jurisdictions.</td>
+          </tr>
+          <tr>
+            <td>29 October 2024</td>
+            <td>The <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates">United Kingdom</a> sanctions Asia Sun Group proxy buyers Swan Energy, Myan-Oil, and Rich Ray Trading, and Canada sanctions Swan Energy, while CB Energy, NEPAS, United Amara Bank, and Krung Thai Bank remain unsanctioned.</td>
+          </tr>
+          <tr>
+            <td>17 July 2024</td>
+            <td><a href="https://fairfinancethailand.org/article/2024/eng-5-thai-bank-named-in-the-united-nations-special-rapporteurs-report/">Fair Finance Thailand</a> issues an open letter urging Krung Thai Bank and four other Thai lenders named in the UN report to conduct human rights due diligence and end military procurement facilitation.</td>
+          </tr>
+          <tr>
+            <td>26 June 2024</td>
+            <td>The <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">UN Special Rapporteur</a> releases conference room paper A/HRC/56/CRP.7, covered by <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore">Nikkei Asia</a>, identifying CB Energy as the largest 2023 aviation fuel seller to Myanmar buyers via United Amara Bank and Krung Thai Bank.</td>
+          </tr>
+          <tr>
+            <td>Calendar Year 2023</td>
+            <td>CB Energy receives <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">more than USD 40 million</a> directly from NEPAS and a share of USD 15 million paid by Asia Sun Group proxies Swan Energy and Myan-Oil via United Amara Bank into Krung Thai Bank accounts, within a combined payment stream also including Rich Ray Trading purchases from Tawan-Oil Trading.</td>
+          </tr>
+          <tr>
+            <td>8 November 2023</td>
+            <td>Canada publishes SOR/2023-228 (in force 27 October 2023) amending its <a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html">Special Economic Measures</a> Regulations to prohibit maritime insurance and reinsurance for vessels transporting aviation fuel to Myanmar.</td>
+          </tr>
+          <tr>
+            <td>23 August 2023</td>
+            <td>United States <a href="https://home.treasury.gov/news/press-releases/jy1701">OFAC</a> issues a determination under Executive Order 14014 authorizing sanctions against any foreign person operating in Myanmar jet fuel sector.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment"><em>JFM Welcomes UK Pledge for Action on Aviation Fuel Following ICJ Genocide Judgment</em></a>, 24 November 2026.</li>
+        <li>United Kingdom Foreign, Commonwealth and Development Office, <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment"><em>UK Leads Global Action with Major New Measures Against Myanmar Military Following Landmark Genocide Judgment</em></a>, 23 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar Junta's Aviation Fuel Trade Fraud Exposed</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice For Myanmar Calls for New and Coordinated Sanctions on Junta's Aviation Fuel Supply Chain</em></a>, 23 February 2026.</li>
+        <li>Justice For Myanmar (via BankTrack), <a href="https://www.banktrack.org/article/banking_on_terror_asean_banks_fuelling_myanmar_junta_s_international_crimes"><em>Banking on Terror: ASEAN Banks Fuelling Myanmar Junta International Crimes</em></a>, 4 June 2025.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes"><em>Companies in ASEAN Fuelling Myanmar Junta's International Crimes</em></a>, 24 May 2025.</li>
+        <li>Prachatai English, <a href="https://prachataienglish.com/node/11342"><em>Thai Banks Under Fire for Complicity in Myanmar Arms Trade: Besides Denial and Anger, What Can Thailand Do?</em></a>, 20 March 2025.</li>
+        <li>Bank of Thailand and Anti-Money Laundering Office, <a href="https://www.bot.or.th/en/news-and-media/news/news-20241230.html"><em>Joint Statement Enhancing Policies and Operational Guidelines of Financial Institutions Regarding Transactions with High Risk Countries and Managing Sanctions Related Risks</em></a>, 30 December 2024.</li>
+        <li>United Kingdom Foreign, Commonwealth and Development Office, <a href="https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates"><em>UK, EU and Canada Impose New Sanctions Targeting Myanmar Military Regime and Its Associates</em></a>, 29 October 2024.</li>
+        <li>Fair Finance Thailand, <a href="https://fairfinancethailand.org/article/2024/eng-5-thai-bank-named-in-the-united-nations-special-rapporteurs-report/"><em>Call to Action for Five Thai Financial Institutions Named in the UN Special Rapporteur's Report on Transactions Linked to the Myanmar Military, in Accordance with United Nations Guiding Principles on Business and Human Rights</em></a>, 18 July 2024.</li>
+        <li>United Nations Special Rapporteur on the Situation of Human Rights in Myanmar, <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf"><em>Banking on the Death Trade: How Banks and Governments Enable the Military Junta in Myanmar (A/HRC/56/CRP.7)</em></a>, 26 June 2024.</li>
+        <li>Nikkei Asia, <a href="https://asia.nikkei.com/spotlight/myanmar-crisis/myanmar-military-shifts-arms-financing-to-thai-banks-from-singapore"><em>Myanmar Military Shifts Arms Financing to Thai Banks from Singapore</em></a>, 26 June 2024.</li>
+        <li>Government of Canada, <a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html"><em>Regulations Amending the Special Economic Measures (Burma) Regulations (SOR/2023-228)</em></a>, 8 November 2023.</li>
+        <li>United States Department of the Treasury, <a href="https://home.treasury.gov/news/press-releases/jy1701"><em>Treasury Expands Burma-Related Sanctions and Designates Additional Jet Fuel Suppliers in Burma</em></a>, 23 August 2023.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>
