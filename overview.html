@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Myanmar's Aviation Fuel Supply Chain</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+
+  @media (max-width: 640px) { body { padding: 16px 10px; } header.entity-block { padding: 24px 22px; } .dossier-body { padding: 26px 22px; } h1.entity-name { font-size: 1.65rem; } }
+</style>
+</head>
+<body>
+<article class="page">
+<header class="entity-block">
+<h1 class="entity-name">Myanmar's Aviation Fuel Supply Chain</h1>
+<div class="entity-aka">Status as of 1 December 2026</div>
+</header>
+<div class="dossier-body">
+<section>
+<h2>Background</h2>
+<p>Since its coup attempt on 1 February 2021, the Myanmar military junta has carried out <a href="https://www.fortifyrights.org/mya-inv-2025-09-04/">unlawful airstrikes</a> across the country, killing and injuring civilians and destroying hospitals, schools, places of worship and displacement camps. Its ability to sustain these attacks depends heavily on access to aviation fuel.</p>
+<p>Myanmar has historically lacked the refining capacity to produce high-grade aviation fuel at scale, leaving the military heavily dependent on international suppliers. The Myanmar Air Force uses Jet A-1, the same aviation fuel used by commercial airlines, allowing fuel imported for civilian aviation to be diverted to military use.</p>
+<p>Despite international sanctions, public exposure of the aviation fuel trade and the withdrawal of several established suppliers, the military junta has maintained access to aviation fuel by adapting its international procurement networks. Myanmar's aviation fuel imports more than doubled from 64,562 metric tonnes in 2024 to <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">140,306 metric tonnes in 2025</a>, the highest annual volume recorded since the coup attempt, according to Myanma Port Authority data published by Justice For Myanmar.</p>
+<p>Alongside its continued reliance on imported aviation fuel, the military junta has sought to expand domestic refining capacity. In October 2026, it reopened the Thanlyin Oil Refinery near Yangon following redevelopment with the involvement of Chinese engineering companies. While expanded domestic production could reduce its dependence on imported aviation fuel, the military junta remains reliant on international supply chains for fuel, technology, equipment and technical expertise, and could become increasingly dependent on imported crude oil.</p>
+</section>
+
+<section>
+<h2>Domestic Procurement and Distribution</h2>
+<p>Imported aviation fuel enters Myanmar principally through the <a href="https://www.amnesty.org/en/latest/news/2023/03/myanmar-new-shipments-of-aviation-fuel-revealed-despite-the-militarys-war-crimes/">petroleum products terminal at Thilawa Port</a> in Yangon. The terminal was developed and operated by Puma Energy, majority owned by Trafigura, through a joint venture with Asia Sun. Armed soldiers occupied the terminal on the morning of the coup attempt, and Puma Energy subsequently acknowledged receiving reports that the military had forcibly demanded aviation fuel from facilities operated by its aviation services joint venture.</p>
+<p>Following Puma Energy's <a href="https://pumaenergy.com/update-puma-energy-fully-exits-myanmar/">withdrawal from Myanmar in December 2022</a>, its interests were acquired by Shoon Energy, formerly Asia Sun Aviation. The terminal is now operated by Myan Oil Terminal Company Limited jointly with Myanma Petrochemical Enterprise (MPE), a military junta-controlled state enterprise.</p>
+<p>MPE also holds a majority stake in National Energy Prime Aviation Services (NEPAS), which holds Myanmar's primary aviation fuel import licence and has operated fuel storage and refuelling facilities at eleven airports. Companies within the Asia Sun Group network play a central role in the import, storage and distribution of aviation fuel.</p>
+<p>Amnesty International <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">documented</a> the delivery of 54.86 million litres of aviation fuel by Cargo Link Petroleum Logistics between December 2021 and August 2022, including 17.02 million litres delivered directly to ten military air bases. Military aircraft operating from four of those bases were linked to attacks amounting to war crimes. Justice For Myanmar subsequently reported that an Asia Sun Group subsidiary <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">continued delivering aviation fuel</a> to military air bases in 2026.</p>
+<p>Although the international suppliers and intermediaries involved in the trade have changed considerably since 2021, the domestic procurement and distribution network has remained largely centred on military-controlled state enterprises and companies associated with Asia Sun Group.</p>
+</section>
+
+<section>
+<h2>The Evolution of Myanmar's Aviation Fuel Imports</h2>
+<p>Following the coup attempt, Myanmar continued to import aviation fuel through established commercial supply chains, drawing on refineries and storage terminals in Singapore, Thailand, India and Malaysia.</p>
+<p><a href="https://www.amnesty.org/en/latest/news/2022/11/myanmar-amnesty-aviation-fuel/">Investigations by Amnesty International</a> identified the involvement of international oil companies, including Singapore Petroleum Company, Chevron, Thai Oil and Rosneft. Shipping records also linked deliveries to facilities operated by ExxonMobil and Bangchak. Although several suppliers maintained that the fuel was intended for civilian use, investigations documented the military's access to imported aviation fuel and identified shipments intended for military aircraft.</p>
+<p>Public exposure of the trade in late 2022 prompted several companies to withdraw or restrict their involvement. Thai Oil suspended aviation fuel sales to Myanmar, while Pan Ocean and Wilhelmsen Ships Service Myanmar committed to ending their involvement in aviation fuel deliveries. Governments subsequently introduced sanctions targeting parts of the supply chain.</p>
+<p>As established suppliers withdrew, the military junta and its business partners increasingly procured aviation fuel through foreign intermediaries. From 2023, the Cai Mep Petroleum Terminal in Vietnam, operated by Hai Linh, became a key transit point for aviation fuel destined for Myanmar. Fuel sourced from international suppliers was sold through intermediaries and stored in Vietnam before onward shipment to Myanmar.</p>
+<p>Amnesty International documented <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">seven shipments totalling at least 67,000 metric tonnes in 2023</a>, followed by <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">further shipments in early 2024</a>. Investigations identified transactions involving international fuel traders BB Energy, Sahara Energy and CNOOC Trading, with fuel traced to storage facilities in Singapore and China.</p>
+<p>Sahara Energy <a href="https://www.sahara-group.com/wp-content/uploads/2024/07/SHIPMENT-OF-JET-A1-TO-MYANMAR.pdf">denied</a> supplying aviation fuel to Myanmar after August 2022, although customs records identified its involvement in a January 2024 shipment through a Vietnamese intermediary. The final use of the fuel supplied through the Sahara Energy and CNOOC Trading transactions remains unconfirmed.</p>
+<p>The growing use of intermediaries and foreign storage terminals made it more difficult to trace aviation fuel from its original supplier to its final destination and exposed shortcomings in corporate human rights due diligence.</p>
+</section>
+
+<section>
+<h2>The Shift Towards Iranian Aviation Fuel</h2>
+<p>From mid-2024, shadow fleet tankers began delivering aviation fuel of confirmed or suspected Iranian origin to Myanmar. Investigations by <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Amnesty International</a> and Reuters documented deceptive shipping practices, including manipulation of vessel tracking signals and changes to vessel names, flags and registered ownership.</p>
+<p>The growing reliance on Iranian aviation fuel has involved networks of sanctioned tankers, offshore shipping companies, fuel traders and intermediaries operating across Iran, the United Arab Emirates and Myanmar. Maritime facilities in Fujairah and Sharjah have also been linked to the trade.</p>
+<p>According to <a href="https://www.reuters.com/graphics/IRAN-MYANMAR/JET-FUEL/jnpwkonqrpw/">Reuters</a>, the tankers MARIS (formerly REEF) and NOBLE delivered approximately 175,000 metric tonnes of Iranian aviation fuel to Myanmar in nine shipments between October 2024 and December 2025, with an estimated market value of USD 123 million. Both vessels had been <a href="https://ofac.treasury.gov/recent-actions/20240627">identified as blocked property by the United States</a> in June 2024, when their ship manager, Sea Route Ship Management, was also sanctioned.</p>
+<p>Satellite imagery linked the tankers to Bandar Abbas, where Iran's National Iranian Oil Refining and Distribution Company oversees a refinery producing aviation fuel. Investigations have not established whether the company or its parent, the National Iranian Oil Company, supplied the cargoes.</p>
+<p>The transition towards Iranian fuel also involved vessels previously associated with other procurement routes. BARAAWE 1, formerly HUITONG 78, had transported aviation fuel from Vietnam before being linked to shipments of suspected Iranian origin in July 2024. Other vessels involved in the trade include LS MERCURY, formerly YONG SHENG 56.</p>
+<p>The shift towards Iranian fuel coincided with a substantial increase in Myanmar's aviation fuel imports in 2025. Deliveries continued into 2026, including a shipment of Iranian aviation fuel aboard a US-sanctioned tanker in <a href="https://www.reuters.com/business/energy/iran-ships-some-lpg-jet-fuel-despite-us-blockade-data-shows-2026-10-16/">September 2026</a>.</p>
+</section>
+
+<section>
+<h2>Sanctions Evasion and Financial Facilitation</h2>
+<p>The military junta's ability to maintain aviation fuel imports depends not only on foreign suppliers and shipping companies but also on a network of procurement agents, front companies, financial institutions and military junta-controlled government bodies.</p>
+<p>Investigations published by <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Justice For Myanmar</a> and <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">Reuters</a> in October 2026 exposed how companies acting on behalf of NEPAS used fraudulent trade documents to disguise aviation fuel imports as high-speed diesel. Documents covering six transactions between December 2024 and November 2025 identified contracts for more than 843,000 barrels of aviation fuel, with a declared value of approximately USD 109.5 million. The full contracted quantities have not been verified as delivered.</p>
+<p>The transactions involved Myanmar companies Dynamic Wave and PP Petroleum, Thailand-registered Tawan-Oil Trading and Dubai-based NEC Trading. The military junta's Ministry of Commerce and Foreign Exchange Supervisory Committee authorised imports and foreign currency payments under false diesel declarations. Port records linked Dynamic Wave and PP Petroleum to aviation fuel deliveries aboard NOBLE and REEF.</p>
+<p>Access to international banking services has also been critical to the continuation of the trade. In June 2024, the UN Special Rapporteur on the situation of human rights in Myanmar <a href="https://burmacampaign.org.uk/media/SR-report-to-HRC-arms-20240626.pdf#page=21">documented</a> at least USD 80 million in aviation fuel purchases through United Amara Bank (UAB) in 2023. The transactions involved NEPAS and its proxies, Thai fuel suppliers and financial institutions, including Krung Thai Bank and Kasikorn Bank.</p>
+<p>Following US sanctions on Myanma Foreign Trade Bank (MFTB) and Myanma Investment and Commercial Bank (MICB) in June 2023, the military junta increasingly relied on Myanma Economic Bank (MEB) for international transactions.</p>
+<p>Subsequent aviation fuel procurement documents identified MEB as an authorised dealer bank and specified an account at Siam Commercial Bank for certain aviation fuel payments. Siam Commercial Bank <a href="https://www.nationthailand.com/business/banking-finance/40072777">denied</a> having any business relationship with Tawan-Oil Trading. Whether the aviation fuel payments were processed through either bank remains unconfirmed.</p>
+<p>By changing procurement companies, concealing the nature of imports and accessing financial services through intermediaries, the military junta has been able to maintain established commercial relationships while circumventing measures targeting individual participants in the aviation fuel trade.</p>
+</section>
+
+<section>
+<h2>Domestic Aviation Fuel Production and Refining Capacity</h2>
+<p>Although Myanmar has domestic oilfields and refineries, its limited capacity to produce high-grade aviation fuel has historically made imported fuel central to the military's operations. Since the coup attempt, the military junta has sought to expand domestic production alongside its continued procurement of imported aviation fuel.</p>
+<p>The Mann Thanbayarkan Petrochemical Complex, operated by MPE, has produced aviation fuel using crude oil extracted from Myanmar's domestic oilfields. A joint investigation by <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">Justice For Myanmar and Finance Uncovered</a> traced crude oil supplied by Goldpetrol Joint Operating Company from the Chauk and Yenangyaung oilfields to the Mann complex, where it was refined into aviation fuel and diesel. Leaked transport records documented deliveries of aviation fuel from the refinery to military air bases, including bases linked to war crimes.</p>
+<p>Between January 2021 and the end of 2024, Goldpetrol supplied Myanma Oil and Gas Enterprise (MOGE) with <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes">more than three million barrels of crude oil</a>, worth more than USD 200 million. Goldpetrol is jointly owned by Singapore-listed Interra Resources and North Petrol Operating. Following public exposure of its involvement, trading in Interra's shares was suspended in February 2025. In June 2026, Interra announced a conditional agreement to sell its Myanmar interests, although the proposed sale remained subject to shareholder approval as of November 2026.</p>
+<p>The military junta's efforts to expand domestic refining capacity took a significant step forward on <a href="https://english.dvb.no/regime-re-opens-thanlyin-oil-refinery-to-mitigate-fuel-sanctions-and-boost-jet-fuel-supply/">14 October 2026</a>, when it reopened the first phase of the redeveloped Thanlyin Oil Refinery near Yangon. Chinese engineering companies and their overseas affiliates have played a central role in the redevelopment, supplying technology, equipment and engineering services.</p>
+<p>The refinery is designed to produce up to <a href="https://www.pccs.com.sg/pccs-myanmar-thanlyin-jet-a1-modular-refinery-project-shipment/">150,000 metric tonnes of Jet A-1 annually</a>, a volume exceeding Myanmar's recorded aviation fuel imports in 2025. However, actual aviation fuel production volumes remain unconfirmed, and it is unclear when or whether the refinery will achieve its designed production capacity.</p>
+<p>The redevelopment has involved Singapore-registered Peiyang Chemical Engineering Service Corporation and its Chinese parent. The Singapore company has also confirmed contractual responsibilities for <a href="https://www.pccs.com.sg/opening-ceremony-held-for-the-adu-of-myanmar-s-thanlyin-refinery-phase-i-with-pccs-participation/">operating and maintaining the refinery</a>. Subsidiaries and affiliates of China National Petroleum Corporation (CNPC) have also been <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">linked</a> to the Thanlyin redevelopment and further refinery development plans.</p>
+<p>Even if the military junta succeeds in substantially increasing domestic aviation fuel production, it will continue to depend on international supply chains. Domestic refining requires reliable supplies of suitable crude oil, specialised equipment, technology, maintenance and technical expertise. Myanmar's limited domestic crude oil production means that expanded refining capacity could also increase its dependence on imported crude oil.</p>
+<p>The expansion of domestic refining capacity therefore represents a potential change in the nature of the military junta's dependence on international suppliers, rather than an end to that dependence.</p>
+</section>
+
+<section>
+<h2>International Responses and Remaining Sanctions Gaps</h2>
+<p>International measures targeting the military junta's access to aviation fuel have largely focused on individual suppliers, importers, distributors, shipping companies and financial institutions. However, differences in the scope and implementation of sanctions across jurisdictions have left significant gaps.</p>
+<p>In August 2023, the United States issued a <a href="https://home.treasury.gov/news/press-releases/jy1701">sector determination</a> authorising sanctions against foreign individuals and entities operating in Myanmar's aviation fuel sector. The US Office of Foreign Assets Control has stated that it intends to target activities involving military users rather than civilian aviation. The determination does not automatically impose sanctions on all participants in the sector.</p>
+<p>Canada introduced <a href="https://laws-lois.justice.gc.ca/eng/regulations/sor-2007-285/fulltext.html">restrictions on the export, sale, supply and shipment of aviation fuel</a> to Myanmar in January 2023, followed by restrictions on insurance and reinsurance for vessels transporting the fuel in October 2023. On 23 November 2026, the United Kingdom <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">announced plans to introduce legislation</a> restricting the export and supply of aviation fuel to Myanmar.</p>
+<p>In April 2024, the UN Human Rights Council adopted <a href="https://mandates.un.org/mandate/A/HRC/RES/55/20">Resolution 55/20</a>, calling on states to refrain from aviation fuel transfers where there are reasonable grounds to suspect that the fuel could be used to commit human rights violations or abuses.</p>
+<p>Despite these measures, several entities central to the military junta's aviation fuel procurement and distribution network remain without direct sanctions. As of 1 December 2026, the United States, United Kingdom, European Union, Canada and Australia have not directly designated MPE, NEPAS, Myan Oil Terminal Company Limited or several of the procurement companies involved in recent aviation fuel transactions.</p>
+<p>Significant gaps also remain in measures targeting foreign fuel suppliers, storage terminal operators, tanker owners and managers, financial institutions and companies supporting domestic fuel production.</p>
+<p>The military junta's continued access to aviation fuel, the increase in imports in 2025 and its investment in domestic refining capacity demonstrate the limitations of existing measures. Sanctions targeting individual companies have disrupted parts of the supply chain but have not prevented the military junta from sourcing fuel through alternative suppliers and intermediaries.</p>
+</section>
+
+<section>
+<h2>Recommendations</h2>
+<p>Governments should adopt coordinated measures addressing the military junta's entire aviation fuel supply chain, including the import, storage, transportation, financing, distribution and domestic production of aviation fuel.</p>
+<p>Targeted sanctions should extend to individuals and entities facilitating aviation fuel procurement, including front companies, foreign fuel traders, tanker owners and managers, and companies supporting domestic fuel production. Governments should also adopt and enforce restrictions on the provision of related financial, insurance and maritime services.</p>
+<p>Governments in jurisdictions where these companies operate should investigate their involvement in the military junta's aviation fuel supply chain and hold those responsible for violations of applicable laws accountable.</p>
+<p>Companies and financial institutions should conduct heightened human rights due diligence and end business relationships that contribute to the military junta's access to aviation fuel. Reliance on sanctions screening, contractual assurances of civilian use or the involvement of intermediaries is insufficient to address the documented risks of military diversion.</p>
+<p>As the military junta expands domestic refining capacity, international measures must also account for the foreign companies, technology, equipment, crude oil supplies and financial services supporting domestic aviation fuel production.</p>
+<p>Governments and businesses should act to cut the Myanmar military junta's access to aviation fuel and prevent further unlawful airstrikes against civilians in Myanmar.</p>
+</section>
+</div>
+</article>
+</body>
+</html>
