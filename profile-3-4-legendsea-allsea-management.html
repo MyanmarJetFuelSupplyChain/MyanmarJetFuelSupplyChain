@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 3.4: Legendsea Co. Ltd. and Allsea Management JSC</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Legendsea Co. Ltd. and Allsea Management JSC</h1>
+    <div class="entity-aka">Registered Owner and Technical and ISM Manager of LS MERCURY (formerly YONG SHENG 56, IMO 9657507)</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Legendsea Co. Ltd. and Allsea Management JSC are Vietnamese maritime companies that, according to <a href="https://www.business-humanrights.org/en/latest-news/allsea-management-jscs-response-to-fuel-supply-allegations-dated-23-february-2026/">Allsea's response</a>, acquired registered ownership and assumed technical and ISM management respectively in August 2024 of the oil products tanker LS MERCURY (formerly YONG SHENG 56, IMO 9657507), a vessel that delivered <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">aviation fuel</a> to the Myanmar military junta in July 2024. Legendsea Co. Ltd. operates as the registered owner from Hanoi, while Ho Chi Minh City based Allsea Management JSC serves as technical and International Safety Management (ISM) manager of LS MERCURY. <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">Justice For Myanmar</a> and <a href="https://magicport.ai/owners-managers/vietnam/allsea-management-jsc">MagicPort</a> additionally identify Allsea as commercial manager, although the company disputes its identification as commercial manager. Despite calls for sanctions by <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">Justice For Myanmar</a> in February and September 2026 and requests for comment by the <a href="https://www.business-humanrights.org/en/latest-news/legendseas-non-response-to-fuel-supply-allegations-dated-23-february-2026/">Business and Human Rights Centre</a>, neither company has been sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Legendsea Co. Ltd. (Cong ty TNHH Legendsea)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Private limited liability shipowning company</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Vietnam (<a href="https://vnbis.com/products/companies/legendsea-company-limited-2306813/">Business ID 0109770409</a>, IMO Company ID 6280024), 3rd Floor, Savina Office Building, 1 Dinh Le, Hoan Kiem District, Hanoi, Vietnam</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Pham Duc Truong (Director and Legal Representative), ultimate beneficial owners undisclosed in public corporate filings, fleet managed by Allsea Management JSC</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+          <tr>
+            <th>Full name:</th>
+            <td>Allsea Management JSC</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Joint stock technical ship management company</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Vietnam, Registered office at <a href="https://www.allseaco.com/contacts">Bitexco Financial Tower</a>, 02 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City, Vietnam, Operations office at Wondersea Building, 16 Phan Dinh Giot Street, Ward 2, Tan Binh District, Ho Chi Minh City, Vietnam (website: allseaco.com, email: office@allseaco.com)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Truong Thi Thanh Mai (General Director and Legal Representative), Capt. Maeng Kyung Jae (Designated Person Ashore)</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>Legendsea Co. Ltd. and Allsea Management JSC are the current owner and technical manager of a vessel documented as supplying Jet A1 aviation fuel to Myanmar. Legendsea Co. Ltd. holds <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">registered ownership</a> of the oil products tanker LS MERCURY (IMO 9657507), while Allsea Management JSC acts as the vessel's <a href="https://rynda.io/vessels/9657507-ls-mercury">technical and ISM manager</a>. Operating under the former name YONG SHENG 56 while registered in China, the tanker was tracked at the Fujairah Offshore Anchorage Area in the United Arab Emirates before discharging aviation fuel in <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Myanmar</a> between 30 and 31 July 2024. The precise loading operation and receiving terminal remain unconfirmed.</p>
+      <p>Following the July 2024 delivery to Myanmar, the vessel was <a href="https://www.vesselfinder.com/vessels/details/9657507">renamed LS MERCURY</a> and reflagged to Panama in August 2024. According to <a href="https://www.business-humanrights.org/en/latest-news/allsea-management-jscs-response-to-fuel-supply-allegations-dated-23-february-2026/">Allsea's response</a>, Legendsea Co. Ltd. took delivery of the vessel and Allsea assumed technical and ISM management on 27 August 2024. Through its ISM management role, Allsea Management JSC oversees technical maintenance, crewing, regulatory compliance, and safety certification for LS MERCURY, one of five tankers owned by Legendsea Co. Ltd. (including <a href="https://magicport.ai/owners-managers/vietnam/legendsea-co-ltd">four other tankers</a>), enabling the vessel's continued commercial operations.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+      <h3>Continued Commercial Tanker Operations Through November 2026</h3>
+      <p>Since its August 2024 renaming from YONG SHENG 56 to LS MERCURY and transfer to Legendsea ownership and Allsea management, the tanker has been documented operating across Southeast Asian petroleum routes. Maritime tracking records indicate commercial activity in November 2026, including a call at <a href="https://www.myshiptracking.com/vessels/ls-mercury-mmsi-352004357-imo-9657507">Port Dickson</a> in Malaysia and a reported destination of <a href="https://www.vesselfinder.com/vessels/details/9657507">Vung Tau</a> in Vietnam.</p>
+      <p>Maritime fleet registries current through November 2026 confirm that Legendsea Co. Ltd. owns a fleet of <a href="https://magicport.ai/owners-managers/vietnam/legendsea-co-ltd">five oil tankers</a> totaling 91,532 deadweight tonnes (LS NEPTUNE, LS VENUS, LS MERCURY, LS URANUS, and LS JUPITER). The management arrangements for individual vessels remain unconfirmed. Allsea disputes its identification as commercial manager of LS MERCURY. In total, Allsea Management JSC manages <a href="https://magicport.ai/owners-managers/vietnam/allsea-management-jsc">ten tankers</a> across regional ports, while LS MERCURY underwent a Port State Control inspection in May 2026 without detention. <a href="https://rynda.io/vessels/9657507-ls-mercury">Rynda</a> records five inspections, two deficiencies and no recorded detentions over the preceding 36 months.</p>
+
+      <h3>Calls for Sanctions and Company Responses</h3>
+      <p>On 23 February 2026, Justice For Myanmar publicly identified Legendsea Co. Ltd. and Allsea Management JSC as the registered owner and commercial and ISM manager of LS MERCURY in a coordinated <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">sanctions demand</a> targeting the junta's shadow fleet. On 3 September 2026, Justice For Myanmar reiterated its <a href="https://www.justiceformyanmar.org/press-releases/vietnam-is-deepening-its-complicity-in-the-myanmar-juntas-international-crimes">sanctions call</a> against both companies and their principals, highlighting Vietnam's broader role in sustaining the military regime's airstrike campaign.</p>
+      <p>Following Justice For Myanmar's February 2026 findings, the Business and Human Rights Centre invited both companies to address the aviation fuel supply allegations. Allsea Management JSC submitted a formal <a href="https://www.business-humanrights.org/en/latest-news/allsea-management-jscs-response-to-fuel-supply-allegations-dated-23-february-2026/">company response</a> on 6 March 2026 stating that Legendsea took delivery of the vessel and Allsea assumed technical and ISM management of LS MERCURY on 27 August 2024, and that commercial employment and trading decisions are undertaken by charterers and other commercial counterparties. Allsea also stated that it had no involvement with the vessel prior to that ownership change. The Business and Human Rights Centre reported on 9 March 2026 that Legendsea Co. Ltd. <a href="https://www.business-humanrights.org/en/latest-news/legendseas-non-response-to-fuel-supply-allegations-dated-23-february-2026/">had not responded</a>.</p>
+
+      <h3>July 2024 Aviation Fuel Delivery and Vietnam's Role in the Supply Chain</h3>
+      <p>Operating under its former name YONG SHENG 56, the tanker was tracked at the Fujairah Offshore Anchorage Area in the United Arab Emirates before discharging aviation fuel in <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Myanmar</a> between 30 and 31 July 2024 before being renamed LS MERCURY and reflagged to Panama in August 2024. The delivery occurred during a major expansion of the shadow tanker network, through which junta aviation fuel imports <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">increased sharply</a> between 2024 and 2025.</p>
+      <p>The subsequent ownership and management of the vessel by Hanoi based Legendsea Co. Ltd. and Ho Chi Minh City based Allsea Management JSC is distinct from Vietnam's documented historical role in port transshipment. Prior to LS MERCURY's July 2024 voyage, Vietnamese terminal operator Hai Linh Co. Ltd. facilitated <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">seven shipments</a> in 2023 and <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">two additional shipments</a> in early 2024 (nine in total) of aviation fuel to Myanmar through its Cai Mep Petroleum Terminal.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>LS MERCURY (formerly YONG SHENG 56, IMO 9657507):</strong> Currently Panama flagged oil products tanker that delivered <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">aviation fuel</a> to Myanmar in July 2024 and, according to Allsea, was acquired by Legendsea Co. Ltd. and placed under Allsea Management JSC technical and ISM management on 27 August 2024.</li>
+        <li><strong>Pham Duc Truong and Truong Thi Thanh Mai:</strong> Statutory corporate directors and legal representatives listed in Vietnamese business filings for Legendsea Co. Ltd. and Allsea Management JSC respectively.</li>
+        <li><strong>Capt. Maeng Kyung Jae:</strong> Designated Person Ashore at Allsea Management JSC listed on the company's <a href="https://allseaco.com/introduce">official directory</a> whose role under the International Safety Management Code includes safety oversight and liaison between the company and ship, without implying sole legal responsibility for vessel compliance.</li>
+        <li><strong>Other Legendsea Tankers:</strong> Four additional oil and chemical tankers owned by Legendsea Co. Ltd., comprising <a href="https://rynda.io/vessels/9337339-ls-neptune">LS NEPTUNE</a> (IMO 9337339), LS VENUS (IMO 9332420), LS URANUS (IMO 9438262), and LS JUPITER (IMO 9531595).</li>
+        <li><strong>Hai Linh Co. Ltd.:</strong> Vietnamese operator of Cai Mep Petroleum Terminal, which transshipped <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">seven shipments</a> in 2023 and <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">two additional shipments</a> in early 2024 (nine in total) of aviation fuel to Myanmar and was named alongside Legendsea and Allsea in Justice For Myanmar's 2026 sanctions calls.</li>
+        <li><strong>Other Ship Owners and Managers Identified by Justice For Myanmar:</strong> Maritime entities named alongside Legendsea and Allsea in Justice For Myanmar's <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">February 2026</a> sanctions demand, including Abu Marine and Pacific Light for BARAAWE 1, and Sea Route Ship Management FZE for MARIS and NOBLE.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Legendsea Co. Ltd.</strong>
+              <span class="sd">Vietnamese registered owner of LS MERCURY (IMO 9657507)</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Allsea Management JSC</strong>
+              <span class="sd">Vietnamese technical and ISM manager of LS MERCURY, the company disputes its identification as commercial manager</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>LS MERCURY (IMO 9657507)</strong>
+              <span class="sd">Panama flagged tanker formerly named YONG SHENG 56</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Hai Linh Co. Ltd.</strong>
+              <span class="sd">Vietnamese operator of Cai Mep Petroleum Terminal</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> Neither Legendsea Co. Ltd., Allsea Management JSC, nor their tanker LS MERCURY has been designated by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026. Although the United States Treasury issued a jet fuel sector determination under Executive Order 14014 on 23 August 2023 authorizing sanctions against foreign persons determined to operate in Myanmar's jet fuel sector, none of these companies or the vessel has been sanctioned under that authority or corresponding sanctions regimes in the other four jurisdictions. Absence of designation does not establish unrestricted access to classification, insurance or ports.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>3 September 2026:</strong> Justice For Myanmar condemned Vietnam's invitation to junta leader Min Aung Hlaing ahead of his 4–6 September visit and reiterated its <a href="https://www.justiceformyanmar.org/press-releases/vietnam-is-deepening-its-complicity-in-the-myanmar-juntas-international-crimes">sanctions demand</a> against Allsea Management JSC, Legendsea Co. Ltd., Hai Linh Co. Ltd., and their principals in connection with the aviation fuel supply chain.</li>
+        <li><strong>9 March 2026:</strong> The Business and Human Rights Centre recorded <a href="https://www.business-humanrights.org/en/latest-news/legendseas-non-response-to-fuel-supply-allegations-dated-23-february-2026/">Legendsea's nonresponse</a> to human rights due diligence inquiries regarding LS MERCURY following the July 2024 aviation fuel delivery to Myanmar.</li>
+        <li><strong>6 March 2026:</strong> The Business and Human Rights Centre published Allsea Management JSC's <a href="https://www.business-humanrights.org/en/latest-news/allsea-management-jscs-response-to-fuel-supply-allegations-dated-23-february-2026/">response</a> stating it assumed technical and ISM management upon Legendsea's August 2024 vessel acquisition and asserting it had no involvement prior to that ownership change.</li>
+        <li><strong>23 February 2026:</strong> Justice For Myanmar publicly named Legendsea Co. Ltd. and Allsea Management JSC and called for <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> by the European Union, United Kingdom, Canada, United States, and Australia against both companies and LS MERCURY.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Designate Legendsea Co. Ltd., Allsea Management JSC, and LS MERCURY:</strong> The United States, United Kingdom, European Union, Canada, and Australia should impose <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">targeted sanctions</a> on Legendsea Co. Ltd., Allsea Management JSC, and the vessel LS MERCURY (IMO 9657507) under US Executive Order 14014 and corresponding sanctions authorities, subject to applicable legal criteria, to restrict access to maritime insurance, classification services, and international dollar clearing.</li>
+        <li><strong>Enact a Comprehensive Ban on Aviation Fuel Supply and Transport:</strong> Governments in the United States, United Kingdom, European Union, and Australia should adopt a <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">full prohibition</a> on the direct and indirect export, supply, and maritime transport of aviation fuel to Myanmar, matching Canada's export ban and extending restrictions beyond individually sanctioned companies and vessels.</li>
+        <li><strong>Investigate Other Tankers Managed by Allsea Management JSC:</strong> Sanctions enforcement authorities and maritime intelligence agencies should audit the remaining <a href="https://magicport.ai/owners-managers/vietnam/allsea-management-jsc">nine tankers</a> managed by Allsea Management JSC, including other Legendsea vessels LS NEPTUNE, LS VENUS, LS URANUS, and LS JUPITER, for ship to ship transfers, AIS manipulation, or sanctioned fuel deliveries to Myanmar.</li>
+        <li><strong>Investigate Vessel Compliance and Registration:</strong> Maritime authorities in Panama, Vietnam, Singapore, and Malaysia should inspect LS MERCURY during regional port calls, scrutinize ISM compliance records, including the safety oversight function of the Designated Person Ashore, and consider suspension of registration or classification privileges where legally warranted following investigation of links to <a href="https://www.justiceformyanmar.org/press-releases/vietnam-is-deepening-its-complicity-in-the-myanmar-juntas-international-crimes">sanctioned fuel networks</a>.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>November 2026</td>
+            <td>LS MERCURY remained commercially active, with a documented call at Port Dickson and a reported destination of <a href="https://www.vesselfinder.com/vessels/details/9657507">Vung Tau</a> in Vietnam under Legendsea ownership and Allsea management.</td>
+          </tr>
+          <tr>
+            <td>3 September 2026</td>
+            <td>Justice For Myanmar reiterated its demand for <a href="https://www.justiceformyanmar.org/press-releases/vietnam-is-deepening-its-complicity-in-the-myanmar-juntas-international-crimes">targeted sanctions</a> on Allsea Management JSC, Legendsea Co. Ltd., and Hai Linh Co. Ltd. over Vietnam's role in supplying aviation fuel to the junta.</td>
+          </tr>
+          <tr>
+            <td>25 May 2026</td>
+            <td>LS MERCURY underwent a regional <a href="https://rynda.io/vessels/9657507-ls-mercury">Port State Control</a> inspection without detention and continued commercial tanker operations.</td>
+          </tr>
+          <tr>
+            <td>9 March 2026</td>
+            <td>The Business and Human Rights Centre recorded <a href="https://www.business-humanrights.org/en/latest-news/legendseas-non-response-to-fuel-supply-allegations-dated-23-february-2026/">Legendsea's failure to respond</a> to inquiries regarding LS MERCURY following the July 2024 Myanmar fuel delivery.</td>
+          </tr>
+          <tr>
+            <td>6 March 2026</td>
+            <td>Allsea Management JSC submitted a formal <a href="https://www.business-humanrights.org/en/latest-news/allsea-management-jscs-response-to-fuel-supply-allegations-dated-23-february-2026/">response</a> to the Business and Human Rights Centre stating it assumed technical and ISM management on 27 August 2024 upon Legendsea's vessel acquisition.</td>
+          </tr>
+          <tr>
+            <td>23 February 2026</td>
+            <td>Justice For Myanmar publicly identified Legendsea Co. Ltd. and Allsea Management JSC and called for <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> by the United States, United Kingdom, European Union, Canada, and Australia.</td>
+          </tr>
+          <tr>
+            <td>25 January 2026</td>
+            <td>Amnesty International published its <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Ghost Ships</a> investigation documenting YONG SHENG 56's July 2024 aviation fuel delivery to Myanmar.</td>
+          </tr>
+          <tr>
+            <td>August 2024</td>
+            <td>Following its Myanmar delivery, YONG SHENG 56 was <a href="https://www.vesselfinder.com/vessels/details/9657507">renamed LS MERCURY</a> and reflagged to Panama. According to <a href="https://www.business-humanrights.org/en/latest-news/allsea-management-jscs-response-to-fuel-supply-allegations-dated-23-february-2026/">Allsea's response</a>, Legendsea took delivery and Allsea assumed technical and ISM management on 27 August 2024.</td>
+          </tr>
+          <tr>
+            <td>30 to 31 July 2024</td>
+            <td>Operating as YONG SHENG 56, the tanker discharged aviation fuel in <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Myanmar</a> after being tracked at the Fujairah Offshore Anchorage Area in the United Arab Emirates. The precise loading operation and receiving terminal remain unconfirmed.</td>
+          </tr>
+          <tr>
+            <td>11 October 2021</td>
+            <td>Legendsea Co. Ltd. was incorporated in Hanoi, Vietnam under Business ID 0109770409.</td>
+          </tr>
+          <tr>
+            <td>13 November 2018</td>
+            <td>Allsea Management JSC was established in Ho Chi Minh City, Vietnam as a ship management company.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Rynda Maritime Registry, <a href="https://rynda.io/vessels/9657507-ls-mercury"><em>LS MERCURY (IMO 9657507) Oil Products Tanker</em></a>, 26 November 2026.</li>
+        <li>MagicPort, <a href="https://magicport.ai/owners-managers/vietnam/allsea-management-jsc"><em>ALLSEA MANAGEMENT JSC Fleet, Contacts and Sanctions</em></a>, 21 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify"><em>Myanmar junta exposed using trade fraud to conceal aviation fuel imports as airstrikes intensify</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/vietnam-is-deepening-its-complicity-in-the-myanmar-juntas-international-crimes"><em>Vietnam is deepening its complicity in the Myanmar junta's international crimes</em></a>, 3 September 2026.</li>
+        <li>Business and Human Rights Centre, <a href="https://www.business-humanrights.org/en/latest-news/legendseas-non-response-to-fuel-supply-allegations-dated-23-february-2026/"><em>Legendsea's non-response to fuel supply allegations dated 23 February 2026</em></a>, 9 March 2026.</li>
+        <li>Business and Human Rights Centre, <a href="https://www.business-humanrights.org/en/latest-news/allsea-management-jscs-response-to-fuel-supply-allegations-dated-23-february-2026/"><em>Allsea Management JSC's response to fuel supply allegations dated 23 February 2026</em></a>, 6 March 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice For Myanmar calls for new and coordinated sanctions on junta's aviation fuel supply chain</em></a>, 23 February 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet fuel used in deadly air strikes flowing in on 'ghost ships' with suspected links to Iran</em></a>, 25 January 2026.</li>
+        <li>Allsea Management JSC, <a href="https://allseaco.com/introduce"><em>Company Introduction and Key Personnel Directory</em></a>, 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/"><em>Myanmar: New data suggests military still importing fuel for deadly air strikes despite sanctions</em></a>, 31 January 2024.</li>
+        <li>United States Department of the Treasury, <a href="https://ofac.treasury.gov/recent-actions/20230823"><em>Burma-related Designations, Cyber-related Designation, North Korea Designation, Iraq-related Designation Removal, Publication of Burma-related Determination and Associated Frequently Asked Questions</em></a>, 23 August 2023.</li>
+        <li>MagicPort, <a href="https://magicport.ai/owners-managers/vietnam/legendsea-co-ltd"><em>Legendsea Co. Ltd. Fleet, Contacts and Sanctions</em></a>, undated.</li>
+        <li>VesselFinder, <a href="https://www.vesselfinder.com/vessels/details/9657507"><em>LS MERCURY, IMO 9657507</em></a>, undated.</li>
+        <li>MyShipTracking, <a href="https://www.myshiptracking.com/vessels/ls-mercury-mmsi-352004357-imo-9657507"><em>LS MERCURY, IMO 9657507</em></a>, undated.</li>
+        <li>Rynda, <a href="https://rynda.io/vessels/9337339-ls-neptune"><em>LS NEPTUNE, IMO 9337339</em></a>, undated.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/"><em>Myanmar: “Reckless” shipments of jet fuel continue as air strikes multiply</em></a>, 8 July 2024.</li>
+        <li>Allsea Management JSC, <a href="https://www.allseaco.com/contacts"><em>Contact</em></a>, accessed 4 December 2026.</li>
+        <li>VNBIS, <a href="https://vnbis.com/products/companies/legendsea-company-limited-2306813/"><em>Legendsea Company Limited, Business ID 0109770409</em></a>, accessed 4 December 2026.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>

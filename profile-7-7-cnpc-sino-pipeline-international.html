@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 7.7: China National Petroleum Corporation (CNPC) and Sino-Pipeline International (SPI)</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">China National Petroleum Corporation (CNPC) and Sino-Pipeline International (SPI)</h1>
+    <div class="entity-aka">Operators of the Myanmar-China Crude Oil and Natural Gas Pipelines via South-East Asia Crude Oil Pipeline Company Limited (SEAOP) and South-East Asia Gas Pipeline Company Limited (SEAGP)</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>China National Petroleum Corporation (CNPC) and its associated overseas pipeline companies are involved in the ownership and operation of the <a href="https://www.cnpc.com.cn/en/2020Myanmar/2020Myanmar.shtml">Myanmar-China Pipelines</a>, a strategic energy corridor that generates sustained transit revenues, equity dividends, and foreign currency for the Myanmar military junta through its joint venture with <a href="https://www.justiceformyanmar.org/press-releases/us-uk-and-canada-jointly-announce-new-myanmar-sanctions">Myanma Oil and Gas Enterprise</a> (MOGE). Beyond sustaining the junta's financial capacity to procure military supplies, CNPC corporate group entities have directly supported the regime's aviation fuel supply chain through a documented <a href="https://www.amnesty.org/en/latest/news/2022/11/myanmar-amnesty-aviation-fuel/">Jet A-1 shipment supplied by Singapore Petroleum Company</a>, a subsidiary of PetroChina, and reported <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">engineering involvement in the Thanlyin refinery redevelopment and participation in the proposed Thanbayarkan refinery project</a>. Despite ongoing <a href="https://www.amnesty.org.uk/latest/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/">deadly air strikes</a> against civilians through late 2026, neither CNPC nor SPI faces direct Myanmar sanctions in major jurisdictions.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>China National Petroleum Corporation (CNPC) and Sino-Pipeline International Company Limited (SPI)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>State-owned energy conglomerate and overseas pipeline investment and operating subsidiary</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>People's Republic of China (CNPC headquartered at 9 Dongzhimen North Street, Dongcheng District, Beijing. SPI registered in Beijing and operating joint ventures in Hong Kong and Myanmar)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>State-owned Assets Supervision and Administration Commission (SASAC) of the State Council of the People's Republic of China (100 percent owner of CNPC). Dai Houliang (Chairman, CNPC)</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>China National Petroleum Corporation (CNPC) and its international pipeline arm Sino-Pipeline International (SPI) anchor the upstream and midstream hydrocarbon infrastructure underpinning Myanmar's domestic <a href="https://www.gem.wiki/Sino-Myanmar_Oil_Pipeline">crude oil corridor</a> and state energy revenues. Acting through Hong Kong registered subsidiary Southeast Asia Pipeline Company Limited (SEAP), CNPC holds a <a href="https://brimonitor.org/wp-content/uploads/2024/08/MyanmarPipe.pdf">50.9 percent controlling stake</a> in South-East Asia Crude Oil Pipeline Company Limited (SEAOP), which operates the 771 kilometer crude oil pipeline from Maday Island in Kyaukphyu, Rakhine State, across Magway, Mandalay, and Shan States to Ruili in China's Yunnan Province.</p>
+      <p>Under the joint venture structure, <a href="https://www.cnpc.com.cn/en/2020Myanmar/2020Myanmar.shtml">Myanma Oil and Gas Enterprise</a> (MOGE), which is controlled by the military junta, holds the remaining 49.1 percent equity stake in SEAOP and a 7.365 percent stake in parallel gas operator South-East Asia Gas Pipeline Company Limited (SEAGP). MOGE's participation in the pipeline projects provides <a href="https://www.justiceformyanmar.org/press-releases/us-uk-and-canada-jointly-announce-new-myanmar-sanctions">sources of revenue</a> for the military junta. Current annual receipts remain unconfirmed.</p>
+      <p>Within the physical aviation fuel supply chain, CNPC corporate group entities have operated across both maritime imports and domestic refining. In December 2021, Singapore Petroleum Company (SPC), a wholly owned subsidiary of CNPC-controlled PetroChina, supplied an <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">aviation fuel shipment delivered to Myanmar</a> that Amnesty International identified within its investigation of the country's military aviation fuel supply chain. In August 2026, <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Democratic Voice of Burma</a> reported that CNPC subsidiary China Petroleum Pipeline Engineering Co., Ltd. had participated in the redevelopment of Thanlyin Refinery.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>Reported Pipeline Throughput and Military Junta Revenues (October 2026)</h3>
+      <p>The 771 kilometer China-Myanmar crude oil pipeline, operated by South-East Asia Crude Oil Pipeline Company Limited (SEAOP), surpassed <a href="https://www.globaltimes.cn/page/202610/1372958.shtml">100 million tons</a> of cumulative crude oil transported from Maday Island in Kyaukphyu to Yunnan Province by October 2026. Historically held 50.9 percent by CNPC through SEAP and 49.1 percent by Myanma Oil and Gas Enterprise (MOGE), which is controlled by the military junta, the pipeline project provides potential <a href="https://www.justiceformyanmar.org/press-releases/us-uk-and-canada-jointly-announce-new-myanmar-sanctions">sources of foreign currency revenue</a> for the military junta through MOGE's participation.</p>
+
+      <h3>Technical Support for Domestic Jet Fuel Refining (August to October 2026)</h3>
+      <p>Phase I of the <a href="https://english.dvb.no/regime-re-opens-thanlyin-oil-refinery-to-mitigate-fuel-sanctions-and-boost-jet-fuel-supply/">Thanlyin Oil Refinery</a> was inaugurated on 14 October 2026. Its projected annual aviation fuel production capacity is up to 150,000 metric tonnes. Actual production volumes remain unconfirmed. <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Democratic Voice of Burma</a> identified China Petroleum Pipeline Engineering Co., Ltd. as a CNPC subsidiary involved in the Thanlyin refinery redevelopment. <a href="https://mdn.gov.mm/index.php/en/moe-chinese-state-owned-energy-firms-cooperate-thanbayakan-refinery-project">Myanmar government publications</a> and <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">independent reporting</a> identify SPI as a participant in the proposed Thanbayarkan refinery project. Actual production and crude oil supplies to the proposed facility remain unconfirmed.</p>
+
+      <h3>Documented Aviation Fuel Shipment by Singapore Petroleum Company (December 2021)</h3>
+      <p>Shipping, customs, and corporate records documented by <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/">Amnesty International</a> establish that Singapore Petroleum Company (SPC), a wholly owned subsidiary of PetroChina under the CNPC group, supplied a December 2021 shipment of <a href="https://www.amnesty.org/en/latest/news/2022/11/myanmar-amnesty-aviation-fuel/">Jet A-1 fuel</a> offloaded at Thilawa Port. <a href="https://www.amnesty.org/en/latest/news/2022/11/myanmar-amnesty-aviation-fuel/">Amnesty International</a> documented the distribution of imported aviation fuel to military air bases during this period.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Myanma Oil and Gas Enterprise (MOGE) and SEAOP/SEAGP:</strong> State owned enterprise under military junta control holding 49.1 percent equity in South-East Asia Crude Oil Pipeline Company Limited (SEAOP) and 7.365 percent equity in South-East Asia Gas Pipeline Company Limited (SEAGP) alongside CNPC-SEAP's 50.9 percent controlling interest in each pipeline company. The gas pipeline company also includes South Korean and Indian shareholders.</li>
+        <li><strong>Singapore Petroleum Company (SPC) and PetroChina:</strong> PetroChina is a listed company controlled by CNPC. Its wholly owned subsidiary Singapore Petroleum Company supplied a <a href="https://www.amnesty.org/en/latest/news/2022/11/myanmar-amnesty-aviation-fuel/">shipment of Jet A-1 delivered to Myanmar in December 2021</a>.</li>
+        <li><strong>Thanlyin Refinery and Mann Thanbayarkan Complex:</strong> Junta controlled refining facilities resuming domestic aviation fuel production and planned expansion projects supported by <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Chinese technical assistance</a> and pipeline crude feeds.</li>
+        <li><strong>Peiyang Chemical Engineering Service Corporation (PCCS):</strong> Singapore registered engineering contractor supplying specialized <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">refinery equipment</a> and modular units to Thanlyin Petrochemical Company Limited for domestic Jet A-1 production.</li>
+        <li><strong>China Petroleum Pipeline Engineering Co., Ltd.:</strong> CNPC subsidiary identified by <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Democratic Voice of Burma</a> as participating in the Thanlyin refinery redevelopment.</li>
+        <li><strong>Myanma Petrochemical Enterprise (MPE):</strong> State enterprise controlled by the military junta overseeing domestic refining, aviation fuel distribution, and joint ventures at Thanlyin and Mann Thanbayarkan.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>China National Petroleum Corporation (CNPC)</strong>
+              <span class="sd">Chinese state owned energy conglomerate with documented majority equity interests in the Myanmar-China pipeline companies through SEAP.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Sino-Pipeline International (SPI)</strong>
+              <span class="sd">Chinese pipeline company involved in Myanmar's energy infrastructure and proposed refinery developments</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Oil and Gas Enterprise (MOGE)</strong>
+              <span class="sd">State enterprise controlled by the military junta with a 49.1 percent interest in SEAOP and a 7.365 percent interest in SEAGP. Subject to an EU asset freeze and a <a href="https://home.treasury.gov/news/press-releases/jy1856">US financial services prohibition</a>.</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Petrochemical Enterprise (MPE)</strong>
+              <span class="sd">State enterprise controlled by the military junta and involved in domestic petroleum refining and aviation fuel distribution. No direct sanctions designation has been identified across the five jurisdictions.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>The US restriction on Myanma Oil and Gas Enterprise is a prohibition on specified financial services rather than a full blocking designation.</p>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> No direct Myanmar-specific sanctions designation has been identified for CNPC or SPI across the United States, United Kingdom, European Union, Canada, or Australia. MOGE's documented minority equity interests in SEAOP and SEAGP fall below the 50 percent ownership threshold. However, the applicability of sanctions also depends on relevant <a href="https://eu-sanctions-compliance-helpdesk.europa.eu/why-ownership-and-control-important_en">control provisions</a> and whether transactions make funds or economic resources available to or for the benefit of MOGE.</p>
+        <p>Furthermore, while the European Union imposed an asset freeze on MOGE in February 2022 and the United States issued <a href="https://ofac.treasury.gov/recent-actions/20231031">OFAC Directive 1</a> in October 2023, prohibiting specified financial services by US persons to or for the benefit of MOGE effective 15 December 2023 without adding MOGE to the SDN blocking list, the United Kingdom, Canada, and Australia have not sanctioned MOGE. No direct sanctions designation has been identified for Myanma Petrochemical Enterprise across the five jurisdictions.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>24 November 2026:</strong> <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/">The Sentry</a> welcomed the United Kingdom's commitment to introduce aviation fuel restrictions and called for stronger international sanctions to restrict aviation fuel supplies to the Myanmar military junta.</li>
+        <li><strong>26 October 2026:</strong> <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Justice For Myanmar</a> published an investigation into aviation fuel procurement and called for further sanctions targeting the military junta's aviation fuel supply chain.</li>
+        <li><strong>20 April 2026:</strong> <a href="https://brouk.org.uk/eu-must-expand-burma-myanmar-oil-and-gas-sector-sanctions/">Burmese Rohingya Organisation UK</a> and other civil society organizations called on the European Union to expand sanctions on Myanmar's oil and gas sector.</li>
+        <li><strong>23 February 2026:</strong> <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">Justice For Myanmar</a> called for coordinated sanctions targeting vessels, storage terminals, and state enterprises facilitating Myanmar's aviation fuel supply chain.</li>
+        <li><strong>1 November 2023:</strong> <a href="https://www.justiceformyanmar.org/press-releases/us-uk-and-canada-jointly-announce-new-myanmar-sanctions">Justice For Myanmar</a> welcomed the United States financial services prohibition on MOGE and called for additional measures to restrict revenues reaching the military junta.</li>
+        <li><strong>3 November 2022:</strong> Amnesty International published <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/"><em>Deadly Cargo</em></a>, documenting Singapore Petroleum Company's December 2021 aviation fuel shipment to Myanmar and calling for the suspension of aviation fuel supplies to the country.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Prohibit Aviation Fuel and Refining Technology Transfers:</strong> The United States, United Kingdom, European Union, Canada, and Australia should enact binding prohibitions on exporting, transferring, brokering, or servicing Jet A-1 fuel and specialized refinery equipment intended for military end use in Myanmar.</li>
+        <li><strong>Target Domestic Refining Enablers:</strong> Sanctions authorities should investigate CNPC, SPI, China Petroleum Pipeline Engineering Co., Ltd., and other companies involved in Myanmar's refinery redevelopment projects and impose targeted sanctions where their conduct meets applicable designation criteria.</li>
+        <li><strong>Harmonize Full Blocking Sanctions on MOGE:</strong> The United States, United Kingdom, Canada, and Australia should align with the European Union by imposing full blocking sanctions on Myanma Oil and Gas Enterprise (MOGE) and restricting transactions involving SEAOP and SEAGP revenues.</li>
+        <li><strong>Suspend Revenue Transfers to the Military Junta:</strong> CNPC and the relevant pipeline companies should disclose payments made to MOGE and establish lawful mechanisms to prevent oil and gas revenues from financing the Myanmar military junta, including protected escrow arrangements where legally permissible.</li>
+        <li><strong>Enforce Supply Chain Due Diligence:</strong> Financial institutions, insurers, and maritime service providers should conduct enhanced due diligence across CNPC and PetroChina subsidiaries to prevent indirect financing or logistics support for Myanmar's military aviation sector.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>23 November 2026</td>
+            <td>Following the 19 November 2026 International Court of Justice genocide ruling, the United Kingdom announces <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">new sanctions</a> and commits to introducing legislation targeting aviation fuel supplies to Myanmar.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Chinese state media reports that the China-Myanmar crude pipeline, according to figures attributed to China Oil and Gas Pipeline Network Corporation (PipeChina), surpassed <a href="https://www.globaltimes.cn/page/202610/1372958.shtml">100 million tons</a> of cumulative crude oil transported since 2017.</td>
+          </tr>
+          <tr>
+            <td>14 October 2026</td>
+            <td>Phase I of the <a href="https://english.dvb.no/regime-re-opens-thanlyin-oil-refinery-to-mitigate-fuel-sanctions-and-boost-jet-fuel-supply/">Thanlyin Oil Refinery</a> is inaugurated following redevelopment involving Chinese engineering and equipment suppliers. Actual aviation fuel production volumes remain unconfirmed.</td>
+          </tr>
+          <tr>
+            <td>1 August 2026</td>
+            <td><a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Democratic Voice of Burma</a> publishes an investigation identifying CNPC subsidiary China Petroleum Pipeline Engineering Co., Ltd. as a participant in the Thanlyin refinery redevelopment and SPI as involved in the proposed Thanbayarkan refinery project.</td>
+          </tr>
+          <tr>
+            <td>January 2026</td>
+            <td><a href="https://mdn.gov.mm/index.php/en/moe-chinese-state-owned-energy-firms-cooperate-thanbayakan-refinery-project">Myanmar government publications</a> announce further cooperation with Chinese state energy companies on the proposed Thanbayarkan refinery project.</td>
+          </tr>
+          <tr>
+            <td>31 October 2023</td>
+            <td>The United States announces <a href="https://home.treasury.gov/news/press-releases/jy1856">Directive 1</a> prohibiting specified financial services to or for the benefit of Myanma Oil and Gas Enterprise (MOGE), effective 15 December 2023.</td>
+          </tr>
+          <tr>
+            <td>3 November 2022</td>
+            <td>Amnesty International publishes <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/"><em>Deadly Cargo</em></a>, documenting the December 2021 aviation fuel shipment supplied by Singapore Petroleum Company, a wholly owned subsidiary of PetroChina.</td>
+          </tr>
+          <tr>
+            <td>21 February 2022</td>
+            <td>The European Union imposes an <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32022R0239">asset freeze</a> on Myanma Oil and Gas Enterprise (MOGE), a shareholder in SEAOP and SEAGP.</td>
+          </tr>
+          <tr>
+            <td>December 2021</td>
+            <td>Singapore Petroleum Company, a wholly owned subsidiary of PetroChina, supplies an <a href="https://www.amnesty.org/en/latest/news/2022/11/myanmar-amnesty-aviation-fuel/">aviation fuel shipment to Myanmar</a> subsequently documented by Amnesty International.</td>
+          </tr>
+          <tr>
+            <td>April 2017</td>
+            <td>The 771 kilometer China-Myanmar crude pipeline <a href="https://www.gem.wiki/Sino-Myanmar_Oil_Pipeline">enters commercial operation</a> from Maday Island in Kyaukphyu to Ruili, Yunnan Province.</td>
+          </tr>
+          <tr>
+            <td>3 June 2010</td>
+            <td>CNPC and Sino-Pipeline International officially <a href="https://www.gem.wiki/Sino-Myanmar_Oil_Pipeline">launch main construction</a> of the Myanmar-China oil and gas pipelines in joint venture with MOGE following preliminary port work in October 2009.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Global Energy Monitor, <a href="https://www.gem.wiki/Sino-Myanmar_Oil_Pipeline"><em>Sino-Myanmar Oil Pipeline</em></a>, accessed 1 December 2026.</li>
+        <li>Amnesty International UK, <a href="https://www.amnesty.org.uk/latest/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/"><em>Myanmar: Wave of deadly air strikes a wake-up call on ongoing military violence</em></a>, 30 November 2026.</li>
+        <li>The Sentry, <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/"><em>The Sentry Welcomes UK Action Following ICJ Genocide Judgment, Calls for Stronger Sanctions to Cut Aviation Fuel Supplies to Myanmar Junta</em></a>, 24 November 2026.</li>
+        <li>UK Foreign, Commonwealth and Development Office, <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment"><em>UK leads global action with major new measures against Myanmar military following landmark genocide judgment</em></a>, 23 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>Global Times, <a href="https://www.globaltimes.cn/page/202610/1372958.shtml"><em>China-Myanmar oil pipeline delivers over 100m tons, helping bolster energy security</em></a>, 26 October 2026.</li>
+        <li>Nikkei Asia, <a href="https://asia.nikkei.com/business/energy/myanmar-oil-refinery-comes-back-onstream-to-cut-reliance-on-fuel-imports"><em>Myanmar oil refinery comes back onstream to cut reliance on fuel imports</em></a>, 16 October 2026.</li>
+        <li>Democratic Voice of Burma, <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/"><em>Chinese firms are helping Myanmar's military build a jet fuel refinery, investigation finds</em></a>, 1 August 2026.</li>
+        <li>Burmese Rohingya Organisation UK, <a href="https://brouk.org.uk/eu-must-expand-burma-myanmar-oil-and-gas-sector-sanctions/"><em>EU Must Expand Burma/Myanmar Oil and Gas Sector Sanctions</em></a>, 20 April 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice For Myanmar calls for new and coordinated sanctions on junta's aviation fuel supply chain</em></a>, 23 February 2026.</li>
+        <li>The Irrawaddy, <a href="https://www.irrawaddy.com/news/burma/china-backed-refinery-lets-regime-bypass-jet-fuel-sanctions.html"><em>China-Backed Refinery Lets Regime Bypass Jet Fuel Sanctions</em></a>, January 2026.</li>
+        <li>Sandhi Governance Institute, <a href="https://brimonitor.org/wp-content/uploads/2024/08/MyanmarPipe.pdf"><em>Belt and Road Monitoring Project: Myanmar-China Oil and Gas Pipeline Projects</em></a>, 2021.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/us-uk-and-canada-jointly-announce-new-myanmar-sanctions"><em>US, UK and Canada jointly announce new Myanmar sanctions</em></a>, 1 November 2023.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/research/2022/11/myanmar-the-supply-chain-fueling-war-crimes/"><em>Deadly Cargo: Exposing the Supply Chain that Fuels War Crimes in Myanmar</em></a>, 3 November 2022.</li>
+        <li>China National Petroleum Corporation, <a href="https://www.cnpc.com.cn/en/2020Myanmar/2020Myanmar.shtml"><em>CNPC in Myanmar: Oil and Gas Cooperation Overview</em></a>, accessed 1 December 2026.</li>
+        <li>Democratic Voice of Burma, <a href="https://english.dvb.no/regime-re-opens-thanlyin-oil-refinery-to-mitigate-fuel-sanctions-and-boost-jet-fuel-supply/"><em>Regime re-opens Thanlyin oil refinery to mitigate fuel sanctions and boost jet-fuel supply</em></a>, 15 October 2026.</li>
+        <li>Myanmar Ministry of Information, <a href="https://www.moi.gov.mm/moi%3Aeng/index.php/news/19283"><em>Myanmar and China to strengthen energy cooperation</em></a>, October 2025.</li>
+        <li>Myanmar Digital News, <a href="https://mdn.gov.mm/index.php/en/moe-chinese-state-owned-energy-firms-cooperate-thanbayakan-refinery-project"><em>MoE, Chinese State-owned energy firms cooperate on Thanbayakan Refinery Project</em></a>, 24 January 2026.</li>
+        <li>US Department of the Treasury, <a href="https://home.treasury.gov/news/press-releases/jy1856"><em>Treasury Prohibits Financial Services with Myanma Oil and Gas Enterprise and Imposes Additional Sanctions on Burma Military Regime Officials and Supporters</em></a>, 31 October 2023.</li>
+        <li>Council of the European Union, <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32022R0239"><em>Council Implementing Regulation (EU) 2022/239</em></a>, 21 February 2022.</li>
+        <li>EU Sanctions Compliance Helpdesk, <a href="https://eu-sanctions-compliance-helpdesk.europa.eu/why-ownership-and-control-important_en"><em>Why is ownership and control important?</em></a>, accessed 5 December 2026.</li>
+        <li>US Department of the Treasury, Office of Foreign Assets Control, <a href="https://ofac.treasury.gov/faqs/1139"><em>Frequently Asked Question 1139</em></a>, accessed 5 December 2026.</li>
+        <li>US Department of the Treasury, Office of Foreign Assets Control, <a href="https://ofac.treasury.gov/recent-actions/20231031"><em>Burma-related Designations and Issuance of Burma-related Directive 1</em></a>, 31 October 2023.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2022/11/myanmar-amnesty-aviation-fuel/"><em>Myanmar: Investigation reveals aviation fuel supply chain linked to war crimes</em></a>, 3 November 2022.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>

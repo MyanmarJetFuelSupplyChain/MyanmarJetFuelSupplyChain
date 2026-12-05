@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 3.7: Sea Route Ship Management FZE</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Sea Route Ship Management FZE</h1>
+    <div class="entity-aka">Commercial and ISM Manager of MARIS (formerly REEF) and NOBLE</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Sea Route Ship Management FZE is a United Arab Emirates ship management company domiciled in the Hamriyah Free Zone, Sharjah, that serves as the International Safety Management (ISM) manager and commercial manager for <a href="https://magicport.ai/owners-managers/united-arab-emirates/sea-route-ship-management-fze">four tankers</a>, including MARIS (formerly REEF) and NOBLE. Between October 2024 and December 2025, MARIS and NOBLE transported <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">seven documented shipments</a> and a <a href="https://www.straitstimes.com/asia/se-asia/how-purchases-of-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar">further December 2025 shipment</a> of aviation fuel to Myanmar, including cargoes with documented or suspected Iranian origins, with substantial risk of military end use. <a href="https://www.reuters.com/world/asia-pacific/irans-shadow-fleet-is-fueling-myanmar-juntas-air-war-2026-01-26/">Subsequent reporting</a> provides further evidence of Iranian supply. Sea Route is identified as commercial manager, but its specific decisions on individual voyages and cargoes have not been independently established. Although the United States <a href="https://ofac.treasury.gov/recent-actions/20240627">designated Sea Route</a> under Iran sanctions on 27 June 2024 before the Myanmar deliveries began, the company continued operating the vessels and shares its Sharjah office address with the <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">registered owners</a> of both tankers. The United Kingdom, European Union, Canada, and Australia have not sanctioned Sea Route.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Sea Route Ship Management FZE</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Free Zone Establishment (FZE), commercial and ISM ship management company</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>United Arab Emirates, IMO Company Number 6233526, UAE business licence number <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=47325">18941</a>, Economic Register Number (CBLS) 11583036, Office E-26F-15, P1-ELOB, Hamriyah Free Zone, Sharjah, United Arab Emirates</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Beneficial owners undisclosed in public registries. Shares a registered office address in the Hamriyah Free Zone with Amethyst Maritime Ventures SA and Sea Hill Maritime SA</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Sanctioned by the <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=47325">United States</a> in June 2024. Not sanctioned by the United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>Sea Route Ship Management FZE acts as both the <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">ISM and commercial</a> manager for MARIS (IMO 9263382, formerly REEF and BALTIC HORIZON) and NOBLE (IMO 9162928, formerly ASTRA). Under the International Safety Management Code, Sea Route has safety management responsibilities for both tankers, its current Document of Compliance has not been independently verified. Its commercial management role links it to the vessel operations, but specific chartering, voyage and cargo decisions have not been independently established.</p>
+      <p>Between October 2024 and December 2025, MARIS and NOBLE completed <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">seven documented deliveries</a> and a <a href="https://www.straitstimes.com/asia/se-asia/how-purchases-of-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar">further December 2025 delivery</a> of aviation fuel to the Myan Oil Terminal at Thilawa Port near Yangon. MARIS carried four shipments between October 2024 and December 2025, and NOBLE carried four shipments between January and June 2025. The two additional reported or suspected MARIS deliveries in 2026 remain unconfirmed. Investigations link these vessels to Myanmar proxy importers, including Dynamic Wave Company Limited and PP Petroleum, within the procurement network of the junta controlled joint venture National Energy Prime Aviation Services (NEPAS) and Asia Sun Group. The importers have not been identified for every delivery. Commercial records document efforts to <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">conceal aviation fuel</a> imports from international banks, insurers, and sanctions authorities.</p>
+      <p>Sea Route's involvement in sanctioned Iranian petroleum transport extends beyond the Myanmar supply chain. On 27 June 2024, the United States designated Sea Route and identified <a href="https://ofac.treasury.gov/recent-actions/20240627">four tankers</a> as blocked property under its management: ASTRA (now NOBLE), BALTIC HORIZON (now MARIS), NILE (IMO 9411288, now MT TIBER), and YAMUNA (IMO 9572111, now DIGNITY). Despite US blocking sanctions, Sea Route remains active in international maritime registries as the <a href="https://magicport.ai/owners-managers/united-arab-emirates/sea-route-ship-management-fze">manager of all</a> four vessels, totaling 84,889 deadweight tons.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>False Flagging and Continued Fleet Operations (2026)</h3>
+      <p>Maritime registry data current through late 2026 records Sea Route Ship Management FZE as the active <a href="https://magicport.ai/owners-managers/united-arab-emirates/sea-route-ship-management-fze">commercial and ISM</a> manager for four oil and chemical tankers totaling 84,889 deadweight tons: MARIS (IMO 9263382, formerly REEF and BALTIC HORIZON), NOBLE (IMO 9162928, formerly ASTRA), DIGNITY (IMO 9572111, formerly YAMUNA), and MT TIBER (IMO 9411288, formerly NILE). Following United States sanctions, REEF was renamed MARIS. Both MARIS and NOBLE are reported as sailing under the Guinea flag, JFM reports that their registrations are marked as <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">false in Equasis</a>. False flagging is the subject of a general 4 November 2026 <a href="https://ofac.treasury.gov/recent-actions/20261104">maritime alert</a> from the United States Office of Foreign Assets Control (OFAC).</p>
+
+      <h3>Concealment of Aviation Fuel Shipments to Myanmar (2024 to 2025)</h3>
+      <p>Between October 2024 and December 2025, MARIS and NOBLE completed <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">seven documented deliveries</a> and a <a href="https://www.straitstimes.com/asia/se-asia/how-purchases-of-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar">further December 2025 delivery</a> of aviation fuel to the Myan Oil Terminal at Thilawa Port near Yangon. MARIS carried four shipments between October 2024 and December 2025, while NOBLE carried four shipments between January and June 2025. Investigations document deceptive maritime activity, including AIS deactivation and false location signals. <a href="https://www.reuters.com/world/asia-pacific/irans-shadow-fleet-is-fueling-myanmar-juntas-air-war-2026-01-26/">Reuters reporting</a> provides further evidence of Iranian origins for particular cargoes, the origin and precise conduct of every voyage have not been independently established.</p>
+      <p>Leaked Myanmar junta commerce ministry and foreign exchange regulator files published on 26 October 2026 link Sea Route's tankers directly to <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">systematic trade fraud</a> designed to disguise Iranian jet fuel as high speed diesel. In December 2025, MARIS (then named REEF) loaded aviation fuel at Bandar Abbas, Iran, and delivered approximately <a href="https://www.straitstimes.com/asia/se-asia/how-purchases-of-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar">113,000 barrels</a> to Myan Oil Terminal. The reported delivery is distinct from the 121,200 barrels authorized under a fraudulent US$15.8 million contract between Myanmar broker Dynamic Wave Company Limited and Thailand's Tawan-Oil Trading Co., Ltd. that falsely declared the fuel as South African diesel imported for the junta controlled joint venture National Energy Prime Aviation Services (NEPAS). Reuters also reports that NOBLE delivered <a href="https://www.straitstimes.com/asia/se-asia/how-purchases-of-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar">just under 200,000 barrels</a> in June 2025 for Dynamic Wave, distinct from the contracted 202,000 barrels (US$26.16 million). Additional port arrival records link NOBLE and MARIS cargoes to Dynamic Wave and PP Petroleum within the broader Asia Sun Group procurement network, although the importer for each shipment has not been established.</p>
+
+      <h3>Shared Corporate Addresses and US Sanctions (2024)</h3>
+      <p>On 27 June 2024, the United States Department of State and Department of the Treasury designated Sea Route Ship Management FZE under Section 3(a)(iii) of Executive Order 13846 for knowingly engaging in significant transactions involving <a href="https://www.federalregister.gov/documents/2024/07/10/2024-15105/notice-of-department-of-state-sanctions-actions-pursuant-to-the-executive-order-reimposing-certain">Iranian petrochemical products</a>. ASTRA (now NOBLE), BALTIC HORIZON (now MARIS), NILE (now MT TIBER), and YAMUNA (now DIGNITY) were identified as property in which Sea Route held an interest. Corporate and maritime records verify that Sea Route is registered at Office E-26F-15, P1-ELOB, Hamriyah Free Zone, Sharjah, United Arab Emirates, the <a href="https://magicport.ai/owners-managers/united-arab-emirates/amethyst-maritime-ventures-sa">exact same address</a> listed for Amethyst Maritime Ventures SA and Sea Hill Maritime SA, the registered owners of MARIS and NOBLE.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>MARIS (formerly REEF and BALTIC HORIZON):</strong> Oil products tanker (IMO 9263382) managed commercially and under the ISM Code by Sea Route Ship Management FZE. MARIS completed four aviation fuel deliveries to Myanmar between October 2024 and December 2025, including a December 2025 shipment of approximately 113,000 barrels disguised as diesel.</li>
+        <li><strong>NOBLE (formerly ASTRA):</strong> Oil products tanker (IMO 9162928) managed commercially and under the ISM Code by Sea Route Ship Management FZE. NOBLE completed four aviation fuel deliveries to Myanmar between January and June 2025 while reporting a Guinea flag, which JFM reports is marked false in Equasis.</li>
+        <li><strong>Amethyst Maritime Ventures SA and Sea Hill Maritime SA:</strong> Registered owners of MARIS and NOBLE, respectively. Both companies share Sea Route Ship Management FZE's exact registered office at Office E-26F-15, P1-ELOB, Hamriyah Free Zone, Sharjah, United Arab Emirates, although common beneficial ownership has not been established.</li>
+        <li><strong><a href="https://magicport.ai/vessels/tanker/dignity-mmsi-632001094">DIGNITY</a> (formerly YAMUNA) and <a href="https://magicport.ai/vessels/tanker/mt-tiber-mmsi-518999154">MT TIBER</a> (formerly NILE):</strong> Two additional tankers (IMO 9572111 and IMO 9411288) managed commercially and under the ISM Code by Sea Route Ship Management FZE and identified as blocked property of Sea Route by the United States on 27 June 2024. Maritime registries list Calypso Nautical Ventures SA and White Sea Nautical SA as their respective registered owners.</li>
+        <li><strong>Dynamic Wave Company Limited, PP Petroleum, and Asia Sun Group:</strong> Myanmar domestic importers and junta brokers within the wider procurement network linked to MARIS and NOBLE. Investigations document misdescribed commercial and foreign exchange records involving Dynamic Wave and PP Petroleum. The importers have not been identified for every shipment.</li>
+        <li><strong>Tawan-Oil Trading Co., Ltd.:</strong> Thailand registered trading intermediary that issued commercial contracts with false declarations describing Iranian jet fuel carried on Sea Route managed vessels as non-Iranian diesel.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Sea Route Ship Management FZE</strong>
+              <span class="sd">Sharjah based commercial and ISM ship manager designated by the United States on 27 June 2024 under Executive Order 13846</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>MARIS (formerly REEF and BALTIC HORIZON)</strong>
+              <span class="sd">Tanker (IMO 9263382) managed by Sea Route and identified as blocked property by the United States on 27 June 2024</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>NOBLE (formerly ASTRA)</strong>
+              <span class="sd">Tanker (IMO 9162928) managed by Sea Route and identified as blocked property by the United States on 27 June 2024</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Amethyst Maritime Ventures SA</strong>
+              <span class="sd">Registered owner of MARIS sharing Sea Route's registered office address in the Hamriyah Free Zone</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Sea Hill Maritime SA</strong>
+              <span class="sd">Registered owner of NOBLE sharing Sea Route's registered office address in the Hamriyah Free Zone</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> Although the United States <a href="https://ofac.treasury.gov/recent-actions/20240627">designated Sea Route</a> Ship Management FZE and identified MARIS and NOBLE as blocked property under Iran sanctions on 27 June 2024, the United Kingdom, European Union, Canada, and Australia have not sanctioned the manager, the tankers, or their registered owners. Furthermore, Amethyst Maritime Ventures SA and Sea Hill Maritime SA also remain unsanctioned by the United States. The shared registered address and <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">reported false registrations</a> warrant investigation. The absence of designation does not establish unrestricted operations or explain the continued deliveries.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>26 October 2026:</strong> Justice For Myanmar published leaked junta records exposing <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">aviation fuel trade</a> fraud involving MARIS and NOBLE, calling on the United States, United Kingdom, European Union, Canada, and Australia to impose coordinated sanctions and urging the United Arab Emirates to halt fuel shipments linked to Sharjah based operators.</li>
+        <li><strong>9 March 2026:</strong> The Business and Human Rights Centre recorded that Sea Route Ship Management FZE <a href="https://www.business-humanrights.org/en/latest-news/sea-route-ship-management-fze-could-not-be-contacted/">could not be</a> contacted regarding allegations of supplying aviation fuel to the Myanmar military.</li>
+        <li><strong>23 February 2026:</strong> Justice For Myanmar called on the United Kingdom, European Union, Canada, and Australia to <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">sanction Sea Route</a> Ship Management FZE alongside MARIS (then REEF), NOBLE, Amethyst Maritime Ventures SA, and Sea Hill Maritime SA.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Expand Sanctions on Sea Route Ship Management FZE and Its Tankers:</strong> The United Kingdom, European Union, Canada, and Australia should designate Sea Route Ship Management FZE, MARIS, and NOBLE under their Myanmar and Iran sanctions regimes to restrict access to non-United States maritime insurance, port services, classification societies, and financial channels.</li>
+        <li><strong>Sanction Vessel Owners and Investigate Beneficial Ownership:</strong> Sanctions authorities in the United States, United Kingdom, European Union, Canada, and Australia, should designate Amethyst Maritime Ventures SA and Sea Hill Maritime SA and investigate shared beneficial ownership among the companies sharing the reported address at Office E-26F-15, P1-ELOB, Hamriyah Free Zone, Sharjah.</li>
+        <li><strong>Enforce United Arab Emirates Anti-Money Laundering and Free Zone Laws:</strong> United Arab Emirates authorities, including the Hamriyah Free Zone Authority and the Executive Office of Anti-Money Laundering and Counter-Terrorism Financing, should investigate Sea Route, Amethyst Maritime Ventures SA, and Sea Hill Maritime SA under <a href="https://rulebook.centralbank.ae/en/rulebook/federal-decree-law-no-10-2025-regarding-anti-money-laundering-and-combating-financing">Federal Decree-Law No. 10</a> of 2025, and consider licence revocation or asset freezing where warranted under applicable UAE law. US designation alone does not establish a breach of UAE law.</li>
+        <li><strong>Investigate Fraudulent Vessel Registrations:</strong> Maritime authorities and port states across Asia and the Middle East should inspect Sea Route managed tankers suspected of operating under <a href="https://ofac.treasury.gov/recent-actions/20261104">fraudulent flag registrations</a> and consider detention or denial of services where legally warranted.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Justice For Myanmar and Reuters publish leaked junta records exposing <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">aviation fuel trade</a> fraud involving Sea Route managed tankers MARIS and NOBLE, noting JFM's report that the vessels' Guinea registrations are marked false in Equasis and calling on the United Arab Emirates to halt aviation fuel shipments to Myanmar.</td>
+          </tr>
+          <tr>
+            <td>9 March 2026</td>
+            <td>The Business and Human Rights Centre records that Sea Route Ship Management FZE <a href="https://www.business-humanrights.org/en/latest-news/sea-route-ship-management-fze-could-not-be-contacted/">could not be</a> contacted regarding allegations of supplying aviation fuel to the Myanmar military.</td>
+          </tr>
+          <tr>
+            <td>23 February 2026</td>
+            <td>Justice For Myanmar calls on the United Kingdom, European Union, Canada, and Australia to <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">sanction Sea Route</a> alongside MARIS (then REEF), NOBLE, Amethyst Maritime Ventures SA, and Sea Hill Maritime SA.</td>
+          </tr>
+          <tr>
+            <td>December 2025</td>
+            <td>MARIS (then named REEF) loads Iranian jet fuel at Bandar Abbas and delivers approximately <a href="https://www.straitstimes.com/asia/se-asia/how-purchases-of-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar">113,000 barrels</a> to Myan Oil Terminal under a fraudulent US$15.8 million contract between Dynamic Wave and Tawan-Oil Trading authorizing 121,200 barrels.</td>
+          </tr>
+          <tr>
+            <td>January to June 2025</td>
+            <td>NOBLE completes <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">four deliveries</a> of aviation fuel with suspected or documented Iranian origins to Myanmar while commercially and technically managed by Sea Route Ship Management FZE.</td>
+          </tr>
+          <tr>
+            <td>October 2024 to December 2025</td>
+            <td>MARIS (then named REEF) completes <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">four</a> <a href="https://www.straitstimes.com/asia/se-asia/how-purchases-of-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar">documented deliveries</a> of aviation fuel with suspected or documented Iranian origins to Myanmar while commercially and technically managed by Sea Route Ship Management FZE.</td>
+          </tr>
+          <tr>
+            <td>27 June 2024</td>
+            <td>The United States designates Sea Route Ship Management FZE under Executive Order 13846 for significant transactions involving Iranian petrochemical products and identifies <a href="https://ofac.treasury.gov/recent-actions/20240627">four tankers</a> as blocked property, including ASTRA (now NOBLE) and BALTIC HORIZON (now MARIS).</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>US Department of the Treasury, <a href="https://ofac.treasury.gov/recent-actions/20261104"><em>Publication of Iran-related OFAC Alert: Iranian Shadow Fleet Reliance on False Flags for Sanctions Evasion</em></a>, 4 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>The Straits Times (Reuters), <a href="https://www.straitstimes.com/asia/se-asia/how-purchases-of-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar"><em>How purchases of sanctioned Iranian jet fuel were disguised by Myanmar</em></a>, 26 October 2026.</li>
+        <li>Business and Human Rights Centre, <a href="https://www.business-humanrights.org/en/latest-news/sea-route-ship-management-fze-could-not-be-contacted/"><em>Sea Route Ship Management FZE could not be contacted</em></a>, 9 March 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice For Myanmar calls for new and coordinated sanctions on junta's aviation fuel supply chain</em></a>, 23 February 2026.</li>
+        <li>The Maritime Executive, <a href="https://maritime-executive.com/article/iranian-jet-fuel-is-powering-myanmar-junta-s-civil-war"><em>Iranian Jet Fuel is Powering Myanmar Junta's Civil War</em></a>, 27 January 2026.</li>
+        <li>Government of the United Arab Emirates, <a href="https://rulebook.centralbank.ae/en/rulebook/federal-decree-law-no-10-2025-regarding-anti-money-laundering-and-combating-financing"><em>Federal Decree-Law No. (10) of 2025 Regarding Anti-Money Laundering, and Combating the Financing of Terrorism and Proliferation Financing</em></a>, issued 30 September 2025, effective 14 October 2025.</li>
+        <li>US Department of State, <a href="https://www.federalregister.gov/documents/2024/07/10/2024-15105/notice-of-department-of-state-sanctions-actions-pursuant-to-the-executive-order-reimposing-certain"><em>Notice of Department of State Sanctions Actions Pursuant to the Executive Order Reimposing Certain Sanctions With Respect to Iran</em></a>, 10 July 2024.</li>
+        <li>US Department of the Treasury, <a href="https://ofac.treasury.gov/recent-actions/20240627"><em>Iran-related Designations</em></a>, 27 June 2024.</li>
+        <li>MagicPort, <a href="https://magicport.ai/owners-managers/united-arab-emirates/sea-route-ship-management-fze"><em>Sea Route Ship Management FZE — Fleet, Contacts and Sanctions</em></a>, accessed November 2026.</li>
+        <li>MagicPort, <a href="https://magicport.ai/owners-managers/united-arab-emirates/amethyst-maritime-ventures-sa"><em>Amethyst Maritime Ventures SA — Ownership Record</em></a>, accessed 2026.</li>
+        <li>MagicPort, <a href="https://magicport.ai/vessels/tanker/dignity-mmsi-632001094"><em>DIGNITY (IMO 9572111)</em></a>, accessed 2026.</li>
+        <li>MagicPort, <a href="https://magicport.ai/vessels/tanker/mt-tiber-mmsi-518999154"><em>MT TIBER (IMO 9411288)</em></a>, accessed 2026.</li>
+        <li>US Department of the Treasury, <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=47325"><em>Sanctions List Search: Sea Route Ship Management FZE</em></a>, accessed 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet fuel used in deadly air strikes flowing in on 'ghost ships' with suspected links to Iran</em></a>, 25 January 2026.</li>
+        <li>Reuters, <a href="https://www.reuters.com/world/asia-pacific/irans-shadow-fleet-is-fueling-myanmar-juntas-air-war-2026-01-26/"><em>Iran's shadow fleet is fueling the Myanmar junta's air war</em></a>, 26 January 2026.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>

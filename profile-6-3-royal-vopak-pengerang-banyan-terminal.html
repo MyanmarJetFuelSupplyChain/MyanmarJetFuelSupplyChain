@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 6.3: Royal Vopak, Pengerang Independent Terminals, and Banyan Terminal</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Royal Vopak, Pengerang Independent Terminals, and Banyan Terminal</h1>
+    <div class="entity-aka">Royal Vopak NV, Pengerang Independent Terminals Sdn Bhd (PITSB), and Vopak Singapore Banyan Terminal</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Royal Vopak NV is a leading global independent tank storage operator, headquartered in Rotterdam, Netherlands. Two facilities operated or jointly owned by Royal Vopak were linked to aviation fuel shipments to Myanmar between 2022 and 2024 and to a December 2024 purchase contract made public in October 2026. In Malaysia, Pengerang Independent Terminals Sdn Bhd (PITSB) served as the <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">direct load port</a> for the August 2022 <em>Super Hero</em> shipment and as a <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">storage terminal</a> before Vietnam for the April 2023 <em>YIDA 8</em> and May 2023 <em>HUITONG 78</em> deliveries. In Singapore, the Vopak Singapore Banyan Terminal served as the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">staging terminal</a> before Vietnam for the January 2024 <em>HUITONG 78</em> delivery and was named as the <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">loading port</a> in a December 2024 contract between military junta proxy PP Petroleum and UAE based NEC Trading for aviation fuel mislabelled as diesel. In response to human rights organizations, Royal Vopak stated that it operates strictly as an independent storage provider and declined to disclose its customers. Neither Royal Vopak NV, PITSB, nor the Banyan Terminal has been sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Royal Vopak NV (Parent Company). Pengerang Independent Terminals Sdn Bhd (Malaysia Joint Venture). Vopak Singapore Banyan Terminal (Singapore Subsidiary Facility)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Publicly listed tank storage company (Euronext Amsterdam: VPK) and regional terminal operating entities</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Rotterdam, Netherlands (Royal Vopak NV). Lot PTD 4837, Jalan Persiaran Terminal, 81600 Pengerang, Johor, Malaysia (PITSB). 51 Banyan Avenue, Jurong Island, Singapore 627812 (Vopak Singapore Banyan Terminal)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Royal Vopak NV (publicly traded). PITSB owned 90% by Pengerang Terminals Sdn Bhd (51% Dialog Group Berhad, 49% Royal Vopak, equating to 45.9% and 44.1% effective stakes) and 10% by State Secretary, Johor (Incorporated). Vopak Singapore Banyan Terminal operated by Vopak Terminals Singapore Pte Ltd, a joint venture between Royal Vopak (69.5%) and PSA International Pte Ltd (30.5%)</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>Royal Vopak terminals in Malaysia and Singapore have provided fuel storage and loading facilities used in the Myanmar military junta's aviation fuel supply chain. Royal Vopak provides commercial bulk liquid storage and marine jetty infrastructure to fuel traders and intermediaries. The company states that it does not produce, own, buy, or sell the products it stores.</p>
+      <p>In Malaysia, Pengerang Independent Terminals Sdn Bhd (PITSB) operates roughly <a href="https://www.vopak.com/terminals/pengerang-independent-terminals">1.76 million cubic metres</a> of storage capacity across six deepwater berths at the southeastern tip of Johor. PITSB served as the <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">direct load port</a> for an August 2022 shipment aboard the vessel <em>Super Hero</em> that delivered aviation fuel straight to the Thilawa terminal in Yangon. In April and May 2023, following initial Western sanctions on Myanmar's aviation fuel sector, PITSB functioned as a <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">storage and loading facility</a> where fuel was loaded for transit through Hai Linh's Cai Mep terminal in Vietnam and onward delivery to Myanmar.</p>
+      <p>In Singapore, the Vopak Singapore Banyan Terminal on Jurong Island operates approximately <a href="https://www.vopak.com/terminals/vopak-singapore-banyan-terminal">1.45 million cubic metres</a> of storage capacity across seven vessel berths. The Banyan Terminal staged aviation fuel sold by Sahara Energy International Pte. Ltd. prior to onward shipment through Vietnam to Myanmar in <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">January 2024</a>. Leaked records from the military junta's commerce ministry further identify the Banyan Terminal as the <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">contracted loading point</a> for aviation fuel purchased by PP Petroleum, a proxy linked to the military junta from UAE based NEC Trading under fraudulent customs declarations listing the cargo as high speed diesel.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>December 2024 Aviation Fuel Purchase Contract Naming Vopak Singapore Banyan Terminal</h3>
+      <p>Leaked records from the military junta's commerce ministry published in October 2026 revealed that proxy companies linked to the military junta Dynamic Wave Company Limited and PP Petroleum systematically used <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">fraudulent import permits</a> to disguise aviation fuel shipments as high speed diesel. A December 2024 sales contract between PP Petroleum and NEC Trading LLC, a UAE based company that Justice For Myanmar identified as part of Asia Sun Group, explicitly designated Royal Vopak's <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Banyan Terminal</a> in Singapore as the loading port for Jet A-1 cargo bound for Myanmar's aviation fuel distribution network. Justice For Myanmar could not confirm whether the fuel was to be shipped directly from Banyan Terminal or routed through a third country. In response to Justice For Myanmar, Royal Vopak stated that it <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">operates as an independent storage provider</a> and screens customers, vessels, and products in accordance with applicable laws, regulations, and sanctions.</p>
+
+      <h3>Documented Shipments Transiting Vopak Terminals (2022 to 2024)</h3>
+      <p>Trade records, satellite imagery, and maritime Automatic Identification System (AIS) tracking data connect Royal Vopak facilities in Malaysia and Singapore to four documented aviation fuel deliveries to Myanmar between August 2022 and January 2024.</p>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Arrival Date</th>
+            <th>Vessel (IMO)</th>
+            <th>Vopak Terminal</th>
+            <th>Supply Chain Route</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>14 Jan 2024</td>
+            <td><em>HUITONG 78</em> (later <em>BARAAWE 1</em>, IMO 9646479)</td>
+            <td>Vopak Singapore Banyan Terminal, Jurong Island, Singapore</td>
+            <td>Fuel stored at <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Banyan Terminal</a> was sold by Sahara Energy International Pte. Ltd. to a Vietnamese buyer, moved to Hai Linh's Cai Mep terminal in Vietnam, and delivered to Thilawa, Yangon.</td>
+          </tr>
+          <tr>
+            <td>26 May 2023</td>
+            <td><em>HUITONG 78</em> (later <em>BARAAWE 1</em>, IMO 9646479)</td>
+            <td>Pengerang Independent Terminals (PITSB), Johor, Malaysia</td>
+            <td>Preceding <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">staging stop</a> at PITSB before transfer to Hai Linh's Cai Mep terminal in Vietnam and onward delivery to Thilawa, Yangon.</td>
+          </tr>
+          <tr>
+            <td>20 Apr 2023</td>
+            <td><em>YIDA 8</em> (IMO 9936941)</td>
+            <td>Pengerang Independent Terminals (PITSB), Johor, Malaysia</td>
+            <td>Preceding <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">staging stop</a> at PITSB before transfer to Hai Linh's Cai Mep terminal in Vietnam and onward delivery to Thilawa, Yangon.</td>
+          </tr>
+          <tr>
+            <td>25 Aug 2022</td>
+            <td><em>SUPER HERO</em> (IMO 9341330)</td>
+            <td>Pengerang Independent Terminals (PITSB), Johor, Malaysia</td>
+            <td><a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">Direct load port</a> at PITSB with voyage straight to the Puma Energy Asia Sun terminal at Thilawa, Yangon.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Royal Vopak's Responses to Investigations</h3>
+      <p>Royal Vopak responded to formal inquiries across three human rights investigations between 2022 and 2024, consistently maintaining that it does not produce, own, buy, or sell stored products and citing client confidentiality to withhold customer identities. In October 2022, Vopak confirmed the August 2022 departure from PITSB but <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">declined to name</a> the cargo owner. In January 2024, Vopak stated that it had no record of vessels berthing at PITSB on the dates identified for the April and May 2023 shipments, an assertion that Amnesty International noted <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">conflicted with evidence</a> from shipping records and port data. In July 2024, Vopak confirmed the January 2024 shipment and stated that its services were limited to the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">safe storage of customers' products</a>.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Dialog Group Berhad:</strong> Malaysian integrated technical services company listed on Bursa Malaysia that holds a 51% stake in managing joint venture Pengerang Terminals Sdn Bhd through Dialog Pengerang Sdn Bhd, giving Dialog a <a href="https://www.vopak.com/newsroom/news/vopak-announces-expansion-pengerang-malaysia">45.9% effective stake</a> in PITSB alongside Royal Vopak's 44.1% effective stake.</li>
+        <li><strong>State Secretary, Johor (Incorporated):</strong> Investment arm of the State Government of Johor Darul Ta'zim holding the remaining <a href="https://www.vopak.com/newsroom/news/vopak-announces-expansion-pengerang-malaysia">10% direct equity</a> in Pengerang Independent Terminals Sdn Bhd.</li>
+        <li><strong>Hai Linh Co. Ltd. and Cai Mep Terminal:</strong> Onward Vietnamese storage terminal that received aviation fuel staged at <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">PITSB in April and May 2023</a> and at the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Banyan Terminal</a> in January 2024 prior to final shipment to Myanmar.</li>
+        <li><strong>BARAAWE 1, formerly HUITONG 78:</strong> Shadow fleet tanker (IMO 9646479) that transported aviation fuel linked to PITSB in May 2023 and to the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Banyan Terminal</a> in January 2024 to Thilawa, Yangon.</li>
+        <li><strong>Sahara Energy International Pte. Ltd.:</strong> Singapore registered commodity trader that sold aviation fuel stored at the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Banyan Terminal</a> to a Vietnamese intermediary for the January 2024 delivery to Myanmar.</li>
+        <li><strong>Dynamic Wave Company Limited and PP Petroleum:</strong> Myanmar fuel importers linked to the military junta involved in mislabelling aviation fuel as diesel, including PP Petroleum's December 2024 contract with NEC Trading specifying loading at Royal Vopak's <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Banyan Terminal</a>.</li>
+        <li><strong>NEC Trading:</strong> United Arab Emirates-based company identified by Justice For Myanmar as part of Asia Sun Group that contracted with PP Petroleum in December 2024 to supply aviation fuel under a contract specifying the <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Banyan Terminal</a> as the loading port.</li>
+        <li><strong>BB Energy and CNOOC Trading:</strong> Upstream fuel suppliers named alongside Royal Vopak and Hai Linh Co. Ltd. by Amnesty International as companies with <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">responsibilities</a> under the UN Guiding Principles on Business and Human Rights to prevent or mitigate human rights abuses linked to their business activities. <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Amnesty International also identified CNOOC Trading in the February 2024 shipment</a>.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Royal Vopak NV</strong>
+              <span class="sd">Netherlands headquartered parent tank storage operator holding a 44.1% effective stake in PITSB and operating the Banyan Terminal.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Pengerang Independent Terminals Sdn Bhd (PITSB)</strong>
+              <span class="sd">Malaysian joint venture terminal at Pengerang, Johor that served as direct load port in August 2022 and staging terminal in 2023.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Vopak Singapore Banyan Terminal</strong>
+              <span class="sd">Jurong Island facility in Singapore that staged the January 2024 shipment and was named in a December 2024 trade fraud contract.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> While the United States, United Kingdom, European Union and Canada have sanctioned various entities linked to Myanmar's military and aviation fuel supply network, Royal Vopak and its two terminals remain unsanctioned. Royal Vopak states that it provides commercial storage services without taking title to the products stored. Fuel stored at these terminals has subsequently been transported to Myanmar through intermediaries. A December 2024 purchase contract also named Banyan Terminal as the loading port for aviation fuel mislabelled as diesel.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>October 2026:</strong> Justice For Myanmar published leaked commerce ministry records identifying <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Banyan Terminal</a> as the loading port specified in a December 2024 aviation fuel purchase contract and called on Royal Vopak to conduct heightened human rights due diligence.</li>
+        <li><strong>January 2024:</strong> Amnesty International identified PITSB as the preceding staging stop for two 2023 deliveries, noted that Royal Vopak's denial of vessel calls <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">conflicted with evidence</a>, and called on the company to fulfil its human rights due diligence responsibilities under the UN Guiding Principles.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Require End Use Verification at Vopak Terminals:</strong> Royal Vopak NV and its joint venture partners, including Dialog Group Berhad, should immediately require verifiable end use certificates, full beneficial ownership disclosure, and independent laboratory testing for all jet fuel and middle distillate cargoes stored at PITSB and the Banyan Terminal to prevent diesel mislabelling schemes.</li>
+        <li><strong>Disclose Historical Customer Records for Documented Myanmar Shipments:</strong> Royal Vopak NV should disclose the charterers, cargo owners, and counterparties behind the documented shipments between August 2022 and January 2024 and the proposed shipment specified in the December 2024 contract to relevant sanctions authorities and independent investigators in line with its stated commitments under the UN Guiding Principles on Business and Human Rights.</li>
+        <li><strong>Enforce Regional Port State and Customs Controls in Singapore and Malaysia:</strong> The Maritime and Port Authority of Singapore, Singapore Customs, and the Malaysian Ministry of Transport should inspect transit cargoes at Jurong Island and Pengerang, cross-checking bills of lading and chemical specifications to stop the re-export of aviation fuel disguised as automotive diesel to Myanmar.</li>
+        <li><strong>Address the Role of Fuel Storage and Transit Companies:</strong> The United States, United Kingdom, European Union, Canada, and Australia should issue targeted advisories warning global tank storage operators that facilitating the storage, blending, or redocumentation of aviation fuel destined for the Myanmar military junta may expose companies to sanctions or other enforcement action under applicable laws.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>26 Oct 2026</td>
+            <td>Justice For Myanmar published leaked commerce ministry records revealing a December 2024 contract between PP Petroleum and NEC Trading that specified loading mislabelled aviation fuel at Royal Vopak's <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Banyan Terminal</a> in Singapore.</td>
+          </tr>
+          <tr>
+            <td>8 Jul 2024</td>
+            <td>Amnesty International published findings identifying the Vopak Singapore <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Banyan Terminal</a> as the staging hub for the January 2024 delivery and publishing Royal Vopak's response emphasizing its role as a storage provider.</td>
+          </tr>
+          <tr>
+            <td>31 Jan 2024</td>
+            <td>Amnesty International identified PITSB as the preceding staging terminal for the April and May 2023 deliveries and noted that Royal Vopak's denial of vessel calls <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">conflicted with evidence</a>.</td>
+          </tr>
+          <tr>
+            <td>14 Jan 2024</td>
+            <td>The tanker <em>HUITONG 78</em> (later <em>BARAAWE 1</em>) discharged aviation fuel at Thilawa, Yangon that had been staged at the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Banyan Terminal</a>, sold by Sahara Energy International, and routed via Cai Mep, Vietnam.</td>
+          </tr>
+          <tr>
+            <td>26 May 2023</td>
+            <td>The tanker <em>HUITONG 78</em> arrived at Thilawa, Yangon carrying aviation fuel that had previously <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">staged at PITSB</a> in Malaysia before transiting Hai Linh's Cai Mep terminal in Vietnam.</td>
+          </tr>
+          <tr>
+            <td>20 Apr 2023</td>
+            <td>The tanker <em>YIDA 8</em> delivered aviation fuel to Thilawa, Yangon after the cargo <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">staged at PITSB</a> in Malaysia and transferred through Cai Mep, Vietnam.</td>
+          </tr>
+          <tr>
+            <td>3 Nov 2022</td>
+            <td>Amnesty International published <em>Deadly Cargo</em>, identifying PITSB as the <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">direct load port</a> for the August 2022 <em>Super Hero</em> shipment and recording Royal Vopak's October 2022 response confirming departure.</td>
+          </tr>
+          <tr>
+            <td>25 Aug 2022</td>
+            <td>The tanker <em>SUPER HERO</em> arrived at Thilawa, Yangon after loading aviation fuel <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">directly at PITSB</a> in Johor, Malaysia.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>UK Foreign, Commonwealth and Development Office, <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment"><em>UK leads global action with major new measures against Myanmar military following landmark genocide judgment</em></a>, 23 November 2026.</li>
+        <li>The Sentry, <a href="https://thesentry.org/2026/10/30/81066/the-sentry-calls-for-coordinated-sanctions-and-enforcement-following-a-justice-for-myanmar-investigation-and-reuters-reporting-on-the-juntas-aviation-fuel-network-and-its-ties-to-iran/"><em>The Sentry Calls for Coordinated Sanctions and Enforcement Following a Justice For Myanmar Investigation and Reuters Reporting on the Junta's Aviation Fuel Network and Its Ties to Iran</em></a>, 30 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar Junta's Aviation Fuel Trade Fraud Exposed</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify"><em>Myanmar Junta Exposed Using Trade Fraud to Conceal Aviation Fuel Imports as Airstrikes Intensify</em></a>, 26 October 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet fuel used in deadly air strikes flowing in on ghost ships with suspected links to Iran</em></a>, 25 January 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/"><em>Myanmar: ‘Reckless’ shipments of jet fuel continue as air strikes multiply</em></a>, 8 July 2024.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/"><em>Myanmar: New data suggests military still importing fuel for deadly air strikes despite sanctions</em></a>, 31 January 2024.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/"><em>Deadly Cargo: Exposing the Supply Chain That Fuels War Crimes in Myanmar</em></a>, 3 November 2022.</li>
+        <li>Royal Vopak NV, <a href="https://www.vopak.com/newsroom/news/vopak-announces-expansion-pengerang-malaysia"><em>Vopak announces expansion in Pengerang, Malaysia</em></a>, 18 August 2017.</li>
+        <li>Royal Vopak NV, <a href="https://www.vopak.com/terminals/pengerang-independent-terminals"><em>Pengerang Independent Terminals</em></a>, accessed 5 December 2026.</li>
+        <li>Royal Vopak NV, <a href="https://www.vopak.com/terminals/vopak-singapore-banyan-terminal"><em>Vopak Singapore - Banyan Terminal</em></a>, accessed 5 December 2026.</li>
+        <li>Royal Vopak NV, <a href="https://www.vopak.com/newsroom/news/news-air-liquide-and-vopak-sign-mou-ammonia-import-infrastructure-singapore"><em>Air Liquide and Vopak sign MoU on ammonia import infrastructure in Singapore</em></a>, 10/11 March 2024.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>

@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 6.4: BP Hua Dong Terminal</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">BP Hua Dong Terminal</h1>
+    <div class="entity-aka">Petroleum Storage Terminal at Ningbo Port, Zhejiang Province, China</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>The BP Hua Dong terminal at Ningbo port in Zhejiang province, China served as the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">loading terminal</a> for an aviation fuel shipment delivered to military controlled storage in Myanmar in February 2024. Fuel loaded at the Ningbo facility was sold by CNOOC Trading (Singapore) Pte. Ltd. to a Vietnamese company, stored at the Cai Mep Petroleum Terminal operated by Hai Linh Co. Ltd. in Vietnam, and transported to Thilawa port in Yangon aboard the tanker HUITONG 78 on 29 February 2024. The shipment was valued at approximately <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">USD 8 million</a> and arrived as the Myanmar military junta intensified unlawful airstrikes against civilian targets across the country. <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Amnesty International identified the terminal in July 2024</a>, but its owner and operator remain unconfirmed.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>BP Hua Dong Terminal</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Petroleum storage and marine loading terminal</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Ningbo port, Hangzhou Bay, Zhejiang province, People's Republic of China</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Corporate owner and terminal operator unconfirmed.</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>The BP Hua Dong terminal served as the loading terminal for a <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">February 2024 shipment</a> of aviation fuel bound for Myanmar. Located at Ningbo port on Hangzhou Bay in Zhejiang province, the terminal is one of the mainland Chinese coastal storage facilities linked to Myanmar military aviation fuel imports, alongside the CNOOC Terminal Huizhou in Guangdong province.</p>
+      <p>During the February 2024 transaction, aviation fuel traced to the BP Hua Dong terminal was sold by <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">CNOOC Trading</a> (Singapore) Pte. Ltd. to a Vietnamese buyer. The cargo transited through the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Cai Mep</a> Petroleum Terminal operated by Hai Linh Co. Ltd. in southern Vietnam before the shadow fleet tanker HUITONG 78, subsequently renamed <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">BARAAWE 1</a>, loaded the fuel and discharged it at the former Puma Energy Asia Sun terminal in Thilawa, Yangon on 29 February 2024.</p>
+      <p>Subsequent published investigations have not identified further aviation fuel shipments to Myanmar originating from the BP Hua Dong terminal.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+      <h3>February 2024 Shipment From Ningbo to Thilawa</h3>
+      <p>Trade and maritime records show that the BP Hua Dong terminal at Ningbo port in Zhejiang province served as the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">upstream loading terminal</a> for an aviation fuel cargo worth approximately <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">USD 8 million</a> delivered to Myanmar in late February 2024. CNOOC Trading (Singapore) Pte. Ltd. sold the fuel traced to the BP Hua Dong terminal to a Vietnamese company, which received the cargo into shore storage at the Cai Mep Petroleum Terminal in southern Vietnam.</p>
+      <p>Vietnamese customs records show that the shipment was imported into Vietnam exclusively for <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">reexport transit purposes</a> rather than local distribution. The oil tanker HUITONG 78 loaded the aviation fuel at Cai Mep and arrived at the military controlled former Puma Energy Asia Sun terminal in Thilawa, Yangon on <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">29 February 2024</a>, creating a high risk of use by the Myanmar Air Force during ongoing military offensives.</p>
+
+      <h3>Terminal Ownership and Operations</h3>
+      <p><a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Amnesty International traced the February 2024 aviation fuel shipment</a> to the BP Hua Dong terminal in Ningbo but could not identify the company controlling the facility. Ownership or operational control by BP plc remains unconfirmed.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>CNOOC Trading (Singapore) Pte. Ltd.:</strong> The Singapore registered trading subsidiary of China National Offshore Oil Corporation that sold the February 2024 aviation fuel cargo sourced at the BP Hua Dong terminal to a Vietnamese buyer. According to Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Vietnamese customs records</a> indicate that CNOOC Trading should have been aware that the fuel was imported into Vietnam solely for transit.</li>
+        <li><strong>Hai Linh Co. Ltd. and Cai Mep Terminal:</strong> The Vietnamese petroleum company and storage facility in Ba Ria Vung Tau province that stored aviation fuel shipped between the BP Hua Dong terminal and Myanmar. The Vietnamese intermediary stored the fuel purchased from CNOOC Trading at <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Cai Mep terminal</a> before loading it onto HUITONG 78 for delivery to Yangon.</li>
+        <li><strong><a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">BARAAWE 1</a>, formerly HUITONG 78:</strong> The shadow fleet product tanker that loaded the February 2024 cargo at Cai Mep and discharged it at <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Thilawa port</a> on 29 February 2024. <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">BARAAWE 1</a> is the only vessel publicly documented to have transported aviation fuel traced to the BP Hua Dong terminal.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>BP Hua Dong Terminal</strong>
+              <span class="sd">Upstream storage and marine loading facility at Ningbo port, Zhejiang province, China</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>CNOOC Trading (Singapore) Pte. Ltd.</strong>
+              <span class="sd">Singapore trading arm that sold the February 2024 cargo sourced at Ningbo</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Hai Linh Co. Ltd. and Cai Mep Terminal</strong>
+              <span class="sd">Vietnamese operator and storage terminal used to stage the Ningbo cargo</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>BARAAWE 1 (formerly HUITONG 78)</strong>
+              <span class="sd">Shadow fleet tanker that delivered the February 2024 cargo to Thilawa</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> None of the entities or vessels listed above have been designated by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026. The United States issued an <a href="https://home.treasury.gov/news/press-releases/jy1701">August 2023 determination</a> authorizing sanctions against foreign persons determined to operate in Myanmar's jet fuel sector. Identifying the owner and operator of the BP Hua Dong terminal would enable governments to assess whether targeted sanctions are warranted.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>July 2024:</strong> <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Amnesty International traced the February 2024 shipment</a> to the BP Hua Dong terminal in Ningbo, reported that it could not identify the company controlling the terminal, and called on companies and governments to halt aviation fuel shipments to Myanmar.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Identify the Owner and Operator of BP Hua Dong Terminal:</strong> Investigators, port authorities, and regulatory agencies should examine Chinese commercial registries, Ningbo Zhoushan Port licensing filings, and customs manifests to identify the legal owner and operator of the BP Hua Dong terminal.</li>
+        <li><strong>Impose Coordinated Sanctions:</strong> The United States, United Kingdom, European Union, Canada, and Australia should impose targeted sanctions on the corporate operator of the BP Hua Dong terminal if its conduct meets applicable designation criteria, alongside CNOOC Trading (Singapore) Pte. Ltd., Hai Linh Co. Ltd., and the tanker BARAAWE 1.</li>
+        <li><strong>Enforce Mandatory End-Use Screening at Export Ports:</strong> Chinese maritime and customs authorities, including the Ningbo Maritime Safety Administration and Ministry of Commerce, should require strict end-use declarations and reexport verification for aviation fuel cargoes bound for regional transshipment hubs.</li>
+        <li><strong>Require Corporate Transparency From Energy Joint Ventures:</strong> BP plc should publicly disclose whether it has or previously had any ownership or operational involvement in the BP Hua Dong terminal.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>8 July 2024</td>
+            <td>Amnesty International publishes <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">findings tracing the February 2024 aviation fuel shipment</a> to Myanmar back to the BP Hua Dong terminal at Ningbo port.</td>
+          </tr>
+          <tr>
+            <td>29 February 2024</td>
+            <td>Tanker HUITONG 78 discharges aviation fuel worth approximately <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">USD 8 million</a> at Thilawa port in Yangon after loading at Cai Mep terminal in Vietnam from a cargo originating at BP Hua Dong terminal.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Government of the United Kingdom, <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment"><em>UK leads global action with major new measures against Myanmar military following landmark genocide judgment</em></a>, 23 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment"><em>JFM welcomes UK pledge for action on aviation fuel following ICJ genocide judgment</em></a>, 24 November 2026.</li>
+        <li>The Sentry, <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/"><em>The Sentry Welcomes UK Action Following ICJ Genocide Judgment, Calls for Stronger Sanctions to Cut Aviation Fuel Supplies to Myanmar Junta</em></a>, November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>Council of the European Union, <a href="https://www.consilium.europa.eu/en/policies/sanctions-against-myanmar/timeline-sanctions-against-myanmar/"><em>Timeline: EU sanctions against Myanmar</em></a>, April 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice For Myanmar calls for new and coordinated sanctions on junta's aviation fuel supply chain</em></a>, 23 February 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/"><em>Myanmar: Reckless shipments of jet fuel continue as air strikes multiply</em></a>, 8 July 2024.</li>
+        <li>US Department of the Treasury, <a href="https://home.treasury.gov/news/press-releases/jy1701"><em>Treasury Expands Burma-Related Sanctions and Designates Additional Jet Fuel Suppliers in Burma</em></a>, 23 August 2023.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>

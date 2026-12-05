@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 7.5: Thanlyin Petrochemical Company Limited and Thanlyin Refinery Company Limited (No. 1 Refinery, Thanlyin)</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Thanlyin Petrochemical Company Limited and Thanlyin Refinery Company Limited</h1>
+    <div class="entity-aka">Companies Involved in the Redevelopment of the No. 1 Refinery, Thanlyin (Formerly Syriam Refinery)</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Thanlyin Petrochemical Company Limited and Thanlyin Refinery Company Limited are companies involved in the redevelopment and operation of the <a href="https://english.dvb.no/regime-re-opens-thanlyin-oil-refinery-to-mitigate-fuel-sanctions-and-boost-jet-fuel-supply/">No. 1 Refinery</a> in Thanlyin Township, Yangon Region, a project intended to increase domestic aviation fuel production and <a href="https://english.dvb.no/regime-re-opens-thanlyin-oil-refinery-to-mitigate-fuel-sanctions-and-boost-jet-fuel-supply/">reduce the Myanmar military junta's reliance on imported aviation fuel</a>. <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Registered in November 2024 and December 2025, respectively</a>, Thanlyin Refinery Company Limited and Thanlyin Petrochemical Company Limited are linked through a joint venture between Thanlyin Refinery Company Limited and state owned Myanma Petrochemical Enterprise, with directors linked to sanctioned aviation fuel suppliers. The project relies on modular refining equipment supplied by <a href="https://www.pccs.com.sg/pccs-myanmar-thanlyin-jet-a1-modular-refinery-project-shipment/">Chinese contractors</a> and planned supplies of condensate from the offshore <a href="https://www.fortifyrights.org/mya-inv-stm-2026-10-20/">Zawtika gas field</a>. Inaugurated on <a href="https://english.dvb.no/regime-re-opens-thanlyin-oil-refinery-to-mitigate-fuel-sanctions-and-boost-jet-fuel-supply/">14 October 2026</a>, the rebuilt facility is designed to process 500,000 metric tons of crude oil and condensate annually with an annual Jet A-1 fuel design capacity of up to <a href="https://www.pccs.com.sg/pccs-myanmar-thanlyin-jet-a1-modular-refinery-project-shipment/">150,000 metric tonnes</a>, potentially supplying aviation fuel to the Myanmar military junta as it continues to carry out unlawful airstrikes against civilians.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Thanlyin Petrochemical Company Limited and Thanlyin Refinery Company Limited (involved in the redevelopment and operation of the No. 1 Refinery, Thanlyin)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>State backed joint venture petrochemical company (Special Company Act entity) and private domestic operating company</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Myanmar (Directorate of Investment and Company Administration). Thanlyin Refinery Company Limited registered in <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">November 2024</a>. Thanlyin Petrochemical Company Limited registered in <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">December 2025</a>. Facility located at No. 1 Refinery, Thanlyin Township, Yangon Region, Myanmar</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Thanlyin Petrochemical Company Limited is a joint venture between Thanlyin Refinery Company Limited and state owned Myanma Petrochemical Enterprise (MPE) under the military junta's Ministry of Electricity and Energy. Board directors include individuals linked to Asia Sun Energy Company Limited and National Energy Prime Aviation Services Company Limited (NEPAS)</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>Thanlyin Petrochemical Company Limited and Thanlyin Refinery Company Limited are involved in the Myanmar military junta's efforts to <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">increase domestic aviation fuel production</a> and reduce its reliance on imported aviation fuel. Following the February 2021 military coup attempt, the military junta pursued the rehabilitation of the dormant <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">No. 1 Refinery</a> amid international sanctions, foreign currency shortages and dependence on imported petroleum products in Thanlyin Township, located directly adjacent to Yangon and Thilawa's storage infrastructure.</p>
+      <p>Thanlyin Refinery Company Limited was incorporated in November 2024 to manage site rehabilitation and commercial operations, while Thanlyin Petrochemical Company Limited was registered in December 2025 as a Special Company Act joint venture between Thanlyin Refinery Company Limited and state owned <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Myanma Petrochemical Enterprise</a>. Through engineering partnerships with Chinese firms, including Singapore registered <a href="https://www.pccs.com.sg/pccs-myanmar-thanlyin-jet-a1-modular-refinery-project-shipment/">Peiyang Chemical Engineering Service Corporation Pte. Ltd.</a>, the refinery redevelopment included modular equipment intended to support domestic aviation fuel production.</p>
+      <p>The Thanlyin complex is intended to produce aviation fuel from domestic crude oil and condensate expected to be supplied from the <a href="https://www.fortifyrights.org/mya-inv-stm-2026-10-20/">Zawtika gas field</a>. Phase I of the refinery was inaugurated on <a href="https://english.dvb.no/regime-re-opens-thanlyin-oil-refinery-to-mitigate-fuel-sanctions-and-boost-jet-fuel-supply/">14 October 2026</a>, with a annual design capacity of up to 150,000 metric tonnes of Jet A-1. Actual production volumes remain unconfirmed. Expansion plans target an annual feedstock processing capacity of <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">three million metric tonnes</a> by 2028.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>October 2026 Refinery Inauguration and Capacity Targets</h3>
+      <p>On <a href="https://english.dvb.no/regime-re-opens-thanlyin-oil-refinery-to-mitigate-fuel-sanctions-and-boost-jet-fuel-supply/">14 October 2026</a>, military junta leader Min Aung Hlaing formally inaugurated the rebuilt No. 1 Refinery in Thanlyin Township, Yangon Region, marking the inauguration of Phase I following the suspension of refinery operations in 2017. Phase 1 is engineered to process <a href="https://www.pccs.com.sg/pccs-myanmar-thanlyin-jet-a1-modular-refinery-project-shipment/">500,000 metric tons</a> of crude oil and natural gas condensate annually, with an annual design capacity of up to 150,000 metric tonnes of Jet A-1 aviation fuel alongside diesel and motor gasoline. Actual aviation fuel production volumes remain unconfirmed. Under a second expansion phase targeted for completion in 2028, the operators plan to scale total refining capacity to <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">3 million metric tons</a> per year.</p>
+
+      <h3>Condensate Supplies from the Zawtika Gas Field</h3>
+      <p>In October 2026, Fortify Rights and 13 other organizations raised concerns over reported plans to supply Thanlyin Refinery with condensate from the <a href="https://www.fortifyrights.org/mya-inv-stm-2026-10-20/">Zawtika gas field</a>, where <a href="https://www.fortifyrights.org/mya-inv-stm-2026-10-20/">SED Energy</a> provides services under contract with PTTEP.</p>
+
+      <h3>Corporate Registrations and Board Overlap with Sanctioned Fuel Networks</h3>
+      <p>Democratic Voice of Burma's examination of corporate records from Myanmar's Directorate of Investment and Company Administration (DICA) indicates that the Thanlyin rebuild was structured through two companies linked to state-owned refinery operations and private aviation fuel suppliers. <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Thanlyin Refinery Company Limited</a> was incorporated in November 2024 to oversee site reconstruction and refinery operations, followed in December 2025 by the registration of <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Thanlyin Petrochemical Company Limited</a> under the Special Company Act as a joint venture between Thanlyin Refinery Company Limited and state owned Myanma Petrochemical Enterprise (MPE). Justice For Myanmar identified directors of Thanlyin Petrochemical Company Limited who also serve as directors of <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Asia Sun Energy Company Limited</a> and National Energy Prime Aviation Services Company Limited.</p>
+
+      <h3>Chinese Modular Refinery Engineering and Equipment Shipments</h3>
+      <p>Reconstruction of the Thanlyin facility depended on specialized engineering, procurement, and construction (EPC) services and modular refining hardware supplied from China. In October 2025, Singapore registered <a href="https://www.pccs.com.sg/pccs-myanmar-thanlyin-jet-a1-modular-refinery-project-shipment/">Peiyang Chemical Engineering Service Corporation Pte. Ltd.</a> (PCCS), a subsidiary of China's Peiyang Chemical Equipment Co., Ltd., announced the shipment of prefabricated <a href="https://www.pccs.com.sg/pccs-myanmar-thanlyin-jet-a1-modular-refinery-project-shipment/">Jet A-1 modular refinery</a> units from China to Myanmar. Other Chinese companies supplied <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">equipment and infrastructure</a> for the refinery's reconstruction.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Myanma Petrochemical Enterprise (MPE):</strong> State owned enterprise under the military junta's Ministry of Electricity and Energy that owns the No. 1 Refinery site and is a joint venture partner of Thanlyin Refinery Company Limited in <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Thanlyin Petrochemical Company Limited</a> under the Special Company Act.</li>
+        <li><strong>Peiyang Chemical Engineering Service Corporation Pte. Ltd. (PCCS) and Peiyang Chemical Equipment:</strong> Engineering companies involved in the supply and shipment of <a href="https://www.pccs.com.sg/pccs-myanmar-thanlyin-jet-a1-modular-refinery-project-shipment/">Jet A-1 modular refinery</a> equipment from China for the Thanlyin rebuild.</li>
+        <li><strong>Asia Sun Group Company Limited / Shoon Group:</strong> Sanctioned conglomerate linked to the military junta. Justice For Myanmar identified <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">a director of Asia Sun Energy Company Limited who also serves on the board of Thanlyin Petrochemical Company Limited</a>.</li>
+        <li><strong>National Energy Prime Aviation Services Co. Ltd. (NEPAS):</strong> Aviation fuel storage and distribution company in which <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Prime Aviation Services Company Limited</a>, part of the Asia Sun network, holds a 49 percent interest. A director of NEPAS also serves as a director of <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Thanlyin Petrochemical Company Limited</a>, establishing corporate links between the Thanlyin refinery companies and Myanmar's existing aviation fuel distribution network.</li>
+        <li><strong>Myanma Oil and Gas Enterprise (MOGE):</strong> State oil and gas enterprise subject to an EU asset freeze and a US financial services prohibition managing state production sharing interests and domestic hydrocarbon allocations, including condensate reportedly intended for refining at <a href="https://www.fortifyrights.org/mya-inv-stm-2026-10-20/">Thanlyin</a>.</li>
+        <li><strong>PTT Exploration and Production Public Company Limited (PTTEP) and SED Energy:</strong> Thai operator of the Zawtika gas field and Cyprus registered oil and gas services company whose operations are linked to reported plans to supply <a href="https://www.fortifyrights.org/mya-inv-stm-2026-10-20/">condensate</a> to Thanlyin Refinery.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Thanlyin Petrochemical Company Limited</strong>
+              <span class="sd">Special Company Act joint venture vehicle with state owned Myanma Petrochemical Enterprise operating the Thanlyin complex.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Thanlyin Refinery Company Limited</strong>
+              <span class="sd">Domestic corporate vehicle registered in November 2024 to manage reconstruction and commercial operations at the No. 1 Refinery.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Petrochemical Enterprise (MPE)</strong>
+              <span class="sd">State owned enterprise under the military junta's Ministry of Electricity and Energy holding ownership and joint venture interests in the Thanlyin refinery.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Peiyang Chemical Engineering Service Corporation Pte. Ltd. (PCCS)</strong>
+              <span class="sd">Singapore registered Chinese engineering subsidiary that supplied modular Jet A-1 refining units for the Thanlyin rebuild.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong><a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=41316">Asia Sun Group Company Limited</a></strong>
+              <span class="sd">Fuel conglomerate linked to the military junta and <a href="https://www.opensanctions.org/entities/NK-LgHr9ompDkRwq9G4zKzGuY/">designated across all five jurisdictions</a>. A director of Asia Sun Energy also serves as a director of Thanlyin Petrochemical Company Limited.</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>National Energy Prime Aviation Services (NEPAS)</strong>
+              <span class="sd">Aviation fuel company owned by Myanma Petrochemical Enterprise (51 percent) and Prime Aviation Services Company Limited (49 percent). A NEPAS director also serves on the board of Thanlyin Petrochemical Company Limited.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>The table records direct sanctions designations. Restrictions may also apply to other companies under applicable ownership and control provisions.</p>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> Neither Thanlyin Petrochemical Company Limited nor Thanlyin Refinery Company Limited has been designated by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026.</p>
+        <p>The gap is compounded by the continued absence of sanctions against state owned <a href="https://burmacampaign.org.uk/rohingya-debate-in-uk-parliament-mps-demand-action/">Myanma Petrochemical Enterprise</a> and domestic aviation fuel distributor <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">NEPAS</a> across all five jurisdictions, as well as the lack of designations against Chinese engineering contractor Peiyang Chemical Engineering Service Corporation Pte. Ltd.. Furthermore, <a href="https://www.fortifyrights.org/mya-inv-stm-2026-10-20/">Fortify Rights and other organizations</a> identified a gap in EU sanctions that allows European companies to continue working in Myanmar's gas sector when they are not directly contracted by MOGE.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>25 November 2026:</strong> During a Westminster Hall debate in the UK House of Commons on the rights of the Rohingya people, UK Member of Parliament Rushanara Ali explicitly urged the UK government to impose targeted sanctions on <a href="https://hansard.parliament.uk/commons/2026-11-25/debates/CA30EF71-0AF4-4A1B-A5E9-302148EC58A7/RightsOfRohingyaPeople">Thanlyin Refinery Company</a> and state owned Myanma Petrochemical Enterprise alongside proposed restrictions on the supply of aviation fuel to Myanmar.</li>
+        <li><strong>20 October 2026:</strong> Fortify Rights and 13 other organizations called on the European Union to close a <a href="https://www.fortifyrights.org/mya-inv-stm-2026-10-20/">sanctions loophole</a> allowing European companies to work in Myanmar's gas sector, citing reports that Zawtika would supply condensate to Thanlyin Refinery.</li>
+        <li><strong>1 August 2026:</strong> Justice For Myanmar condemned Chinese corporate involvement in the Thanlyin refinery project and called for <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">comprehensive aviation fuel sanctions</a>, including targeted sanctions on Myanma Petrochemical Enterprise.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Impose Targeted Sanctions on the Thanlyin Refinery Companies and MPE:</strong> The United States, United Kingdom, European Union, Canada, and Australia should immediately impose targeted financial and trade sanctions on Thanlyin Petrochemical Company Limited, Thanlyin Refinery Company Limited, and state owned Myanma Petrochemical Enterprise to block international financing, insurance, and technical support for domestic jet fuel production.</li>
+        <li><strong>Sanction Foreign Refining Contractors and Equipment Suppliers:</strong> Sanctioning jurisdictions should investigate <a href="https://www.pccs.com.sg/pccs-myanmar-thanlyin-jet-a1-modular-refinery-project-shipment/">Peiyang Chemical Engineering Service Corporation Pte. Ltd.</a> and other industrial suppliers involved in the Thanlyin refinery project and impose targeted sanctions where their conduct meets applicable designation criteria.</li>
+        <li><strong>Restrict Offshore Gas Field Services Linked to Military Aviation Fuel Production:</strong> The European Union and allied governments should prohibit European and international oilfield service companies, including SED Energy, from operating on or servicing offshore Myanmar gas projects such as Zawtika whose condensate is reportedly intended for domestic aviation fuel production.</li>
+        <li><strong>Investigate Ownership and Control of the Thanlyin Refinery Companies:</strong> Sanctions enforcement authorities in the United States, United Kingdom, European Union, Canada, and Australia should investigate corporate ties and board overlap linking the Thanlyin refinery entities to designated fuel network Asia Sun Group and domestic distributor NEPAS, ensuring beneficial ownership and control restrictions are rigorously applied.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>25 November 2026</td>
+            <td>UK Member of Parliament Rushanara Ali calls on the British government during a Westminster Hall debate to sanction <a href="https://hansard.parliament.uk/commons/2026-11-25/debates/CA30EF71-0AF4-4A1B-A5E9-302148EC58A7/RightsOfRohingyaPeople">Thanlyin Refinery Company</a> and state owned Myanma Petrochemical Enterprise alongside banning UK links to Myanmar aviation fuel supply chains.</td>
+          </tr>
+          <tr>
+            <td>20 October 2026</td>
+            <td>Fortify Rights and 13 other organizations call on the European Union to close a <a href="https://www.fortifyrights.org/mya-inv-stm-2026-10-20/">sanctions loophole</a> allowing European companies to work in Myanmar's gas sector, citing reports that Zawtika would supply condensate to Thanlyin Refinery.</td>
+          </tr>
+          <tr>
+            <td>14 October 2026</td>
+            <td>Military junta leader Min Aung Hlaing inaugurates Phase 1 of the rebuilt <a href="https://english.dvb.no/regime-re-opens-thanlyin-oil-refinery-to-mitigate-fuel-sanctions-and-boost-jet-fuel-supply/">No. 1 Refinery</a> in Thanlyin Township, with a projected annual feedstock processing capacity of 500,000 metric tonnes and an annual Jet A-1 design capacity of up to 150,000 metric tonnes. Actual aviation fuel production volumes remain unconfirmed.</td>
+          </tr>
+          <tr>
+            <td>1 August 2026</td>
+            <td>Investigative reporting reveals DICA corporate filings for Thanlyin Refinery Company Limited and Thanlyin Petrochemical Company Limited, documenting <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">overlapping directors</a> between Thanlyin Petrochemical Company Limited, Asia Sun Energy Company Limited, and NEPAS.</td>
+          </tr>
+          <tr>
+            <td>December 2025</td>
+            <td><a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Thanlyin Petrochemical Company Limited</a> is registered under the Special Company Act as a joint venture between state owned Myanma Petrochemical Enterprise and Thanlyin Refinery Company Limited to operate the Thanlyin refining complex.</td>
+          </tr>
+          <tr>
+            <td>October 2025</td>
+            <td>Singapore registered <a href="https://www.pccs.com.sg/pccs-myanmar-thanlyin-jet-a1-modular-refinery-project-shipment/">Peiyang Chemical Engineering Service Corporation Pte. Ltd.</a> announces the shipment of modular refinery equipment from China to Myanmar for the Thanlyin refinery project.</td>
+          </tr>
+          <tr>
+            <td>November 2024</td>
+            <td><a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/">Thanlyin Refinery Company Limited</a> is incorporated with Myanmar's Directorate of Investment and Company Administration to manage reconstruction and commercial operations at the No. 1 Refinery.</td>
+          </tr>
+          <tr>
+            <td>2017</td>
+            <td>Operations at the <a href="https://english.dvb.no/regime-re-opens-thanlyin-oil-refinery-to-mitigate-fuel-sanctions-and-boost-jet-fuel-supply/">No. 1 Refinery</a> in Thanlyin are suspended due to inadequate crude oil supplies, aging infrastructure, and concerns over product quality.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Burma Campaign UK, <a href="https://burmacampaign.org.uk/rohingya-debate-in-uk-parliament-mps-demand-action/"><em>Rohingya Debate in UK Parliament MPs Demand Action</em></a>, 26 November 2026.</li>
+        <li>UK Parliament Hansard, <a href="https://hansard.parliament.uk/commons/2026-11-25/debates/CA30EF71-0AF4-4A1B-A5E9-302148EC58A7/RightsOfRohingyaPeople"><em>Rights of Rohingya People (Volume 794)</em></a>, 25 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>Fortify Rights, <a href="https://www.fortifyrights.org/mya-inv-stm-2026-10-20/"><em>EU Must Close Sanctions Loophole: European Company Working on Gas Field Supplying Jet Fuel to Burmese Military</em></a>, 20 October 2026.</li>
+        <li>Democratic Voice of Burma, <a href="https://english.dvb.no/regime-re-opens-thanlyin-oil-refinery-to-mitigate-fuel-sanctions-and-boost-jet-fuel-supply/"><em>Regime re-opens Thanlyin oil refinery to mitigate fuel sanctions and boost jet-fuel supply</em></a>, 15 October 2026.</li>
+        <li>Democratic Voice of Burma, <a href="https://english.dvb.no/chinese-firms-are-helping-myanmars-military-build-a-jet-fuel-refinery-investigation-finds/"><em>Chinese firms are helping Myanmar's military build a jet-fuel refinery, investigation finds</em></a>, 1 August 2026.</li>
+        <li>Peiyang Chemical Engineering Service Corporation Pte. Ltd., <a href="https://www.pccs.com.sg/pccs-myanmar-thanlyin-jet-a1-modular-refinery-project-shipment/"><em>PCCS Myanmar Thanlyin JET-A1 Modular Refinery Project Shipment</em></a>, 24 October 2025.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar"><em>The Singapore-listed company fuelling war crimes in Myanmar</em></a>, 29 January 2025.</li>
+        <li>US Department of the Treasury, Office of Foreign Assets Control, <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=41316"><em>Asia Sun Group, SDN Entity Record</em></a>, accessed 5 December 2026.</li>
+        <li>Foreign, Commonwealth and Development Office, <a href="https://search-uk-sanctions-list.service.gov.uk/designations/MYA0083/Entity"><em>Asia Sun Group Company Limited, UK Sanctions List, MYA0083</em></a>, accessed 5 December 2026.</li>
+        <li>Council of the European Union, <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32023R0378"><em>Council Implementing Regulation (EU) 2023/378</em></a>, 20 February 2023.</li>
+        <li>Government of Canada, <a href="https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-285/section-sched737747.html"><em>Special Economic Measures (Myanmar) Regulations</em></a>, Schedule, Part 1, item 63.</li>
+        <li>Australian Government, <a href="https://www.foreignminister.gov.au/minister/penny-wong/media-release/further-sanctions-myanmar-military-regime"><em>Further sanctions on the Myanmar military regime</em></a>, 1 February 2024.</li>
+        <li>OpenSanctions, <a href="https://www.opensanctions.org/entities/NK-LgHr9ompDkRwq9G4zKzGuY/"><em>Asia Sun Group</em></a>, accessed 5 December 2026.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>

@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 1.2: National Energy Prime Aviation Services Co. Ltd. (NEPAS)</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">National Energy Prime Aviation Services Co. Ltd. (NEPAS)</h1>
+    <div class="entity-aka">Formerly National Energy Puma Aviation Services Co. Ltd.</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>National Energy Prime Aviation Services Co. Ltd. (NEPAS) is the junta controlled joint venture between Myanma Petrochemical Enterprise (MPE) and Prime Aviation Services Company Limited that holds Myanmar's primary <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">aviation fuel licence</a>. It has served as the direct or undisclosed purchaser for imported Jet A 1 since the February 2021 coup, buying directly from Thai supplier CB Energy and routing purchases through proxy companies including Intraco, Dynamic Wave, and PP Petroleum to obscure its role. In 2023, NEPAS and Intraco accounted for approximately <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">USD 65 million</a> of the USD 80 million in aviation fuel payments traced by the UN Special Rapporteur. Justice For Myanmar documented six aviation fuel transactions valued at approximately <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">USD 109.5 million</a>. Corporate and government records identified NEPAS as the buyer in three transactions involving Dynamic Wave valued at USD 68.49 million. Justice For Myanmar assessed that NEPAS was also the buyer in three additional transactions involving PP Petroleum valued at USD 41.06 million. The transactions took place between December 2024 and November 2025 and involved aviation fuel fraudulently misclassified as high speed diesel. Between January and August 2022, more than <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">17 million litres</a> offloaded at the Thilawa terminal were delivered directly to ten Myanmar Air Force bases. Despite its central role in sustaining military airstrikes against civilians, NEPAS remains unsanctioned by the United States, United Kingdom, European Union, Canada, or Australia.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>National Energy Prime Aviation Services Co. Ltd. (NEPAS)</td>
+          </tr>
+          <tr>
+            <th>Former name:</th>
+            <td>National Energy Puma Aviation Services Co. Ltd. (renamed following Puma Energy's exit in December 2022)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>State and private joint venture company registered in Myanmar</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Myanmar (operating under Myanmar Investment Commission Permit No. 1017/2016, effective June 2016)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Myanma Petrochemical Enterprise (MPE, 51 percent, state owned enterprise under junta control) and Prime Aviation Services Company Limited (49 percent, Myanmar registered entity solely directed by Khin Phyu Win, also known as Kyauk Kyar Shwe, part of the Asia Sun / Myan Oil / Shoon network), with Swin Tine Fu, Nu Nu, and Thaung Nyunt serving as private directors alongside MPE appointed directors</td>
+          </tr>
+          <tr>
+            <th>Function:</th>
+            <td>Licensed importer, storer, and distributor of aviation fuel in Myanmar, acting as formal or concealed purchasing entity for imported Jet A 1 shipments and operating storage and refuelling facilities at 11 airports (Yangon, Mandalay, Heho, Nay Pyi Taw, Tachileik, Myitkyina, Sittwe, Myeik, Dawei, Kawthaung, and Kyauk Pyu)</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>NEPAS holds the licence to import, store, distribute, and sell aviation fuel in Myanmar and manages storage and refuelling operations across <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">eleven airports</a>. The joint venture is owned 51 percent by junta controlled <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Myanma Petrochemical Enterprise</a> (MPE) and 49 percent by Myanmar registered Prime Aviation Services Company Limited, an Asia Sun group entity solely directed by US, UK, and Canada sanctioned businessperson Khin Phyu Win, also known as Kyauk Kyar Shwe. Before the February 2021 coup, the company operated as National Energy Puma Aviation Services Co. Ltd., a joint venture involving MPE, Singapore registered Puma Energy (through PEIA Pte. Ltd.), and Asia Sun affiliates. Following Puma Energy's <a href="https://pumaenergy.com/update-puma-energy-fully-exits-myanmar/">full exit</a> in December 2022, its minority interest transferred to the Asia Sun / Shoon network, which replaced Singapore registered PEIA Pte. Ltd. with Prime Aviation Services Company Limited, appointed private directors Swin Tine Fu, Nu Nu, and Thaung Nyunt alongside MPE directors, and renamed the joint venture to remove the Puma reference while keeping its operational structure intact.</p>
+      <p>NEPAS is Myanmar's primary licensed importer of Jet A 1, either by purchasing directly in its own name or by using front companies to disguise its involvement from foreign banks, insurers, and regulators. In 2023, NEPAS purchased over <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">USD 40 million</a> of aviation fuel directly from Thailand based CB Energy, routing all payments through United Amara Bank to Krung Thai Bank. On 20 September 2023, NEPAS established <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">Intraco</a> (registration number 138705277, subsequently renamed International Green Agrotrade Company Limited) as a purchasing proxy, which bought approximately USD 25 million in aviation fuel from Tawan Oil Trading through United Amara Bank to Kasikorn Bank.</p>
+      <p>Following increased international scrutiny and sanctions, including a January 2024 six agency US government <a href="https://ustr.gov/about-us/policy-offices/press-office/press-releases/2024/january/supplemental-burma-business-advisory">business advisory</a> warning that NEPAS and MPE commingle civilian and military aviation fuel supplies, NEPAS expanded its use of proxy buyers and customs fraud. Justice For Myanmar documented six aviation fuel transactions valued at approximately <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">USD 109.5 million</a>. Corporate and government records identified NEPAS as the buyer in three transactions involving Dynamic Wave valued at USD 68.49 million. Justice For Myanmar assessed that NEPAS was also the buyer in three additional transactions involving PP Petroleum valued at USD 41.06 million. Between December 2024 and November 2025, the six shipments exceeded 843,000 barrels of aviation fuel and were fraudulently declared as high speed diesel. Confidential letters from the junta's Foreign Exchange Supervisory Committee (FESC) dated February 2025 and 26 November 2025 confirm that senior regime officials explicitly authorized Dynamic Wave to import fuel on behalf of NEPAS under false diesel classifications to evade international oversight.</p>
+      <p>Fuel imported under NEPAS's authority directly supplies Myanmar Air Force combat operations. Between January and August 2022, more than <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">54.8 million litres</a> of aviation fuel passed through the Thilawa terminal co controlled by MPE and the Asia Sun network, with over 17 million litres delivered straight to ten Myanmar Air Force bases, including four bases linked to unlawful airstrikes amounting to war crimes. Former Myanmar Air Force defectors confirmed that fuel held at NEPAS's Mandalay airport storage facility was routinely transferred by military truck to bases including Nansang. Claims that NEPAS's operations are segregated for civilian aviation do not withstand scrutiny. Satellite imagery of Nay Pyi Taw airport showed sustained vehicle activity exclusively at the storage depot adjacent to the military air base during a period when only <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">five civilian flights</a> operated in August 2022, and the junta exercises unrestricted authority to divert NEPAS stocks to military use.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>Trade fraud and disguised Iranian jet fuel shipments, 2024 to 2025</h3>
+      <p>Justice For Myanmar documented six aviation fuel transactions valued at approximately <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">USD 109.5 million</a>. Corporate and government records identified NEPAS as the buyer in three transactions involving Dynamic Wave valued at USD 68.49 million. Justice For Myanmar assessed that NEPAS was also the buyer in three additional transactions involving PP Petroleum valued at USD 41.06 million. The six cargoes totaled more than 843,000 barrels between December 2024 and November 2025. To evade international sanctions screening, shipping checks, and financial compliance controls, the shipments were falsely declared in import licences and commercial contracts as high speed diesel with purported origins in South Africa and Singapore. The purchases involved two Myanmar front companies, Dynamic Wave (registered in July 2024 under sole director Ye Yint Aung) and PP Petroleum, which contracted with Thailand registered Tawan Oil Trading and United Arab Emirates registered NEC Trading.</p>
+      <p>Three of those mislabelled imports, totaling <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">527,624 barrels</a> worth USD 68.49 million, were contracted between Dynamic Wave on behalf of NEPAS and Tawan Oil Trading, while PP Petroleum corresponded with junta authorities in December 2024 and January 2025 regarding three additional cargoes from NEC Trading worth USD 41.06 million. Leaked FESC authorizations dated February 2025 and 26 November 2025, followed by a 30 November 2025 commerce regulator directive, confirm that senior regime officials explicitly approved import permits for Dynamic Wave on behalf of NEPAS under the false diesel description and cleared foreign currency payments. Trade contracts and maritime tracking show that a May 2025 contract for 202,000 barrels valued at USD 26 million and a December 2025 delivery of roughly 113,000 barrels valued at USD 15.8 million were falsely documented as South African diesel, even though UN Comtrade and Vortexa data recorded <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">zero diesel exports</a> from South Africa to Myanmar in 2025. Satellite imagery traced the fuel to <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">Bandar Abbas</a> in Iran aboard US sanctioned shadow fleet tankers Noble and Reef, later renamed Maris. Contracts for the Dynamic Wave and NEPAS shipments directed payment to Tawan Oil Trading's account at <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">Siam Commercial Bank</a> in Thailand, even though Tawan Oil Trading had entered corporate liquidation proceedings in Thailand from August 2024 through August 2026.</p>
+
+      <h3>Direct and proxy procurement through Thai suppliers, 2023</h3>
+      <p>Confidential trade records reviewed by the UN Special Rapporteur establish that NEPAS was the primary buyer in Myanmar's 2023 aviation fuel import network. In calendar year 2023, NEPAS purchased approximately <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">USD 40 million</a> of Jet A 1 directly from Thailand based CB Energy, processing all payments through United Amara Bank to CB Energy's account at Krung Thai Bank. On 20 September 2023, NEPAS established <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">Intraco</a> (registration number 138705277, subsequently renamed International Green Agrotrade Company Limited) as a corporate proxy. Intraco purchased a further approximately USD 25 million in aviation fuel from Tawan Oil Trading through United Amara Bank to Kasikorn Bank, bringing combined NEPAS and Intraco purchases to roughly USD 65 million of the USD 80 million in documented 2023 imports.</p>
+
+      <h3>Corporate restructuring following Puma Energy's exit, December 2022</h3>
+      <p>At the time of the February 2021 military coup, the entity operated as National Energy Puma Aviation Services Co. Ltd., a joint venture between MPE and Singapore registered Puma Energy alongside Asia Sun Group affiliates. Puma Energy confirmed that MPE conducted a post coup tender for military aviation fuel supply in which Puma did not participate, demonstrating that military supply operations functioned inside the joint venture structure prior to Puma's departure. Following Puma Energy's <a href="https://pumaenergy.com/update-puma-energy-fully-exits-myanmar/">full divestment</a> in December 2022, its minority stake transferred to the Asia Sun / Shoon network, Singapore registered PEIA Pte. Ltd. was replaced as shareholder by Myanmar registered Prime Aviation Services Company Limited, and the entity was renamed National Energy Prime Aviation Services Co. Ltd. while preserving MPE's 51 percent stake and operational monopoly.</p>
+
+      <h3>Airport delivery records and military end use, 2021 to 2022</h3>
+      <p>Delivery logs covering more than 1,500 tanker truck trips between October 2021 and August 2022 establish extensive overlap between NEPAS airport distribution and Myanmar Air Force supply lines. Between January and August 2022, NEPAS storage facility records logged 823 deliveries to Yangon Airport, 256 deliveries to Mandalay Airport, 22 deliveries to Heho Airport, and 28 deliveries to Nay Pyi Taw Airport. Over the overlapping period from December 2021 to July 2022, military air base records logged an additional <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">100 deliveries</a> to Nay Pyi Taw and 15 deliveries to Mandalay. Roughly 50 percent of the tanker trucks used for NEPAS airport deliveries also transported fuel to military air bases, and approximately 15 percent of all tracked trucks serviced both civilian airports and military bases within the same period.</p>
+      <p>Satellite imagery of Nay Pyi Taw airport from December 2021 to April 2022 confirmed that only one fuel storage facility was active, located directly adjacent to the military air base, with zero vehicle activity observed at the purported civilian NEPAS depot. In August 2022, only <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">five flights</a> (four domestic and one international) arrived at or departed from Nay Pyi Taw, confirming that fuel delivered there under NEPAS's licence was overwhelmingly destined for military aircraft.</p>
+
+      <h3>Defector testimony and Mandalay storage infrastructure</h3>
+      <p>Two former Myanmar Air Force defectors confirmed that aviation fuel stored at NEPAS's Mandalay International Airport facility was regularly transferred onward to military air bases. A former pilot stationed at Nansang air base who defected in February 2022 stated that military trucks collected fuel from Mandalay airport, transported it to the Meikhtila Ground Force compound, and delivered it onward to Nansang air base. A flight sergeant formerly based at Nansang similarly confirmed post coup aviation fuel transfers from Tada U in Mandalay to Nansang air base. According to UN Logistics Cluster data, NEPAS's Mandalay facility comprises <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">four tanks</a> of 600,000 litres each, a subterranean pipeline network serving six contact gates and twelve fuelling points, one 7,000 gallon bowser, and three 4,000 gallon bowsers, supporting an estimated daily demand of 77,000 litres of Jet A 1.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Myanma Petrochemical Enterprise (MPE):</strong> The junta controlled state owned enterprise holding 51 percent of NEPAS and providing the state licensing and regulatory authority for aviation fuel importation in Myanmar. MPE remains unsanctioned across all five jurisdictions.</li>
+        <li><strong>Prime Aviation Services Company Limited and Khin Phyu Win:</strong> Prime Aviation Services Company Limited is the Myanmar registered company established in October 2022 that holds NEPAS's 49 percent private sector stake, replacing Singapore registered PEIA Pte. Ltd. Its sole director is Khin Phyu Win, also known as Kyauk Kyar Shwe, who is sanctioned by the US, UK, and Canada and controls the Asia Sun / Myan Oil / Shoon network.</li>
+        <li><strong><a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=44660">Shoon Energy Pte. Ltd.</a> and PEIA Pte. Ltd. (Singapore):</strong> Singapore registered holding entities within Khin Phyu Win's network that previously held the private sector stake in NEPAS (PEIA Pte. Ltd.) and the Thilawa terminal (via P.E.I. Energy Pte. Ltd.) following Puma Energy's exit. Both entities are sanctioned by the US, and Shoon Energy is also directly sanctioned by the <a href="https://search-uk-sanctions-list.service.gov.uk/designations/MYA0066/Entity">UK</a>. Canadian restrictions may apply through ownership and control.</li>
+        <li><strong>Myan Oil Terminal Company Limited (Thilawa Port):</strong> The primary aviation fuel import terminal at Thilawa in Yangon, formerly named Puma Energy Asia Sun Company Limited (PEAS), owned by P.E.I. Energy Pte. Ltd. and co operated with MPE. All documented Jet A 1 shipments imported under NEPAS's licence or proxy arrangements offload at this terminal.</li>
+        <li><strong>Dynamic Wave Company Limited and PP Petroleum (Myanmar):</strong> Justice For Myanmar documented six aviation fuel transactions valued at approximately <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">USD 109.5 million</a>. Corporate and government records identified NEPAS as the buyer in three transactions involving Dynamic Wave valued at USD 68.49 million. Justice For Myanmar assessed that NEPAS was also the buyer in three additional transactions involving PP Petroleum valued at USD 41.06 million. The two Myanmar registered companies were front importers in these transactions between December 2024 and November 2025 under fraudulent high speed diesel declarations. Dynamic Wave was registered in July 2024 under sole director Ye Yint Aung, while PP Petroleum belongs to the Asia Sun group. Both entities are unsanctioned across all five jurisdictions.</li>
+        <li><strong>Intraco / International Green Agrotrade Company Limited (Myanmar):</strong> A Myanmar registered corporate proxy established on 20 September 2023 on behalf of NEPAS (registration number 138705277) that purchased approximately USD 25 million in aviation fuel from Tawan Oil Trading in 2023 before being renamed International Green Agrotrade Company Limited.</li>
+        <li><strong>Tawan Oil Trading Co., Ltd. (Thailand) and NEC Trading (UAE):</strong> Foreign trading companies controlled by the Asia Sun network that sold aviation fuel to NEPAS and its proxies Intraco, Dynamic Wave, and PP Petroleum between 2023 and 2025, including mislabelled Iranian jet fuel cargoes from Bandar Abbas, despite Tawan Oil Trading undergoing liquidation in Thailand from August 2024 to August 2026. Neither entity is sanctioned.</li>
+        <li><strong>CB Energy (Thailand):</strong> The Thailand registered trading company from which NEPAS directly purchased approximately USD 40 million of aviation fuel in 2023, paid via United Amara Bank to Krung Thai Bank. CB Energy remains unsanctioned.</li>
+        <li><strong>Foreign Exchange Supervisory Committee (FESC) and Nyo Saw:</strong> The junta's powerful foreign currency control body, chaired since May 2024 by regime vice president Nyo Saw, which explicitly authorized Dynamic Wave in February 2025 and November 2025 to import fuel on behalf of NEPAS under false diesel descriptions and approved foreign exchange transfers.</li>
+        <li><strong>United Amara Bank (UAB) and Siam Commercial Bank (SCB):</strong> Financial institutions used to settle NEPAS aviation fuel purchases, with UAB processing NEPAS and Intraco payments in 2023 to Krung Thai Bank and Kasikorn Bank, and Siam Commercial Bank designated to receive payments from Dynamic Wave on behalf of NEPAS for Tawan Oil Trading in 2025.</li>
+        <li><strong>Shadow Fleet Tankers Noble and Maris (formerly Reef):</strong> US sanctioned oil tankers that transported Iranian jet fuel from Bandar Abbas to Thilawa in 2025 under mislabelled diesel contracts executed by Dynamic Wave on behalf of NEPAS.</li>
+        <li><strong>Puma Energy (Exited):</strong> The Geneva based multinational that held a 34 percent beneficial stake in NEPAS prior to its full divestment in December 2022, after which its stake passed to the Asia Sun / Shoon network.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>National Energy Prime Aviation Services Co. Ltd. (NEPAS)</strong>
+              <span class="sd">Joint venture holding Myanmar's aviation fuel import licence</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Prime Aviation Services Company Limited</strong>
+              <span class="sd">49 percent private shareholder in NEPAS directed by Khin Phyu Win</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Petrochemical Enterprise (MPE)</strong>
+              <span class="sd">51 percent junta controlled state partner in NEPAS</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong><a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=44660">Shoon Energy Pte. Ltd.</a> (Singapore)</strong>
+              <span class="sd">Asia Sun network holding company formerly holding NEPAS private stake</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check"><a href="https://search-uk-sanctions-list.service.gov.uk/designations/MYA0066/Entity" style="color: inherit; text-decoration: none">&#10003;</a></span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>PEIA Pte. Ltd. (Singapore)</strong>
+              <span class="sd">Singapore holding company owned by Khin Phyu Win</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Intraco / International Green Agrotrade Co. Ltd.</strong>
+              <span class="sd">NEPAS purchasing proxy established in September 2023</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Dynamic Wave Company Limited and PP Petroleum</strong>
+              <span class="sd">Myanmar front companies used by NEPAS for mislabelled diesel imports</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Khin Phyu Win (Kyauk Kyar Shwe)</strong>
+              <span class="sd">Sole director of Prime Aviation Services and beneficial owner of PEIA</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Zaw Min Tun</strong>
+              <span class="sd">Formal transferee of 11 Asia Sun network companies in April 2023</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> NEPAS holds the legal licence to import aviation fuel into Myanmar and serves as the direct or concealed buyer for nearly every tracked Jet A 1 shipment. Although Khin Phyu Win is <a href="https://home.treasury.gov/news/press-releases/jy1701">sanctioned</a> by the US, UK, and Canada and directs NEPAS's 49 percent shareholder Prime Aviation Services Company Limited, neither NEPAS, Prime Aviation Services Company Limited, nor majority shareholder Myanma Petrochemical Enterprise (MPE) is directly designated in any of the five jurisdictions. Because Prime Aviation Services holds 49 percent of NEPAS while unsanctioned MPE holds 51 percent, NEPAS falls just below the 50 percent ownership threshold that automatically triggers US blocking restrictions under OFAC rules, leaving the joint venture outside automatic US blocking restrictions arising solely from that shareholding.</p>
+        <p><strong>Sanctions Restrictions and Use of Proxy Companies:</strong> Under Canadian sanctions law, Shoon Energy Pte. Ltd. and Prime Aviation Services Company Limited are subject to ownership and control restrictions stemming from Canada's designation of Asia Sun Group and Khin Phyu Win, and <a href="https://laws-lois.justice.gc.ca/eng/regulations/sor-2007-285/fulltext.html">Canada's October 2023 aviation fuel ban</a> prohibits supplying or insuring aviation fuel for Myanmar regardless of entity listing. However, neither the EU nor Australia has directly designated NEPAS, Prime Aviation Services Company Limited, or MPE. Meanwhile, NEPAS continues to exploit the absence of direct designations by routing purchases through unsanctioned proxy companies including Intraco, Dynamic Wave, and PP Petroleum under falsified customs classifications.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>24 November 2026:</strong> Following the International Court of Justice ruling finding Myanmar guilty of genocide, the UK government commits to introducing new legislation targeting fuel supplies to Myanmar, and <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/">The Sentry</a> urges the UK, US, EU, Canada, and Australia to designate NEPAS and MPE and enact a comprehensive aviation fuel ban.</li>
+        <li><strong>30 October 2026:</strong> <a href="https://thesentry.org/news/the-sentry-calls-for-coordinated-sanctions-and-enforcement-following-a-justice-for-myanmar-investigation-and-reuters-reporting-on-the-juntas-aviation-fuel-network-and-its-ties-to-iran/">The Sentry</a> calls for coordinated sanctions and maritime enforcement against NEPAS, MPE, FESC, Nyo Saw, Dynamic Wave, PP Petroleum, Tawan Oil Trading, and NEC Trading following exposures of Iranian jet fuel trade fraud.</li>
+        <li><strong>26 October 2026:</strong> Justice For Myanmar documented six aviation fuel transactions valued at approximately <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">USD 109.5 million</a>. Corporate and government records identified NEPAS as the buyer in three transactions involving Dynamic Wave valued at USD 68.49 million. Justice For Myanmar assessed that NEPAS was also the buyer in three additional transactions involving PP Petroleum valued at USD 41.06 million. Justice For Myanmar and Reuters exposed the use of trade fraud to disguise aviation fuel as diesel. Calls for immediate sanctions target NEPAS, MPE, FESC, Nyo Saw, and all linked proxies and traders.</li>
+        <li><strong>26 June 2024:</strong> The <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">UN Special Rapporteur</a> documents NEPAS as the direct buyer of approximately USD 40 million in aviation fuel in 2023 and parent of proxy Intraco, noting that no government has sanctioned NEPAS and calling for sanctions on Myanmar based buyers.</li>
+        <li><strong>26 January 2024:</strong> Six US government agencies issue a <a href="https://ustr.gov/about-us/policy-offices/press-office/press-releases/2024/january/supplemental-burma-business-advisory">supplemental business advisory</a> explicitly identifying NEPAS and MPE as holding Myanmar's aviation fuel monopoly and warning that jet fuel supplied to Myanmar is commingled for military use.</li>
+        <li><strong>23 August 2023:</strong> OFAC issues its <a href="https://home.treasury.gov/news/press-releases/jy1701">jet fuel determination</a> under Executive Order 14014 and designates Shoon Energy Pte. Ltd., PEIA Pte. Ltd., Khin Phyu Win, and Zaw Min Tun, while <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-us-action-to-block-the-myanmar-juntas-access-to-jet-fuel">Justice For Myanmar</a> reiterates demands to sanction NEPAS directly.</li>
+        <li><strong>28 March 2023:</strong> <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-and-us-sanctions-on-the-myanmar-juntas-jet-fuel-supply-chain">Justice For Myanmar</a> confirms that Puma Energy's stake in NEPAS passed to the Asia Sun / Shoon network and calls explicitly for NEPAS to be sanctioned.</li>
+        <li><strong>3 November 2022:</strong> Amnesty International's <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">Deadly Cargo</a> investigation exposes NEPAS's role in delivering aviation fuel to Myanmar Air Force bases, and <a href="https://www.justiceformyanmar.org/press-releases/jfm-calls-for-a-ban-on-jet-fuel-exports-to-myanmar-and-sanctions-on-myanmar-jet-fuel-companies">Justice For Myanmar</a> calls on governments to designate NEPAS and MPE.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Designate NEPAS, MPE, and Prime Aviation Services simultaneously across all five jurisdictions:</strong> The United States, United Kingdom, European Union, Canada, and Australia should impose coordinated blocking sanctions on NEPAS, its 51 percent state parent <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">Myanma Petrochemical Enterprise</a>, and its 49 percent private shareholder Prime Aviation Services Company Limited. Direct sanctions on NEPAS would address the limitations of existing ownership-based sanctions.</li>
+        <li><strong>Sanction NEPAS's purchasing proxies and foreign suppliers:</strong> Governments should concurrently designate Myanmar front companies Intraco (International Green Agrotrade Company Limited), Dynamic Wave, and PP Petroleum, together with foreign sellers Tawan Oil Trading and NEC Trading, which <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">enabled USD 109.5 million</a> in disguised aviation fuel imports between December 2024 and November 2025.</li>
+        <li><strong>Target junta authorization bodies and facilitating banks:</strong> Sanctions authorities should designate the <a href="https://thesentry.org/news/the-sentry-calls-for-coordinated-sanctions-and-enforcement-following-a-justice-for-myanmar-investigation-and-reuters-reporting-on-the-juntas-aviation-fuel-network-and-its-ties-to-iran/">Foreign Exchange Supervisory Committee</a> and its chair Nyo Saw for authorizing fraudulent fuel import permits, and enforce correspondent banking restrictions against United Amara Bank and Siam Commercial Bank for processing NEPAS related fuel payments.</li>
+        <li><strong>Enforce maritime and customs controls against mislabelled cargoes:</strong> Maritime regulators, flag states, insurers, and port authorities should block shadow fleet tankers including <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">Noble and Maris</a> and require independent laboratory verification for diesel shipments bound for Thilawa to stop Iranian Jet A 1 from entering Myanmar under false customs codes.</li>
+        <li><strong>Support investigations into NEPAS's role in war crimes:</strong> Advocates and prosecutors should use <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">defector testimony</a> from Mandalay and satellite imagery from Nay Pyi Taw into sanctions submissions and universal jurisdiction investigations to demonstrate direct military diversion of NEPAS fuel stocks.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>24 November 2026</td>
+            <td>Following the International Court of Justice ruling finding Myanmar guilty of genocide, the UK government commits to new fuel supply legislation and <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/">The Sentry</a> urges the UK, US, EU, Canada, and Australia to designate NEPAS and MPE.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Justice For Myanmar documented six aviation fuel transactions valued at approximately <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">USD 109.5 million</a>. Corporate and government records identified NEPAS as the buyer in three transactions involving Dynamic Wave valued at USD 68.49 million. Justice For Myanmar assessed that NEPAS was also the buyer in three additional transactions involving PP Petroleum valued at USD 41.06 million. Justice For Myanmar and Reuters exposed the use of trade fraud to disguise aviation fuel as high speed diesel. The investigation prompted calls to sanction NEPAS, MPE, FESC, and Nyo Saw.</td>
+          </tr>
+          <tr>
+            <td>December 2025</td>
+            <td>A shipment of roughly 113,000 barrels valued at USD 15.8 million of Iranian jet fuel from Bandar Abbas arrives in Myanmar falsely declared as <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">South African diesel</a> under a Dynamic Wave contract on behalf of NEPAS.</td>
+          </tr>
+          <tr>
+            <td>26 November 2025</td>
+            <td>Myanmar's Foreign Exchange Supervisory Committee explicitly approves import permits for Dynamic Wave on behalf of NEPAS using the false product classification <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">diesel (HSD)</a>, followed by a commerce regulator directive on 30 November 2025.</td>
+          </tr>
+          <tr>
+            <td>May 2025</td>
+            <td>Dynamic Wave contracts on behalf of NEPAS with Tawan Oil Trading for <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">202,000 barrels</a> valued at USD 26 million of jet fuel misdeclared as South African diesel, directing payment to Siam Commercial Bank in Thailand.</td>
+          </tr>
+          <tr>
+            <td>February 2025</td>
+            <td>Myanmar's Foreign Exchange Supervisory Committee issues an initial authorization permitting Dynamic Wave to import fuel on behalf of NEPAS under a <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">high speed diesel</a> classification.</td>
+          </tr>
+          <tr>
+            <td>December 2024 to November 2025</td>
+            <td>Justice For Myanmar documented six aviation fuel transactions valued at approximately <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">USD 109.5 million</a>. Corporate and government records identified NEPAS as the buyer in three transactions involving Dynamic Wave valued at USD 68.49 million. Justice For Myanmar assessed that NEPAS was also the buyer in three additional transactions involving PP Petroleum valued at USD 41.06 million. The six cargoes exceeded 843,000 barrels and were imported from Tawan Oil Trading and NEC Trading under false diesel declarations.</td>
+          </tr>
+          <tr>
+            <td>July 2024</td>
+            <td><a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Dynamic Wave</a> Company Limited is registered in Myanmar under sole director Ye Yint Aung and subsequently acts as a front buyer for NEPAS aviation fuel imports.</td>
+          </tr>
+          <tr>
+            <td>26 June 2024</td>
+            <td>The <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">UN Special Rapporteur</a> confirms that NEPAS has not been sanctioned by any government and documents NEPAS's central purchasing role in the 2023 aviation fuel supply chain.</td>
+          </tr>
+          <tr>
+            <td>26 January 2024</td>
+            <td>Six US government agencies issue a <a href="https://ustr.gov/about-us/policy-offices/press-office/press-releases/2024/january/supplemental-burma-business-advisory">supplemental advisory</a> naming NEPAS and MPE as holding Myanmar's aviation fuel monopoly and warning that civilian and military fuel supplies are commingled.</td>
+          </tr>
+          <tr>
+            <td>Calendar year 2023</td>
+            <td>NEPAS purchases approximately <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">USD 40 million</a> of aviation fuel directly from CB Energy through United Amara Bank to Krung Thai Bank, bringing combined NEPAS and Intraco purchases to roughly USD 65 million of the USD 80 million documented for the year.</td>
+          </tr>
+          <tr>
+            <td>20 September 2023</td>
+            <td>NEPAS establishes <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">Intraco</a> (registration number 138705277, later renamed International Green Agrotrade Company Limited) as a corporate proxy that purchases approximately USD 25 million in aviation fuel from Tawan Oil Trading via United Amara Bank.</td>
+          </tr>
+          <tr>
+            <td>23 August 2023</td>
+            <td>OFAC issues its <a href="https://home.treasury.gov/news/press-releases/jy1701">jet fuel determination</a> under Executive Order 14014 and designates Shoon Energy Pte. Ltd., PEIA Pte. Ltd., Khin Phyu Win, and Zaw Min Tun, while NEPAS itself remains undesignated.</td>
+          </tr>
+          <tr>
+            <td>28 March 2023</td>
+            <td><a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-and-us-sanctions-on-the-myanmar-juntas-jet-fuel-supply-chain">Justice For Myanmar</a> and Amnesty International confirm the transfer of Puma Energy's NEPAS stake to the Asia Sun / Shoon network and renew calls for NEPAS sanctions.</td>
+          </tr>
+          <tr>
+            <td>25 December 2022</td>
+            <td>Puma Energy completes its <a href="https://pumaenergy.com/update-puma-energy-fully-exits-myanmar/">full exit</a> from Myanmar and divests its share in NEPAS, after which the joint venture is renamed from National Energy Puma Aviation Services Co. Ltd. to National Energy Prime Aviation Services Co. Ltd.</td>
+          </tr>
+          <tr>
+            <td>3 November 2022</td>
+            <td>Amnesty International publishes <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">Deadly Cargo</a> exposing NEPAS's role in supplying Myanmar Air Force bases, and Justice For Myanmar calls on governments to sanction NEPAS and MPE.</td>
+          </tr>
+          <tr>
+            <td>October 2022</td>
+            <td><a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Prime Aviation Services</a> Company Limited is incorporated in Myanmar under the sole directorship of Khin Phyu Win, becoming NEPAS's 49 percent private shareholder in place of Singapore registered PEIA Pte. Ltd.</td>
+          </tr>
+          <tr>
+            <td>January to August 2022</td>
+            <td>More than <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">54.8 million litres</a> of aviation fuel pass through the Thilawa terminal co controlled by MPE and the Asia Sun network, with over 17 million litres delivered directly to ten Myanmar Air Force bases.</td>
+          </tr>
+          <tr>
+            <td>1 February 2021</td>
+            <td>The Myanmar military launches a coup d'etat, and Puma Energy suspends Myanmar operations within days while NEPAS continues operating under MPE's state authority.</td>
+          </tr>
+          <tr>
+            <td>2019</td>
+            <td>The Myanmar Investment Commission grants aviation fuel import permits to additional companies, though NEPAS retains its dominant market position prior to the coup.</td>
+          </tr>
+          <tr>
+            <td>June 2016</td>
+            <td>NEPAS commences operations under <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/">Permit No. 1017/2016</a> (dated 26 March 2016) as the sole importer and distributor of aviation fuel in Myanmar, expanding storage and refuelling operations across 11 airports.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>The Sentry, <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/"><em>The Sentry Welcomes UK Action Following ICJ Genocide Judgment, Calls for Stronger Sanctions to Cut Aviation Fuel Supplies to Myanmar Junta</em></a>, 24 November 2026.</li>
+        <li>The Sentry, <a href="https://thesentry.org/news/the-sentry-calls-for-coordinated-sanctions-and-enforcement-following-a-justice-for-myanmar-investigation-and-reuters-reporting-on-the-juntas-aviation-fuel-network-and-its-ties-to-iran/"><em>The Sentry calls for coordinated sanctions and enforcement following a Justice For Myanmar investigation and Reuters reporting on the junta's aviation fuel network and its ties to Iran</em></a>, 30 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify"><em>Myanmar junta exposed using trade fraud to conceal aviation fuel imports as airstrikes intensify</em></a>, 26 October 2026.</li>
+        <li>Reuters (via The Nation Thailand), <a href="https://www.nationthailand.com/news/asean/40072756"><em>Myanmar disguised Iranian jet fuel as diesel, Reuters finds</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice for Myanmar Calls for New and Coordinated Sanctions on Junta's Aviation Fuel Supply Chain</em></a>, 23 February 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes"><em>Companies in ASEAN Fuelling Myanmar Junta's International Crimes</em></a>, 24 May 2025.</li>
+        <li>UK Office of Financial Sanctions Implementation, <a href="https://search-uk-sanctions-list.service.gov.uk/designations/MYA0067/Individual"><em>UK Sanctions List: Khin Phyu Win (MYA0067)</em></a>, 9 April 2025.</li>
+        <li>UN Special Rapporteur on the situation of human rights in Myanmar, <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf"><em>Banking on the Death Trade: How Banks and Governments Enable the Military Junta in Myanmar</em></a>, 26 June 2024.</li>
+        <li>US Departments of State, Treasury, Commerce, Homeland Security, Labor, and Office of the US Trade Representative, <a href="https://ustr.gov/about-us/policy-offices/press-office/press-releases/2024/january/supplemental-burma-business-advisory"><em>Supplemental Burma Business Advisory: Jet Fuel Sector</em></a>, 26 January 2024.</li>
+        <li>US Department of the Treasury, Office of Foreign Assets Control, <a href="https://home.treasury.gov/news/press-releases/jy1701"><em>Treasury Expands Burma-Related Sanctions and Designates Additional Jet Fuel Suppliers in Burma</em></a>, 23 August 2023.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-us-action-to-block-the-myanmar-juntas-access-to-jet-fuel"><em>JFM Welcomes US Action to Block the Myanmar Junta's Access to Jet Fuel</em></a>, 24 August 2023.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2023/03/myanmar-new-shipments-of-aviation-fuel-revealed-despite-the-militarys-war-crimes/"><em>New Shipments of Aviation Fuel Revealed Despite the Military's War Crimes</em></a>, 1 March 2023.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-and-us-sanctions-on-the-myanmar-juntas-jet-fuel-supply-chain"><em>JFM Welcomes UK and US Sanctions on the Myanmar Junta's Jet Fuel Supply Chain</em></a>, 28 March 2023.</li>
+        <li>Puma Energy, <a href="https://pumaenergy.com/update-puma-energy-fully-exits-myanmar/"><em>Update: Puma Energy Fully Exits Myanmar</em></a>, 25 December 2022.</li>
+        <li>Amnesty International and Justice For Myanmar, <a href="https://www.amnesty.org/en/documents/asa16/6147/2022/en/"><em>Deadly Cargo: Exposing the Supply Chain that Fuels War Crimes in Myanmar</em></a>, 3 November 2022.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-calls-for-a-ban-on-jet-fuel-exports-to-myanmar-and-sanctions-on-myanmar-jet-fuel-companies"><em>JFM Calls for a Ban on Jet Fuel Exports to Myanmar and Sanctions on Myanmar Jet Fuel Companies</em></a>, 3 November 2022.</li>
+        <li>US Department of the Treasury, Office of Foreign Assets Control, <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=44660"><em>Shoon Energy, SDN Entity Record</em></a>.</li>
+        <li>Foreign, Commonwealth and Development Office, <a href="https://search-uk-sanctions-list.service.gov.uk/designations/MYA0066/Entity"><em>Shoon Energy, UK Sanctions List</em></a>.</li>
+        <li>Government of Canada, <a href="https://laws-lois.justice.gc.ca/eng/regulations/sor-2007-285/fulltext.html"><em>Special Economic Measures (Myanmar) Regulations</em></a>.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>

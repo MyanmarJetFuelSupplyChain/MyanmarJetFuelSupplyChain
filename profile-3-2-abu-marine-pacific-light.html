@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 3.2: Abu Marine Co. Ltd. and Pacific Light Operation and Ship Management L.L.C.</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Abu Marine Co. Ltd. and Pacific Light Operation and Ship Management L.L.C.</h1>
+    <div class="entity-aka">Registered Owner, Commercial Manager, and ISM Manager of BARAAWE 1 (formerly HUITONG 78, IMO 9646479)</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Abu Marine Co. Ltd. (Marshall Islands) is the <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">registered owner</a> and commercial manager of the oil tanker BARAAWE 1 (formerly HUITONG 78, IMO 9646479), and Pacific Light Operation and Ship Management L.L.C. (United Arab Emirates) serves as its <a href="https://magicport.ai/vessels/tanker/baraawe-1-mmsi-341987001">ISM manager</a>. Between May 2023 and July 2024, the vessel completed <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">nine confirmed aviation fuel deliveries</a> and one additional likely aviation fuel delivery to Myanmar, raising serious concerns about military end use. Whether either company owned or managed the vessel during these deliveries remains unconfirmed. Both companies were publicly named in Justice For Myanmar's <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">February 2026 call</a> for coordinated sanctions, and Pacific Light Operation and Ship Management <a href="https://www.business-humanrights.org/en/latest-news/pacific-light-operation-and-ship-managements-non-response-to-fuel-supply-allegations-dated-23-february-2026/">failed to respond</a> to human rights inquiries in March 2026. Neither company has been sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Abu Marine Co. Ltd.</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Private shipping and vessel owning company</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Republic of the Marshall Islands (Registered address: Trust Company Complex, Ajeltake Road, Ajeltake, Majuro MH 96960, Marshall Islands, via registered agent Trust Company of the Marshall Islands)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Undisclosed beneficial owners. Identified as registered owner and commercial manager of BARAAWE 1 (formerly HUITONG 78, IMO 9646479)</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+      <br>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Pacific Light Operation and Ship Management L.L.C. (also trading as Pacific Light Shipping and PLOASM)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Private ship management, maritime consultancy, and vessel classification agency</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>United Arab Emirates (Dubai mainland, Dubai Chamber of Commerce Registration Number 100374, IMO Company Number 5477415, established August 2005. Registered address: Office No. 02, Mezzanine Floor, Firdaws Building, PO Box 43113, Dubai, United Arab Emirates)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Undisclosed beneficial owners. ISM manager of BARAAWE 1 (IMO 9646479) and historically identified in corporate information as UAE branch office for Greek classification society INSB Class</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>Abu Marine Co. Ltd. and Pacific Light Operation and Ship Management L.L.C. are the current registered owner and commercial manager, and ISM manager, respectively, of <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">BARAAWE 1</a> (formerly HUITONG 78, IMO 9646479), a 12,476 deadweight ton chemical and oil products tanker that transported aviation fuel to Myanmar. Between May 2023 and July 2024, while operating under the name HUITONG 78, the vessel completed <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">nine confirmed aviation fuel deliveries</a> and one additional likely aviation fuel delivery to Myanmar, raising serious concerns about fuel supplies for unlawful military airstrikes. Neither company's involvement during that period has been established.</p>
+      <p>Abu Marine Co. Ltd. is the <a href="https://magicport.ai/vessels/tanker/baraawe-1-mmsi-341987001">registered owner</a> and commercial manager of BARAAWE 1. The company is registered in the Marshall Islands and its ultimate beneficial owners remain undisclosed. Pacific Light Operation and Ship Management L.L.C. serves as International Safety Management (ISM) manager and oversees the vessel's safety management from Dubai, while the tanker continued commercial operations in the Middle East and South Asia through November 2026.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>Continued Commercial Operations and Vessel Renaming (November 2024 through November 2026)</h3>
+      <p>Following its final documented aviation fuel delivery to Myanmar in July 2024, the tanker HUITONG 78 (IMO 9646479) was <a href="https://magicport.ai/vessels/tanker/baraawe-1-mmsi-341987001">renamed BARAAWE 1</a> in November 2024 and registered under the flag of Saint Kitts and Nevis (MMSI 341987001, call sign V4NF6). Throughout 2026, maritime registry records continued to list Abu Marine Co. Ltd. as the vessel's registered owner and commercial manager, with Pacific Light Operation and Ship Management L.L.C. serving as its <a href="https://magicport.ai/vessels/tanker/baraawe-1-mmsi-341987001">ISM manager</a>.</p>
+      <p>During 2026, BARAAWE 1 remained in active commercial service across Middle Eastern and South Asian shipping lanes, calling at ports in the United Arab Emirates including Fujairah, Khor Fakkan, and Al Hamriyah, alongside <a href="https://magicport.ai/vessels/tanker/baraawe-1-mmsi-341987001">Sohar and Salalah</a> in Oman, Karachi in Pakistan, Kandla in India, and Malé in the Maldives in November 2026. The involvement of Abu Marine Co. Ltd. and Pacific Light Operation and Ship Management during the 2023 and 2024 deliveries to Myanmar remains unconfirmed. Justice For Myanmar <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">named both entities</a> in February 2026.</p>
+
+      <h3>Abu Marine Co. Ltd. and Potential Links to CASIC</h3>
+      <p>In July 2024, the West of England P&amp;I Club informed Amnesty International that HUITONG 78 was <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">owned by an affiliate</a> of China Aerospace Science and Industry Corporation (CASIC), a Chinese state owned defense conglomerate, without disclosing the affiliate's corporate name. Abu Marine Co. Ltd. is registered in the Marshall Islands at the Trust Company Complex on Ajeltake Road in Majuro, the standard registered agent address of the Trust Company of the Marshall Islands used by thousands of offshore shipping companies without physical local operations.</p>
+      <p>Public corporate registries have not clarified whether Abu Marine Co. Ltd. is the same corporate entity as the unnamed CASIC affiliate, a holding company controlled by CASIC, or a new owner that acquired the vessel when the vessel was renamed BARAAWE 1 in November 2024. If CASIC retains beneficial ownership through Abu Marine Co. Ltd., the vessel remains under the control of a Chinese state owned defense company. If ownership transferred in late 2024, authorities should investigate whether the ownership transfer was intended to circumvent sanctions or avoid accountability.</p>
+
+      <h3>Nine Confirmed and One Likely Aviation Fuel Deliveries to Myanmar (May 2023 to July 2024)</h3>
+      <p>Between May 2023 and July 2024, the vessel operating as HUITONG 78 completed <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">nine confirmed aviation fuel deliveries</a> and one additional likely aviation fuel delivery to Myanmar, including <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">repeated shipments</a> after the United States issued its August 2023 aviation fuel sector sanctions determination. These shipments raised serious concerns about military end use in aerial attacks against civilians, schools, hospitals, and displacement camps, although the ultimate use of individual cargoes was not established.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>BARAAWE 1 (formerly HUITONG 78, IMO 9646479):</strong> Abu Marine Co. Ltd. is the <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">registered owner</a> and commercial manager of BARAAWE 1, and Pacific Light Operation and Ship Management L.L.C. is its ISM manager. The vessel completed nine confirmed aviation fuel deliveries and one additional likely aviation fuel delivery between May 2023 and July 2024. The companies' involvement at the time remains unconfirmed.</li>
+        <li><strong>China Aerospace Science and Industry Corporation (CASIC) Affiliate:</strong> The West of England P&amp;I Club <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">identified an affiliate</a> of Chinese state owned defense company CASIC as the owner of HUITONG 78 during the 2023 to 2024 Myanmar deliveries, although any relationship between that affiliate and Abu Marine Co. Ltd. remains unconfirmed.</li>
+        <li><strong>INSB Class and Flag State Registries:</strong> Pacific Light Operation and Ship Management L.L.C. has described itself as the <a href="https://pacificlightshipping.net/en/">UAE branch office</a> of Greek ship classification society INSB Class and lists survey authorizations for flag states including Togo, Belize, Panama, Barbados, and Saint Vincent and the Grenadines.</li>
+        <li><strong>Other Ship Owners and Managers Identified by Justice For Myanmar:</strong> Justice For Myanmar <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">named Abu Marine</a> and Pacific Light Operation and Ship Management alongside Legendsea Co. Ltd. and Allsea Management JSC (owner and manager of LS MERCURY) and Sea Route Ship Management FZE (manager of MARIS and NOBLE) in its call for sanctions against companies facilitating the junta's aviation fuel imports.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Abu Marine Co. Ltd.</strong>
+              <span class="sd">Registered owner and commercial manager of BARAAWE 1 (IMO 9646479), registered in the Marshall Islands</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Pacific Light Operation and Ship Management L.L.C.</strong>
+              <span class="sd">Dubai based ISM manager of BARAAWE 1 (IMO 9646479) and UAE branch office for INSB Class</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>BARAAWE 1 (formerly HUITONG 78, IMO 9646479)</strong>
+              <span class="sd">Saint Kitts and Nevis flagged oil tanker with nine confirmed and one likely aviation fuel delivery to Myanmar</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> Neither Abu Marine Co. Ltd., Pacific Light Operation and Ship Management L.L.C., nor the tanker BARAAWE 1 (IMO 9646479) has been sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026. Although the United States issued its <a href="https://home.treasury.gov/news/press-releases/jy1701">jet fuel sector determination</a> under Executive Order 14014 on 23 August 2023, neither Abu Marine Co. Ltd. nor Pacific Light Operation and Ship Management L.L.C. has been sanctioned. Their involvement during the nine confirmed and one likely historical deliveries is unconfirmed. Absence of designation does not exclude other applicable financial or maritime restrictions.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>9 March 2026:</strong> The Business and Human Rights Centre <a href="https://www.business-humanrights.org/en/latest-news/pacific-light-operation-and-ship-managements-non-response-to-fuel-supply-allegations-dated-23-february-2026/">recorded no response</a> from Pacific Light Operation and Ship Management L.L.C. after inviting the company to address allegations regarding its management of BARAAWE 1 and the vessel's aviation fuel deliveries to Myanmar, while noting that Abu Marine Co. Ltd. <a href="https://www.business-humanrights.org/en/latest-news/abu-marine-could-not-be-contacted/">could not be reached</a> due to the absence of public contact details.</li>
+        <li><strong>23 February 2026:</strong> Justice For Myanmar <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">publicly named</a> Abu Marine Co. Ltd. and Pacific Light Operation and Ship Management L.L.C., calling on the European Union, United Kingdom, Canada, United States, and Australia to impose coordinated sanctions on both companies alongside BARAAWE 1.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Impose Coordinated Sanctions on Both Companies and BARAAWE 1:</strong> The United States, United Kingdom, European Union, Canada, and Australia should <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">simultaneously designate</a> Abu Marine Co. Ltd., Pacific Light Operation and Ship Management L.L.C., and BARAAWE 1 (IMO 9646479) under existing Myanmar sanctions authorities, including U.S. Executive Order 14014, to block dollar clearing, maritime insurance, and port services.</li>
+        <li><strong>Investigate Beneficial Ownership and CASIC Links:</strong> Financial intelligence units and sanctions authorities should compel corporate registry disclosures in the Marshall Islands and the United Arab Emirates to determine whether Abu Marine Co. Ltd. is or was controlled by the <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">unnamed CASIC affiliate</a> identified in 2024 and extend designations to any parent or affiliated entities.</li>
+        <li><strong>Notify Flag State, Port State, and Classification Authorities:</strong> Governments and civil society should formally notify the Saint Kitts and Nevis International Ship Registry, the Trust Company of the Marshall Islands, United Arab Emirates maritime authorities, and Greek classification society <a href="https://pacificlightshipping.net/en/">INSB Class</a> of BARAAWE 1's documented aviation fuel deliveries to Myanmar and request investigation and, where legally warranted, revocation of vessel registration, classification status, and agency authorizations.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>November 2026</td>
+            <td>BARAAWE 1 continues commercial tanker operations across South Asian and Middle Eastern ports, <a href="https://magicport.ai/vessels/tanker/baraawe-1-mmsi-341987001">calling at Malé</a> in the Maldives under Abu Marine Co. Ltd. ownership and Pacific Light Operation and Ship Management L.L.C. ISM management.</td>
+          </tr>
+          <tr>
+            <td>9 March 2026</td>
+            <td>The Business and Human Rights Centre <a href="https://www.business-humanrights.org/en/latest-news/pacific-light-operation-and-ship-managements-non-response-to-fuel-supply-allegations-dated-23-february-2026/">records no response</a> from Pacific Light Operation and Ship Management L.L.C. following a request for comment concerning its management of BARAAWE 1.</td>
+          </tr>
+          <tr>
+            <td>23 February 2026</td>
+            <td>Justice For Myanmar <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">publicly identifies</a> Abu Marine Co. Ltd. and Pacific Light Operation and Ship Management L.L.C. and calls for coordinated sanctions across five jurisdictions.</td>
+          </tr>
+          <tr>
+            <td>25 January 2026</td>
+            <td>Amnesty International publishes its <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">ghost ships investigation</a>, documenting the July 2024 delivery and bringing the recorded history to nine confirmed aviation fuel deliveries and one additional likely delivery.</td>
+          </tr>
+          <tr>
+            <td>November 2024</td>
+            <td>The tanker HUITONG 78 (IMO 9646479) is <a href="https://magicport.ai/vessels/tanker/baraawe-1-mmsi-341987001">renamed BARAAWE 1</a> and registered under the flag of Saint Kitts and Nevis approximately four months after its July 2024 documented Myanmar delivery.</td>
+          </tr>
+          <tr>
+            <td>8 July 2024</td>
+            <td>Amnesty International publishes findings confirming <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">eight confirmed aviation fuel deliveries and one likely delivery</a> by HUITONG 78 to Myanmar through May 2024 and disclosing that the West of England P&amp;I Club identified a CASIC affiliate as the vessel's owner.</td>
+          </tr>
+          <tr>
+            <td>August 2005</td>
+            <td>Pacific Light Operation and Ship Management L.L.C. is established in Dubai, United Arab Emirates, later reporting in its corporate information that it became the <a href="https://pacificlightshipping.net/en/">UAE branch office</a> for Greek classification society INSB Class in 2020.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>MagicPort Maritime Intelligence, <a href="https://magicport.ai/vessels/tanker/baraawe-1-mmsi-341987001"><em>BARAAWE 1 (IMO 9646479) — Position, Specs &amp; Sanctions</em></a>, November 2026.</li>
+        <li>Pacific Light Operation &amp; Ship Management, <a href="https://pacificlightshipping.net/en/"><em>Official Corporate Portal</em></a>, 2026.</li>
+        <li>Business and Human Rights Centre, <a href="https://www.business-humanrights.org/en/latest-news/pacific-light-operation-and-ship-managements-non-response-to-fuel-supply-allegations-dated-23-february-2026/"><em>Pacific Light Operation and Ship Management's non-response to fuel supply allegations dated 23 February 2026</em></a>, 9 March 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice For Myanmar Calls for New and Coordinated Sanctions on Junta's Aviation Fuel Supply Chain</em></a>, 23 February 2026.</li>
+        <li>Business and Human Rights Centre, <a href="https://www.business-humanrights.org/en/latest-news/abu-marine-could-not-be-contacted/"><em>Abu Marine could not be contacted</em></a>, 9 March 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet Fuel Used in Deadly Air Strikes Flowing in on 'Ghost Ships' with Suspected Links to Iran</em></a>, 25 January 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/"><em>Myanmar: "Reckless" Shipments of Jet Fuel Continue as Air Strikes Multiply</em></a>, 8 July 2024.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/"><em>Myanmar: New Data Suggests Military Still Importing Fuel for Deadly Air Strikes Despite Sanctions</em></a>, 31 January 2024.</li>
+        <li>U.S. Department of the Treasury, <a href="https://home.treasury.gov/news/press-releases/jy1701"><em>Treasury Expands Burma-Related Sanctions and Designates Additional Jet Fuel Suppliers in Burma</em></a>, 23 August 2023.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>

@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 6.6: Bandar Abbas Port and Persian Gulf Loading Terminals (Iran)</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Bandar Abbas Port and Persian Gulf Loading Terminals (Iran)</h1>
+    <div class="entity-aka">Shahid Rajaee Commercial Port Oil Products Berths and Iranian Coastal Export Anchorages</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Bandar Abbas Port and adjacent Persian Gulf loading terminals in Iran have served as a major maritime export hub for aviation fuel supplied to Myanmar's military junta. Between October 2024 and December 2025, shadow fleet tankers loaded approximately <a href="https://www.reuters.com/graphics/IRAN-MYANMAR/JET-FUEL/jnpwkonqrpw/">175,000 tons</a> of Iranian jet fuel across nine voyages from oil product berths at Bandar Abbas, located eight kilometers from refining facilities operated by the <a href="https://www.reuters.com/graphics/IRAN-MYANMAR/JET-FUEL/jnpwkonqrpw/">National Iranian Oil</a> Refining and Distribution Company. Despite the US <a href="https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-november-23-2026">naval blockade</a> of Iranian ports, a US-sanctioned tanker carrying Iranian aviation fuel reportedly reached Myanmar in <a href="https://www.iranintl.com/en/202610166333">September 2026</a>. The Myanmar military junta continues to carry out unlawful airstrikes against civilians.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Bandar Abbas Port (Shahid Rajaee Commercial Port and Shahid Bahonar Port) and Persian Gulf Loading Terminals</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>State Controlled Seaport Infrastructure and Petroleum Export Terminals</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Bandar Abbas, Hormozgan Province, Islamic Republic of Iran</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Ports and Maritime Organization of Iran, National Iranian Oil Refining and Distribution Company, National Iranian Oil Products Distribution Company, and Tidewater Middle East Co.</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>Bandar Abbas Port on the northern shore of the Strait of Hormuz serves as a major loading port for Iranian aviation fuel shipped to Myanmar. Within the Bandar Abbas port complex, dedicated liquid bulk and petroleum product berths at Shahid Rajaee Port sit approximately <a href="https://www.reuters.com/graphics/IRAN-MYANMAR/JET-FUEL/jnpwkonqrpw/">eight kilometers</a> from the Bandar Abbas Oil Refinery, which is overseen by the National Iranian Oil Refining and Distribution Company.</p>
+      <p>Tankers calling at Bandar Abbas and nearby Persian Gulf loading anchorages operate under tightly controlled Iranian maritime access through the <a href="https://windward.ai/blog/five-weeks-into-the-iran-war/">Strait of Hormuz</a>. Vessels routinely disable Automatic Identification System transponders or broadcast <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">falsified coordinates</a> off Iraq or Oman while berthing in Hormozgan Province. After loading at Bandar Abbas, these tankers transit the Gulf of Oman and Indian Ocean either directly to <a href="https://maritime-executive.com/article/iranian-jet-fuel-is-powering-myanmar-junta-s-civil-war">Myan Oil Terminal</a> at Thilawa near Yangon or via regional ship to ship transfers in the Gulf of Oman and off Fujairah to conceal the Iranian origin of the cargo.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>Continued Persian Gulf Shipments Through September 2026</h3>
+      <p>Reuters reported in October 2026 that a <a href="https://www.iranintl.com/en/202610166333">US-sanctioned tanker carrying Iranian aviation fuel reached Myanmar in September 2026</a> despite the US naval blockade.</p>
+
+      <h3>December 2025 Bandar Abbas Loading and Trade Fraud</h3>
+      <p>Commercial satellite imagery captured the tanker Reef, formerly Baltic Horizon and subsequently renamed Maris, moored at the <a href="https://www.straitstimes.com/asia/se-asia/how-purchases-of-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar">Bandar Abbas</a> oil products terminal in December 2025 while its Automatic Identification System signal broadcast <a href="https://www.iranwatch.org/news-brief/irans-shadow-fleet-fueling-myanmar-juntas-air-war">falsified coordinates</a> anchored off Basra, Iraq. During that call, the vessel loaded approximately <a href="https://www.straitstimes.com/asia/se-asia/how-purchases-of-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar">113,000 barrels</a> of Iranian jet fuel that arrived at Myan Oil Terminal near Yangon in December 2025. <a href="https://www.straitstimes.com/asia/se-asia/how-purchases-of-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar">Reuters reported that the December 2025 shipment was covered by a fraudulent contract between Dynamic Wave Company Limited and Tawan-Oil Trading Co., Ltd. describing the cargo as South African diesel.</a></p>
+
+      <h3>Nine Export Voyages Between October 2024 and December 2025</h3>
+      <p>Between October 2024 and December 2025, Reuters documented nine shipments totaling approximately <a href="https://www.reuters.com/graphics/IRAN-MYANMAR/JET-FUEL/jnpwkonqrpw/">175,000 tons</a> of Iranian aviation fuel delivered to Myanmar aboard REEF and NOBLE. Across six aviation fuel imports between December 2024 and November 2025, Justice For Myanmar documented false customs declarations involving more than <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">843,000 barrels</a> of aviation fuel valued at USD 109.5 million. Investigators documented manipulation of vessel tracking data by tankers involved in aviation fuel deliveries to Myanmar.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>National Iranian Oil Refining and Distribution Company and National Iranian Oil Company:</strong> State owned entities overseeing the <a href="https://www.iranwatch.org/news-brief/irans-shadow-fleet-fueling-myanmar-juntas-air-war">Bandar Abbas</a> Oil Refinery and adjacent storage berths where aviation fuel is refined and loaded onto export tankers bound for Myanmar.</li>
+        <li><strong>Tidewater Middle East Co. and Ports and Maritime Organization of Iran:</strong> Tidewater Middle East Co. was identified in 2011 as an <a href="https://www.ukpandi.com/news-and-resources/news/article/iranian-port-operator-included-in-us-sanctions-updated/">operator at Shahid Rajaee Container Terminal</a> in Bandar Abbas.</li>
+        <li><strong>MARIS and NOBLE:</strong> Shadow fleet tankers <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">MARIS (IMO 9263382)</a>, formerly REEF, BALTIC HORIZON and PETRA, and <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">NOBLE (IMO 9162928)</a>, formerly ASTRA. <a href="https://www.reuters.com/world/asia-pacific/irans-shadow-fleet-is-fueling-myanmar-juntas-air-war-2026-01-26/">Reuters documented Iranian aviation fuel deliveries involving Reef and Noble</a>. <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Amnesty International documented suspected Iranian links to aviation fuel shipments to Myanmar</a>.</li>
+        <li><strong>Dynamic Wave Company Limited and Tawan-Oil Trading Co., Ltd.:</strong> Myanmar and Thailand registered trading intermediaries that concealed <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Bandar Abbas</a> jet fuel shipments under forged certificates of origin claiming the fuel was South African diesel.</li>
+        <li><strong>Myan Oil Terminal Company Limited and National Energy Prime Aviation Services Co. Ltd.:</strong> Domestic Myanmar receiving terminal and aviation fuel importer controlled by the military junta that discharged and distributed <a href="https://maritime-executive.com/article/iranian-jet-fuel-is-powering-myanmar-junta-s-civil-war">Iranian cargoes</a> loaded at Bandar Abbas for Myanmar Air Force operations.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Bandar Abbas Port and Persian Gulf Loading Terminals</strong>
+              <span class="sd">Physical port infrastructure and coastal petroleum berths in Hormozgan Province, Iran</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Tidewater Middle East Co.</strong>
+              <span class="sd">Historically identified as a container terminal operator at Shahid Rajaee Port and sanctioned for its links to the Islamic Revolutionary Guard Corps.</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>National Iranian Oil Company (NIOC)</strong>
+              <span class="sd">Parent state oil company overseeing upstream refining and coastal export terminals</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>MARIS (IMO 9263382, formerly REEF, BALTIC HORIZON and PETRA)</strong>
+              <span class="sd">Tanker identified as blocked property by the United States on 27 June 2024 under its former name BALTIC HORIZON.</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>NOBLE (IMO 9162928, formerly ASTRA)</strong>
+              <span class="sd">Tanker identified as <a href="https://ofac.treasury.gov/recent-actions/20240627">blocked property</a> by the United States on 27 June 2024 under its former name ASTRA.</span>
+            </td>
+            <td><span class="check">✓</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> While the <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=11317">National Iranian Oil</a> Company and <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=12803">Tidewater Middle East</a> Co. are subject to international sanctions under Iran sanctions authorities, the physical loading berths at Bandar Abbas and vessels involved in aviation fuel deliveries to Myanmar remain unevenly targeted. The United States identified <a href="https://ofac.treasury.gov/recent-actions/20240627">MARIS and NOBLE as blocked property</a> under Iran sanctions authorities on 27 June 2024, under their former names BALTIC HORIZON and ASTRA, respectively. Furthermore, vessel operators exploit Automatic Identification System spoofing and forged <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">origin certificates</a> to mask Bandar Abbas loadings from maritime insurers, port state authorities, and financial institutions.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>October 2026:</strong> Justice For Myanmar and The Sentry published parallel calls urging coordinated sanctions enforcement by the United States, United Kingdom, European Union, Canada, and Australia after uncovering <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> disguising Bandar Abbas jet fuel shipments as South African diesel.</li>
+        <li><strong>23 February 2026:</strong> Justice For Myanmar called on the European Union, United Kingdom, Canada, United States, and Australia to impose <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> on all vessels and companies transporting Iranian aviation fuel to Myanmar.</li>
+        <li><strong>25 January 2026:</strong> Amnesty International published an investigation documenting <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">aviation fuel deliveries to Myanmar</a> with suspected links to Iran and urged states to halt all aviation fuel transfers enabling military airstrikes against civilians.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Impose Coordinated Sanctions on Shadow Fleet Tankers:</strong> The United States, United Kingdom, European Union, Canada, and Australia should impose new and coordinated sanctions on vessels transporting aviation fuel to Myanmar, including MARIS and NOBLE.</li>
+        <li><strong>Enforce Maritime Interdiction and Port State Controls:</strong> Coastal and flag states should investigate vessels suspected of involvement in aviation fuel shipments to Myanmar and take enforcement action where warranted under applicable laws.</li>
+        <li><strong>Verify Fuel Origins and Related Financial Transactions:</strong> Financial institutions, maritime insurers, and customs authorities must require independent laboratory testing and satellite voyage verification for petroleum shipments claiming non-Iranian origin to prevent <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">document falsification</a>.</li>
+        <li><strong>Impose Comprehensive Aviation Fuel Embargoes:</strong> States should enact and enforce binding prohibitions on the direct or indirect sale, supply, transfer, or maritime transport of aviation fuel to Myanmar to prevent further <a href="https://www.amnestyusa.org/press-releases/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/">unlawful airstrikes</a> against civilians.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Justice For Myanmar documents <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">six aviation fuel imports</a> valued at USD 109.5 million involving false customs declarations. <a href="https://www.straitstimes.com/asia/se-asia/how-purchases-of-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar">Reuters separately confirms the Iranian origin of fuel falsely declared as South African diesel</a>.</td>
+          </tr>
+          <tr>
+            <td>September 2026</td>
+            <td>A US-sanctioned tanker carrying Iranian aviation fuel <a href="https://www.iranintl.com/en/202610166333">reaches Myanmar</a> despite the US naval blockade, Reuters reports in October 2026.</td>
+          </tr>
+          <tr>
+            <td>23 February 2026</td>
+            <td>Justice For Myanmar calls on the United States, United Kingdom, European Union, Canada, and Australia to impose <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> on entities shipping Iranian aviation fuel to Myanmar.</td>
+          </tr>
+          <tr>
+            <td>25 January 2026</td>
+            <td>Amnesty International publishes satellite and Automatic Identification System evidence linking <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">tankers sighted at Bandar Abbas</a> to aviation fuel deliveries to Myanmar.</td>
+          </tr>
+          <tr>
+            <td>December 2025</td>
+            <td>The falsely Guinea flagged tanker Reef discharges approximately <a href="https://www.straitstimes.com/asia/se-asia/how-purchases-of-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar">113,000 barrels</a> of Bandar Abbas jet fuel at Myan Oil Terminal near Yangon under falsified South African diesel paperwork.</td>
+          </tr>
+          <tr>
+            <td>December 2025</td>
+            <td>Commercial satellite imagery captures the tanker Reef moored at the <a href="https://www.straitstimes.com/asia/se-asia/how-purchases-of-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar">Bandar Abbas</a> oil products terminal while its transponder broadcasts false coordinates off Basra, Iraq.</td>
+          </tr>
+          <tr>
+            <td>October 2024</td>
+            <td>Shadow fleet tankers begin loading refined Iranian aviation fuel at <a href="https://maritime-executive.com/article/iranian-jet-fuel-is-powering-myanmar-junta-s-civil-war">Bandar Abbas</a> berths eight kilometers from state refining facilities for delivery to Myanmar, totaling 175,000 tons across nine voyages through December 2025.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Amnesty International, <a href="https://www.amnestyusa.org/press-releases/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/"><em>Myanmar: Wave of deadly air strikes a wake-up call on ongoing military violence</em></a>, 30 November 2026.</li>
+        <li>United Against Nuclear Iran, <a href="https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-november-23-2026"><em>Iran Shipping Update: November 23, 2026</em></a>, 23 November 2026.</li>
+        <li>Reuters, <a href="https://www.straitstimes.com/asia/se-asia/how-purchases-of-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar"><em>How purchases of sanctioned Iranian jet fuel were disguised by Myanmar</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>The Sentry, <a href="https://thesentry.org/news/the-sentry-calls-for-coordinated-sanctions-and-enforcement-following-a-justice-for-myanmar-investigation-and-reuters-reporting-on-the-juntas-aviation-fuel-network-and-its-ties-to-iran/"><em>The Sentry Calls for Coordinated Sanctions and Enforcement Following a Justice For Myanmar Investigation and Reuters Reporting on the Junta's Aviation Fuel Network and Its Ties to Iran</em></a>, October 2026.</li>
+        <li>Iran International, <a href="https://www.iranintl.com/en/202610166333"><em>Iran shipped jet fuel to Myanmar despite US blockade - Reuters</em></a>, 16 October 2026.</li>
+        <li>Windward Maritime AI, <a href="https://windward.ai/blog/five-weeks-into-the-iran-war/"><em>Iran War Disrupts Maritime Trade: Week Five Analysis</em></a>, 6 April 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice For Myanmar calls for new and coordinated sanctions on junta's aviation fuel supply chain</em></a>, 23 February 2026.</li>
+        <li>The Maritime Executive, <a href="https://maritime-executive.com/article/iranian-jet-fuel-is-powering-myanmar-junta-s-civil-war"><em>Iranian Jet Fuel is Powering Myanmar Junta's Civil War</em></a>, 27 January 2026.</li>
+        <li>Reuters, <a href="https://www.reuters.com/graphics/IRAN-MYANMAR/JET-FUEL/jnpwkonqrpw/"><em>Iran’s shadow fleet is fueling the Myanmar junta’s air war</em></a>, 26 January 2026.</li>
+        <li>Iran Watch, <a href="https://www.iranwatch.org/news-brief/irans-shadow-fleet-fueling-myanmar-juntas-air-war"><em>Iran’s Shadow Fleet Is Fueling the Myanmar Junta’s Air War</em></a>, 26 January 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet fuel used in deadly air strikes flowing in on ghost ships with suspected links to Iran</em></a>, 25 January 2026.</li>
+        <li>UK P&amp;I Club, <a href="https://www.ukpandi.com/news-and-resources/news/article/iranian-port-operator-included-in-us-sanctions-updated/"><em>Iranian port operator included in US sanctions</em></a>, 3 July 2011.</li>
+        <li>OpenSanctions, <a href="https://www.opensanctions.org/entities/NK-N9wFnxpg3XLpf3f7F3ficW/"><em>Tidewater Middle East Co. Sanctions Profile</em></a>, Accessed 1 December 2026.</li>
+        <li>United States Department of the Treasury, Office of Foreign Assets Control, <a href="https://ofac.treasury.gov/recent-actions/20240627"><em>Iran-related Designations</em></a>, 27 June 2024.</li>
+        <li>United States Department of the Treasury, <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=12803"><em>Sanctions List Search: Tidewater Middle East Co.</em></a>, Accessed 1 December 2026.</li>
+        <li>United States Department of the Treasury, <a href="https://sanctionssearch.ofac.treas.gov/Details.aspx?id=11317"><em>Sanctions List Search: National Iranian Oil Company</em></a>, Accessed 1 December 2026.</li>
+        <li>Reuters, <a href="https://www.reuters.com/world/asia-pacific/irans-shadow-fleet-is-fueling-myanmar-juntas-air-war-2026-01-26/"><em>Iran's shadow fleet is fueling Myanmar junta's air war</em></a>, 26 January 2026.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>

@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 2.4: NEC Trading LLC</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">NEC Trading LLC</h1>
+    <div class="entity-aka">Also referred to as NEC Trading &bull; Offshore Fuel Trading Intermediary with a Listed Address in Dubai</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>NEC Trading LLC is a fuel trader with a listed address in Dubai exposed in an <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">October 2026 investigation</a> into aviation fuel shipments to the Myanmar military. Assessed by Justice For Myanmar to be controlled by the Asia Sun and Shoon Group network, NEC Trading LLC acted as seller on a <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">December 2024 contract</a> specifying fuel loading in Singapore for Myanmar proxy importer PP Petroleum Company Limited, which Justice For Myanmar assesses acted on behalf of National Energy Prime Aviation Services Co. Ltd. (NEPAS). Between December 2024 and November 2025, <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">six imports</a> totaling over <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">843,000 barrels</a> valued at <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">USD 109.5 million</a> entered Myanmar under false customs declarations for high speed diesel, including <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">three shipments</a> imported by PP Petroleum worth <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">USD 41.06 million</a>. NEC Trading LLC has no identified public online presence and remains unsanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>NEC Trading LLC (also referred to as NEC Trading)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Limited liability fuel trading company with no identified public online presence</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>9th Floor, Office 902, Ubora Towers, Business Bay, Dubai, United Arab Emirates (registered office status unconfirmed)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Amalia Shenn (listed as Vice President on December 2024 sales contract with PP Petroleum Company Limited)<br>Assessed by Justice For Myanmar to be controlled by the Asia Sun Group and Shoon Group network (ultimate beneficial owners and corporate directors unconfirmed in public UAE registry records)</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>NEC Trading LLC functions as an <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">offshore intermediary</a> used to obscure supply routes, product identity, and network ownership in aviation fuel shipments bound for Myanmar's military controlled supply chain. Listing a <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Dubai office address</a> shared on contract records with Myanmar proxy importer PP Petroleum Company Limited, Justice For Myanmar assesses NEC Trading LLC to act as a commercial front for the <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">Asia Sun Group</a> and Shoon Group network, which holds the 49 percent private stake in Myanmar's licensed aviation fuel joint venture National Energy Prime Aviation Services Co. Ltd. (NEPAS).</p>
+      <p>In December 2024, NEC Trading LLC entered into a <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">sales contract</a> signed by Vice President Amalia Shenn to supply fuel to PP Petroleum Company Limited, signed by Chit Htwe on behalf of PP Petroleum, for loading at the <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Banyan fuel terminal</a> in Singapore operated by Royal Vopak. Rather than importing the cargo directly under NEPAS's aviation fuel licence, the network routed the shipment through PP Petroleum and declared it to Myanmar customs as <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">high speed diesel</a> under tariff code 2710.19.72.00 instead of aviation fuel tariff codes 2710.19.81 and 2710.19.82. Across the wider trade fraud scheme between December 2024 and November 2025, <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">six cargoes</a> totaling over 843,000 barrels and valued at <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">USD 109.5 million</a> entered Myanmar under false diesel classifications, bypassing banking compliance screening, maritime insurance bans, and international sanctions while annual Myanmar aviation fuel imports more than doubled from 64,562 metric tonnes in 2024 to 140,306 metric tonnes in 2025.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+      <h3>Shared Dubai Address and Links to Asia Sun Group (2026)</h3>
+      <p>NEC Trading LLC has <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">no identified public corporate website</a> and lists an address in a Dubai office tower in the United Arab Emirates that simultaneously appears on contract records as the address for PP Petroleum Company Limited and matches the address of a luxury real estate firm. Based on shared address records, corporate ties, and commercial relationships with NEPAS and PP Petroleum, NEC Trading LLC is <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">assessed by Justice For Myanmar to be controlled by</a> the Asia Sun Group and Shoon Group network. NEC Trading LLC's ultimate beneficial ownership and the completion of individual shipment payments remain unconfirmed.</p>
+      <h3>Trade fraud and Singapore loading contract with PP Petroleum, 2024 to 2025</h3>
+      <p>Commercial contracts, junta commerce ministry import permits, Foreign Exchange Supervisory Committee authorizations, invoices, corporate extracts, and fuel density records identify NEC Trading LLC as an <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">offshore seller</a> in a multi cargo aviation fuel trade fraud scheme. A <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">December 2024</a> sales contract valued at USD 20.80 million and import records spanning December 2024 and January 2025 list NEC Trading LLC as the fuel seller to Myanmar proxy importer PP Petroleum Company Limited, which Justice For Myanmar assesses acted on behalf of NEPAS. The Foreign Exchange Supervisory Committee payment authorization referencing meeting 96/2024 relates to a separate USD 14.98 million purchase. The contract was signed by <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Amalia Shenn</a> as Vice President of NEC Trading LLC and by <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Chit Htwe</a> for PP Petroleum, specifying cargo loading at the <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Banyan fuel terminal</a> in Singapore operated by Royal Vopak.</p>
+      <p>Between December 2024 and November 2025, <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">six aviation fuel</a> cargoes totaling over 843,000 barrels and valued at <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">USD 109.5 million</a> entered Myanmar under falsified customs declarations as <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">high speed diesel</a> using customs tariff code 2710.19.72.00 rather than aviation fuel tariff codes 2710.19.81 and 2710.19.82, with contracts listing Singapore and South Africa as declared countries of origin. PP Petroleum served as nominal importer for <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">three cargoes</a> with Singapore specified as the loading location in contract records and a combined value of USD 41.06 million, while proxy Dynamic Wave handled <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">three cargoes</a> totaling 527,624 barrels and valued at USD 68.49 million.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>PP Petroleum Company Limited (Myanmar):</strong> Myanmar registered proxy importer owned and directed by <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Chit Htwe</a> and listed as buyer on the December 2024 sales contract with NEC Trading LLC, assessed by Justice For Myanmar to have acted on behalf of NEPAS to import three aviation fuel cargoes with Singapore specified as the loading location worth <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">USD 41.06 million</a> under false customs declarations for high speed diesel. Shares a Dubai office tower address with NEC Trading LLC in contract records and remains unsanctioned by the United States, United Kingdom, European Union, Canada, or Australia.</li>
+        <li><strong>Dynamic Wave Company Limited (Myanmar):</strong> Proxy importer operating alongside PP Petroleum in the NEPAS linked trade fraud scheme between December 2024 and November 2025, acting as nominal importer for <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">three cargoes</a> totaling 527,624 barrels and worth USD 68.49 million authorized by the Foreign Exchange Supervisory Committee. Unsanctioned by the United States, United Kingdom, European Union, Canada, or Australia.</li>
+        <li><strong>National Energy Prime Aviation Services Co. Ltd. (NEPAS, Myanmar):</strong> Joint venture between junta controlled Myanma Petrochemical Enterprise (51 percent) and the Asia Sun and Shoon Group network's Prime Aviation Services Company Limited (49 percent) that holds Myanmar's aviation fuel import licence and is assessed by Justice For Myanmar to be the <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">underlying buyer</a> behind the NEC Trading LLC and PP Petroleum shipments. Unsanctioned by the United States, United Kingdom, European Union, Canada, or Australia.</li>
+        <li><strong>Asia Sun Group Company Limited and Shoon Group (Myanmar and Singapore):</strong> Crony conglomerate network controlled by Khin Phyu Win that operates Myanmar aviation fuel logistics, storage infrastructure at Thilawa via Myan Oil Terminal Company Limited where PP Petroleum owner Chit Htwe serves as a director, and Singapore holding companies alongside NEPAS, and which Justice For Myanmar assesses <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">controls NEC Trading</a>. Network companies and Khin Phyu Win are targeted across US, UK, EU, Canadian, and Australian sanctions regimes.</li>
+        <li><strong>Royal Vopak and Banyan Terminal (Singapore):</strong> Dutch independent tank storage operator managing the <a href="https://www.amnesty.org.au/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Banyan terminal</a> in Singapore, designated in the December 2024 NEC Trading LLC and PP Petroleum sales contract as the <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">port of loading</a> for fuel bound for Myanmar.</li>
+        <li><strong>Tawan-Oil Trading Co., Ltd. and CB Energy (Thailand):</strong> Thailand registered fuel trading intermediaries operating within the same NEPAS procurement network, with <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Tawan-Oil Trading</a> linked to Dynamic Wave trade fraud contracts in 2025 and <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf">CB Energy</a> documented as a supplier of aviation fuel to Myanmar purchasers in 2023. Both remain unsanctioned by the United States, United Kingdom, European Union, Canada, or Australia.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>NEC Trading LLC</strong>
+              <span class="sd">Offshore fuel seller with a listed address in Dubai in December 2024 PP Petroleum contract</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>PP Petroleum Company Limited</strong>
+              <span class="sd">Myanmar proxy importer for three cargoes with Singapore specified as the loading location, worth USD 41.06 million</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Dynamic Wave Company Limited</strong>
+              <span class="sd">Myanmar proxy importer for three cargoes worth USD 68.49 million</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>NEPAS (National Energy Prime Aviation Services Co. Ltd.)</strong>
+              <span class="sd">Licensed Myanmar aviation fuel import joint venture and underlying beneficiary as assessed by Justice For Myanmar</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Asia Sun Group Company Limited</strong>
+              <span class="sd">Crony conglomerate network assessed by Justice For Myanmar to control NEC Trading LLC</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong><a href="https://search-uk-sanctions-list.service.gov.uk/designations/MYA0067/Individual">Khin Phyu Win</a></strong>
+              <span class="sd">Controller of the Asia Sun Group and Shoon Group network</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> Despite involvement in a <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">USD 109.5 million</a> aviation fuel trade scheme linked to the Asia Sun network, NEC Trading LLC and domestic proxies PP Petroleum Company Limited and Dynamic Wave Company Limited remain unsanctioned by the United States, United Kingdom, European Union, Canada, and Australia as of 1 December 2026. Misclassifying jet fuel under diesel customs codes enables the network to evade sanctions screening and maritime controls.</p>
+        <p><strong>Legal Authorities and Sector Restrictions:</strong> The US August 2023 Executive Order 14014 <a href="https://home.treasury.gov/news/press-releases/jy1701">jet fuel determination</a> authorizes sanctions against any person operating in Myanmar's jet fuel sector, and OFAC's 50 Percent Rule blocks entities in which qualifying direct or indirect ownership of 50 percent or more by one or more blocked persons is established. Control alone does not establish automatic blocking under this rule. Canada introduced aviation fuel export, sale and supply restrictions in January 2023, and <a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html">SOR/2023-228</a> introduced maritime insurance and reinsurance prohibitions for ships carrying aviation fuel to Myanmar, regardless of entity listing status, and the UK pledged new aviation fuel restrictions on <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">23 November 2026</a> following the International Court of Justice genocide ruling.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>26 October 2026:</strong> Justice For Myanmar publishes <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud findings</a> identifying NEC Trading LLC as seller on a December 2024 contract with proxy importer PP Petroleum for fuel specified for loading in Singapore, linking NEC Trading LLC to a Dubai contractual office address and assessing it to be controlled by Asia Sun Group, and calling for coordinated sanctions across the USD 109.5 million misdeclaration scheme.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Investigate UAE corporate registration and beneficial ownership:</strong> Authorities in the United Arab Emirates and partner financial intelligence and law enforcement agencies should obtain corporate registry filings, shareholder disclosures, and bank records for NEC Trading LLC and contract signatory Amalia Shenn, examining links to the Asia Sun and Shoon Group network and proxy importer PP Petroleum Company Limited.</li>
+        <li><strong>Investigate False Customs Declarations and Fuel Loading Records:</strong> Customs administrations, port authorities, and independent storage operators including Royal Vopak at Banyan terminal should scrutinize fuel shipments declared as high speed diesel under tariff code 2710.19.72.00 rather than aviation fuel codes 2710.19.81 and 2710.19.82 when linked to NEC Trading LLC, PP Petroleum, Dynamic Wave, or NEPAS.</li>
+        <li><strong>Impose Coordinated Sanctions on NEC Trading LLC and Proxy Importers:</strong> Sanctions authorities in the United States under the Executive Order 14014 jet fuel sector determination, the United Kingdom, the European Union, Canada, and Australia should coordinate designations against NEC Trading LLC, PP Petroleum Company Limited, Dynamic Wave Company Limited, and NEPAS to prevent the junta from circumventing sanctions through unsanctioned trading companies.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Justice For Myanmar exposes <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> implicating NEC Trading LLC (signed by Vice President Amalia Shenn) and proxy importer PP Petroleum (signed by Chit Htwe) in concealed fuel shipments with Banyan terminal specified as the loading location and linked to a shared Dubai office address in contract records and, in JFM’s assessment, the Asia Sun network.</td>
+          </tr>
+          <tr>
+            <td>December 2024 to November 2025</td>
+            <td>Over <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">843,000 barrels</a> of aviation fuel valued at <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">USD 109.5 million</a> are misdeclared as high speed diesel under tariff code 2710.19.72.00 including three cargoes imported by PP Petroleum with Singapore specified as the loading location worth USD 41.06 million and three cargoes imported by Dynamic Wave worth USD 68.49 million. <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Justice For Myanmar</a> assessed that NEPAS was the underlying buyer in the three transactions involving PP Petroleum valued at USD 41.06 million. Corporate and government records identified NEPAS as the buyer in the Dynamic Wave transactions.</td>
+          </tr>
+          <tr>
+            <td>10 December 2024 to January 2025</td>
+            <td>A <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">sales contract</a> dated 10 December 2024 lists NEC Trading LLC as the supplier to proxy importer PP Petroleum Company Limited and specifies Royal Vopak's Banyan terminal in Singapore as the loading location, appearing in junta import records spanning December 2024 and January 2025.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>The Sentry, <a href="https://thesentry.org/news/the-sentry-welcomes-uk-action-following-icj-genocide-judgment-calls-for-stronger-sanctions-to-cut-aviation-fuel-supplies-to-myanmar-junta/"><em>The Sentry Welcomes UK Action Following ICJ Genocide Judgment, Calls for Stronger Sanctions to Cut Aviation Fuel Supplies to Myanmar Junta</em></a>, 24 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment"><em>JFM welcomes UK pledge for action on aviation fuel following ICJ genocide judgment</em></a>, 24 November 2026.</li>
+        <li>UK Foreign, Commonwealth and Development Office, <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment"><em>UK leads global action with major new measures against Myanmar military following landmark genocide judgment</em></a>, 23 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify"><em>Myanmar junta exposed using trade fraud to conceal aviation fuel imports as airstrikes intensify</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice for Myanmar Calls for New and Coordinated Sanctions on Junta's Aviation Fuel Supply Chain</em></a>, 23 February 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/54-companies-in-asean-have-provided-myanmar-junta-access-to-revenue-aviation-fuel-and-tech-enabling-atrocities"><em>54 companies in ASEAN have provided Myanmar junta access to revenue, aviation fuel and tech, enabling atrocities</em></a>, 24 May 2025.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org.au/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/"><em>Myanmar: 'Reckless' shipments of jet fuel continue as air strikes multiply</em></a>, 9 July 2024.</li>
+        <li>UN Special Rapporteur on the situation of human rights in Myanmar, <a href="https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session56/a-hrc-56-crp-7.pdf"><em>Banking on the Death Trade: How Banks and Governments Enable the Military Junta in Myanmar, A/HRC/56/CRP.7</em></a>, 26 June 2024.</li>
+        <li>Government of Canada, <a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html"><em>Regulations Amending the Special Economic Measures (Burma) Regulations (SOR/2023-228)</em></a>, 8 November 2023 (registered and effective 27 October 2023).</li>
+        <li>US Department of the Treasury, Office of Foreign Assets Control, <a href="https://home.treasury.gov/news/press-releases/jy1701"><em>Treasury Expands Burma-Related Sanctions and Designates Additional Jet Fuel Suppliers in Burma</em></a>, 23 August 2023.</li>
+        <li>Foreign, Commonwealth and Development Office, <a href="https://search-uk-sanctions-list.service.gov.uk/designations/MYA0067/Individual"><em>Khin Phyu Win, UK Sanctions List, MYA0067</em></a>.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>

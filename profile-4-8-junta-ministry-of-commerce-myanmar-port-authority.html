@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 4.8: Junta Ministry of Commerce (Department of Trade) and Myanma Port Authority</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Junta Ministry of Commerce (Department of Trade) and Myanma Port Authority</h1>
+    <div class="entity-aka">Also known as Myanma Port Authority (MPA) and Junta Department of Trade</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>The junta Ministry of Commerce (Department of Trade) and the Myanma Port Authority oversee import licensing and port operations that facilitate aviation fuel imports for the Myanmar military junta. Between December 2024 and November 2025, Justice For Myanmar (JFM) identified six commercial import records covering <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">over 843,000 barrels</a> of aviation fuel (valued at USD 109.5 million) declared as commercial diesel in an apparent effort to circumvent international sanctions. Justice For Myanmar reported that aviation fuel imports <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">more than doubled</a> from 64,562 metric tonnes in 2024 to 140,306 metric tonnes in 2025, citing Myanma Port Authority data. Although these institutions facilitate fuel imports that enable the military junta to conduct airstrikes, both bodies and junta Commerce Minister Tun Ohn <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">remain unsanctioned</a> by the United States, United Kingdom, European Union, Canada, and Australia.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Ministry of Commerce (Department of Trade) and Myanma Port Authority</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>State regulatory department and state port authority under illegal military junta control</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Naypyidaw (Ministry of Commerce) and <a href="https://www.mpa.gov.mm/contact/">No. 10 Pansodan Street, Kyauktada Township, Yangon</a> (Myanma Port Authority), Myanmar</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Tun Ohn (Junta Minister of Commerce), junta Ministry of Transport and Communications leadership, and Myanmar military junta</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>No individual designation identified by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>Following the February 2021 military coup, the Myanmar military seized control of national trade licensing and maritime port administration. The Department of Trade under the junta Ministry of Commerce administers <a href="https://www.myanmartradeportal.gov.mm/en/guide-to-import">import licensing</a>, while the Customs Department administers customs declarations, tariff classification and clearance. The <a href="https://www.mpa.gov.mm/about/">Myanma Port Authority</a> oversees port administration and maritime operations, distinct from physical cargo handling by commercial terminal operators.</p>
+      <p>JFM documents <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">state-sponsored trade fraud</a> involving Department of Trade import licences describing aviation turbine fuel as commercial diesel. The Foreign Exchange Supervisory Committee authorizes foreign exchange and import-related arrangements, with the Department of Trade issuing licences. Records identify proxy companies acting for National Energy Prime Aviation Services Company Limited (NEPAS), particularly in the Dynamic Wave transactions.</p>
+      <p>The Myanma Port Authority oversees port operations at <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">Thilawa port</a> in Yangon, where fuel tankers discharge cargo at commercial terminals for subsequent distribution, including to military users. The final destination of each cargo remains unconfirmed.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+      <h3>Aviation Fuel Deliveries at Thilawa Port (2023 to 2026)</h3>
+      <p>Myanma Port Authority data reported by JFM show that Myanmar jet fuel imports <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">more than doubled</a> from 64,562 metric tonnes in 2024 to 140,306 metric tonnes in 2025, following JFM's correction of the 2025 figure on 24 August 2026. Documented deliveries included cargoes discharged at the Myan Oil terminal in Thilawa port, which falls under Myanma Port Authority jurisdiction.</p>
+      <p>In December 2025, the US-sanctioned oil tanker REEF (now MARIS) arrived at Thilawa carrying <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">approximately 113,000 barrels</a> of Iranian aviation fuel, according to Reuters. The associated November commercial record covered 121,200 barrels valued at USD 15.76 million (approximately USD 15.8 million), with documentation claiming South African diesel origin. Reuters reported that the trade data examined did not support the declared South African fuel trade in 2025. <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Amnesty International</a> documented deliveries and tracking irregularities involving tankers in this network. BARAAWE 1 (formerly HUITONG 78) made documented deliveries in 2023 and 2024, including a probable delivery in May 2024. LS MERCURY (formerly YONG SHENG 56) has one documented delivery on 30–31 July 2024. MARIS (formerly REEF) and NOBLE made deliveries in 2024–2025 and 2025 respectively. Evidence of deceptive vessel movements and Iranian fuel origins varies by vessel and voyage.</p>
+      <h3>Systematic Trade Fraud and Misclassified Import Licenses (2024 to 2025)</h3>
+      <p>Justice For Myanmar obtained internal records from the military junta's Department of Trade identifying six commercial import records covering more than <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">843,000 barrels</a> (valued at USD 109.5 million) between December 2024 and November 2025 under declarations of commercial diesel. These records do not establish six confirmed deliveries. The Foreign Exchange Supervisory Committee meeting of 26 November 2025 and associated letter dated 30 November 2025 document authorizations issued to Dynamic Wave on behalf of NEPAS and instructions for import documentation misdescribing the fuel, according to JFM and Reuters.</p>
+      <p>Pricing in the relevant contracts between <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">USD 129.50 and USD 130</a> per barrel far exceeded regional diesel benchmarks of USD 86 to USD 88 per barrel, and the May 2025 invoice recorded a density of <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">0.795 kilograms</a> per litre, consistent with Jet A1 aviation fuel rather than the applicable diesel specification. These findings support the reported misclassification but do not constitute laboratory verification of every cargo.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Foreign Exchange Supervisory Committee (FESC) and Nyo Saw:</strong> FESC, chaired by Nyo Saw, authorizes foreign currency arrangements and directs the Ministry of Commerce to issue <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">fraudulent import licences</a> falsely describing military aviation fuel as diesel.</li>
+        <li><strong>Tun Ohn:</strong> Serves as junta Minister of Commerce, with ministerial oversight of the Department of Trade's issuance of <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">misclassified aviation fuel</a> import licences. Tun Ohn's personal authorization of individual licences remains unconfirmed.</li>
+        <li><strong>National Energy Prime Aviation Services Company Limited (NEPAS) and Myanma Petrochemical Enterprise (MPE):</strong> JFM identifies NEPAS as the buyer in documented proxy arrangements, while state-owned MPE holds a <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">51 percent stake</a> in NEPAS and Prime Aviation Services Company Limited holds the remaining 49 percent.</li>
+        <li><strong>Asia Sun Group and Shoon Group:</strong> JFM links the network to the <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Myan Oil terminal</a> at Thilawa, owned and operated by Myan Oil Terminal Company Limited, with P.E.I. Energy Pte. Ltd. identified by JFM as beneficial owner. MPA exercises regulatory oversight rather than direct terminal operation.</li>
+        <li><strong>Dynamic Wave, PP Petroleum, Tawan-Oil Trading, and NEC Trading:</strong> Dynamic Wave and PP Petroleum are identified as domestic proxy importers, while Tawan-Oil Trading and NEC Trading are overseas suppliers named in relevant <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">commercial documentation</a>.</li>
+        <li><strong>Shadow Fleet Tankers:</strong> Vessels including MARIS, BARAAWE 1, LS MERCURY, and NOBLE are associated with documented or probable aviation fuel deliveries at terminals within MPA jurisdiction. <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">Reported tracking irregularities and suspected Iranian links</a> vary by vessel and voyage.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Ministry of Commerce (Department of Trade)</strong>
+              <span class="sd">Junta regulatory agency identified in JFM reporting as issuing misclassified fuel import licences</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Port Authority</strong>
+              <span class="sd">Junta port regulator overseeing maritime entry and Thilawa terminal access</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Tun Ohn</strong>
+              <span class="sd">Junta Minister of Commerce overseeing trade licensing operations</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>National Energy Prime Aviation Services (NEPAS)</strong>
+              <span class="sd">Aviation fuel joint venture majority owned by MPE and identified in the procurement network</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Petrochemical Enterprise (MPE)</strong>
+              <span class="sd">State enterprise and majority owner of NEPAS, identified in the procurement network</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Asia Sun Group</strong>
+              <span class="sd">Private conglomerate linked to Thilawa terminal and proxy importers</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> While the United States, United Kingdom, European Union, Canada, and Australia have sanctioned private domestic conglomerates including <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">Asia Sun Group</a>, no individual designations were identified for the Ministry of Commerce, Department of Trade, Myanma Port Authority, Minister Tun Ohn, NEPAS, or MPE. Absence of an individual designation does not exclude applicable ownership, control or transaction restrictions. Despite issuing an August 2023 <a href="https://home.treasury.gov/news/press-releases/jy1701">US jet fuel determination</a>, several key institutions facilitating aviation fuel imports remain unsanctioned by the United States. Subsequent <a href="https://ofac.treasury.gov/recent-actions/20240627">Iran-related US designations</a> have affected vessels and businesses linked to this supply network under separate sanctions authorities. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/myanmar.aspx?lang=eng">Canada</a> introduced aviation fuel export, sale, supply and shipment restrictions on 27 January 2023 and <a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html">maritime insurance and reinsurance restrictions</a> on 27 October 2023, subject to their statutory scope and applicable exceptions.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>October 2026:</strong> Justice For Myanmar published leaked Department of Trade records exposing USD 109.5 million in aviation fuel purchases falsely declared as diesel, with independent corroborating reporting by <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">Reuters</a>. <a href="https://thesentry.org/news/the-sentry-calls-for-coordinated-sanctions-and-enforcement-following-a-justice-for-myanmar-investigation-and-reuters-reporting-on-the-juntas-aviation-fuel-network-and-its-ties-to-iran/">The Sentry</a> subsequently urged coordinated sanctions and customs enforcement.</li>
+        <li><strong>February 2026:</strong> Citing port data (subsequently corrected on 24 August 2026), Justice For Myanmar urged the United States, United Kingdom, European Union, Canada, and Australia to impose <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions</a> on shadow fleet vessels, port terminals, and state aviation fuel entities.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Sanction Military Junta Institutions and Officials Facilitating Aviation Fuel Imports:</strong> The United States, United Kingdom, European Union, Canada, and Australia should impose targeted financial and trade sanctions on the junta Ministry of Commerce, Department of Trade, Minister Tun Ohn, Myanma Port Authority, NEPAS, and MPE.</li>
+        <li><strong>Enact Comprehensive Aviation Fuel Bans:</strong> Governments should adopt statutory prohibitions modeled on Canada's separate aviation fuel supply and maritime insurance restrictions, with additional transit and brokering measures where appropriate and subject to applicable legal scope.</li>
+        <li><strong>Investigate Cross-Border Trade Fraud:</strong> Authorities in Singapore, Thailand, the United Arab Emirates, and South Africa should investigate corporate front companies, falsified certificates of origin, and financial transfers linked to mislabeled Myanmar fuel shipments.</li>
+        <li><strong>Investigate Vessel Movements, Cargo Declarations, and Insurance Coverage:</strong> Flag and port states, classification societies, and maritime insurers should investigate documented tracking irregularities or false cargo declarations and consider registration withdrawal, detention, certification suspension or coverage termination where justified by applicable legal and contractual grounds. Tracking interruption alone does not establish intentional sanctions evasion.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Leaked junta Department of Trade records expose <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify">USD 109.5 million</a> in aviation fuel imports falsely declared as commercial diesel between December 2024 and November 2025.</td>
+          </tr>
+          <tr>
+            <td>24 August 2026</td>
+            <td>JFM corrects the annual import figures in its February publication, reporting that Myanmar's jet fuel imports <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">more than doubled</a> from 64,562 metric tonnes in 2024 to 140,306 metric tonnes in 2025.</td>
+          </tr>
+          <tr>
+            <td>23 February 2026</td>
+            <td>JFM publishes its <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain">coordinated sanctions appeal</a> based on port records and maritime investigations.</td>
+          </tr>
+          <tr>
+            <td>December 2025</td>
+            <td>US-sanctioned tanker REEF (now MARIS) delivers approximately <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/">113,000 barrels</a> of Iranian jet fuel at Thilawa, according to Reuters, distinct from the 121,200 barrels in the November commercial record.</td>
+          </tr>
+          <tr>
+            <td>26 November 2025</td>
+            <td>Foreign Exchange Supervisory Committee meeting authorizes arrangements for Dynamic Wave on behalf of NEPAS, with the associated letter dated 30 November 2025 concerning <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">false aviation fuel import declarations</a>.</td>
+          </tr>
+          <tr>
+            <td>1 February 2021</td>
+            <td>Myanmar military launches an <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">illegal coup d'etat</a>, bringing state institutions including the Ministry of Commerce, Department of Trade, and Myanma Port Authority under military control.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment"><em>JFM Welcomes UK Pledge for Action on Aviation Fuel Following ICJ Genocide Judgment</em></a>, 24 November 2026.</li>
+        <li>The Sentry, <a href="https://thesentry.org/news/the-sentry-calls-for-coordinated-sanctions-and-enforcement-following-a-justice-for-myanmar-investigation-and-reuters-reporting-on-the-juntas-aviation-fuel-network-and-its-ties-to-iran/"><em>The Sentry Calls for Coordinated Sanctions and Enforcement Following a Justice For Myanmar Investigation and Reuters Reporting on the Junta's Aviation Fuel Network and Its Ties to Iran</em></a>, October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/myanmar-junta-exposed-using-trade-fraud-to-conceal-aviation-fuel-imports-as-airstrikes-intensify"><em>Myanmar Junta Exposed Using Trade Fraud to Conceal Aviation Fuel Imports as Airstrikes Intensify</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar Junta's Aviation Fuel Trade Fraud Exposed</em></a>, 26 October 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/justice-for-myanmar-calls-for-new-and-coordinated-sanctions-on-juntas-aviation-fuel-supply-chain"><em>Justice For Myanmar Calls for New and Coordinated Sanctions on Junta's Aviation Fuel Supply Chain</em></a>, 23 February 2026, corrected 24 August 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/"><em>Myanmar: ‘Reckless’ Shipments of Jet Fuel Continue as Air Strikes Multiply</em></a>, 8 July 2024.</li>
+        <li>United States Department of the Treasury, <a href="https://home.treasury.gov/news/press-releases/jy1701"><em>Treasury Expands Burma-Related Sanctions and Designates Additional Jet Fuel Suppliers in Burma</em></a>, 23 August 2023.</li>
+        <li>Reuters, <a href="https://www.reuters.com/business/energy/how-purchases-sanctioned-iranian-jet-fuel-were-disguised-by-myanmar-2026-10-26/"><em>How purchases of sanctioned Iranian jet fuel were disguised by Myanmar</em></a>, 26 October 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet fuel used in deadly air strikes flowing in on ‘ghost ships’ with suspected links to Iran</em></a>, 25 January 2026.</li>
+        <li>Myanmar National Trade Portal, <a href="https://www.myanmartradeportal.gov.mm/en/guide-to-import"><em>Guide to Importing Goods into Myanmar</em></a>.</li>
+        <li>Myanma Port Authority, <a href="https://www.mpa.gov.mm/about/"><em>About</em></a>.</li>
+        <li>Myanma Port Authority, <a href="https://www.mpa.gov.mm/contact/"><em>Contact</em></a>.</li>
+        <li>United States Department of the Treasury, Office of Foreign Assets Control, <a href="https://ofac.treasury.gov/recent-actions/20240627"><em>Iran-related Designations</em></a>, 27 June 2024.</li>
+        <li>Centre for Information Resilience, Myanmar Witness, <a href="https://www.info-res.org/myanmar-witness/reports/tracing-the-damage-and-civilian-impact-of-an-airstrike-in-kyauktaw/"><em>Tracing the damage and civilian impact of an airstrike in Kyauktaw</em></a>.</li>
+        <li>Global Affairs Canada, <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/myanmar.aspx?lang=eng"><em>Canadian sanctions related to Myanmar</em></a>.</li>
+        <li>Government of Canada, <a href="https://gazette.gc.ca/rp-pr/p2/2023/2023-11-08/html/sor-dors228-eng.html"><em>Regulations Amending the Special Economic Measures (Burma) Regulations (SOR/2023-228)</em></a>, 8 November 2023.</li>
+        <li>United Kingdom Foreign, Commonwealth and Development Office, <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment"><em>UK leads global action with major new measures against Myanmar military following landmark genocide judgment</em></a>, 23 November 2026.</li>
+      </ul>
+    </section>
+
+  </div>
+
+</article>
+</body>
+</html>

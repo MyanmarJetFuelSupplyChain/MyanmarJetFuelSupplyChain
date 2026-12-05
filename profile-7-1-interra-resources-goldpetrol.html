@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 7.1: Interra Resources Limited and Goldpetrol Joint Operating Company Inc.</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">Interra Resources Limited and Goldpetrol Joint Operating Company Inc.</h1>
+    <div class="entity-aka">Also known as Interra Resources, Interra (SGX: 5GI), GJOC, and Goldpetrol JOC</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Interra Resources Limited is a Singapore Exchange listed petroleum company holding a 60 percent equity interest in Goldpetrol Joint Operating Company Inc., which operates the Chauk and Yenangyaung oilfields in Magway Region under contracts with Myanma Oil and Gas Enterprise (MOGE). Between January 2021 and the end of 2024, Goldpetrol supplied over <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes">three million barrels</a> of crude oil to MOGE worth over USD 200 million, generating more than <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes">USD 72 million</a> in revenue for Interra. All crude oil extracted by Goldpetrol is delivered to MOGE. Justice For Myanmar and Finance Uncovered documented links between Goldpetrol's crude oil and the production of <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">aviation fuel</a> and diesel for the Myanmar military junta at the Mann Thanbayarkan complex operated by Myanma Petrochemical Enterprise (MPE). Interra's <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf">June 2026 announcement</a> identifies North Petrol Operating Inc., wholly owned by Widepath Holdings Limited, as the holder of the remaining 40 percent interest in Goldpetrol. Previous investigations identified links between Goldpetrol's Chinese co-owner and state arms conglomerate <a href="https://www.financeuncovered.org/stories/the-singapore-listed-company-supplying-myanmars-military-with-oil">NORINCO</a>. Following a <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">joint investigation</a> by Justice For Myanmar and Finance Uncovered in January 2025, trading in Interra shares was suspended on 6 February 2025. On 22 June 2026, Interra entered into a <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf">conditional agreement</a> to sell its 60 percent Myanmar oilfield stake to Sinopetro Holdings Limited for USD 7.75 million, a transaction still awaiting shareholder approval at an extraordinary general meeting as of November 2026. Neither Interra nor Goldpetrol is sanctioned by the United States, United Kingdom, European Union, Canada, or Australia.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>Interra Resources Limited (Singapore ACRA Registration: 197300166Z)<br>Goldpetrol Joint Operating Company Inc. (Panama Registered Joint Venture)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Public limited petroleum exploration and production company incorporated in Singapore (SGX: 5GI) holding a 60 percent interest in Panama registered operator Goldpetrol Joint Operating Company Inc. via British Virgin Islands subsidiaries Goldwater Company Limited and Goldwater Indonesia Inc.</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>1 Grange Road, #05-04 Orchard Building, Singapore 239693 (Interra Resources Limited)<br>Panama with Myanmar branch operations at Chauk and Yenangyaung oilfields, Magway Region (Goldpetrol Joint Operating Company Inc.)</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>Ng Soon Kai (Executive Chairman), Loh Yu Jun, Dr. Khoo Chun Leng William, Tong Miin (Interra Board of Directors)<br>60 percent indirectly held by Interra Resources Limited and 40 percent held by <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf">North Petrol Operating Inc.</a> (Goldpetrol Joint Operating Company Inc. ownership)</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>Not sanctioned by the United States, United Kingdom, European Union, Canada, or Australia as of 1 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>Goldpetrol Joint Operating Company Inc. extracts domestic crude oil from the Chauk and Yenangyaung fields in Myanmar's Magway Region and delivers all crude oil produced to Myanma Oil and Gas Enterprise (MOGE) under Improved Petroleum Recovery Contracts valid through <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">April 2028</a>. Justice For Myanmar and Finance Uncovered traced crude oil supplied to MOGE to the Mann Thanbayarkan petrochemical complex operated by Myanma Petrochemical Enterprise (MPE), which produces <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">aviation turbine fuel</a> and diesel.</p>
+      <p>Myanmar's domestic aviation fuel production increased by <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">174 percent</a> in the first quarter of 2022 compared with the same period in 2021. Leaked military transport records document military trucks delivering Jet A-1 aviation fuel from Mann Thanbayarkan directly to air bases in Meikhtila, Hmawbi, Nay Pyi Taw, Taungoo, and Monywa, supporting aerial bombardments against civilians.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+
+      <h3>Proposed Sale of Myanmar Oilfield Interests to Sinopetro Holdings</h3>
+      <p>On 22 June 2026, Interra Resources Limited announced that its subsidiary Goldwater Company Limited signed a <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf">conditional sale agreement</a> to sell Goldwater Indonesia Inc., which holds Interra's 60 percent participating interests in the Chauk and Yenangyaung oilfield contracts and its 60 percent equity interest in Goldpetrol Joint Operating Company Inc., to Sinopetro Holdings Limited for USD 7.75 million, comprising USD 5.75 million in purchase consideration plus a USD 2 million remittance from Goldpetrol. Following an <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf">internal restructuring</a> in January 2026, the <a href="https://interraresources.com/businesses/">proposed divestment</a> awaited shareholder approval at an extraordinary general meeting as of November 2026, while Interra's shares remained <a href="https://interraresources.com/about/">suspended from trading</a> on the SGX.</p>
+
+      <h3>Production Volumes, Revenues, and Ongoing Field Operations</h3>
+      <p>Between January 2021 and the end of 2024, Goldpetrol supplied over <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes">three million barrels</a> of crude oil to Myanma Oil and Gas Enterprise (MOGE), generating more than <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes">USD 72 million</a> in revenue for Interra. Output across the Magway Region fields reached just under <a href="https://www.financeuncovered.org/stories/the-singapore-listed-company-supplying-myanmars-military-with-oil">855,000 barrels</a> in 2022 and <a href="https://links.sgx.com/FileOpen/Interra%20SR%202025.ashx?App=Announcement&amp;FileID=883847">753,730 barrels</a> in financial year 2025. Interra reported total revenue of <a href="https://links.sgx.com/FileOpen/Unaudited%20Results%20FY2025.ashx?App=Announcement&amp;FileID=876839">USD 11.95 million</a> for the 2025 financial year.</p>
+
+      <h3>Improved Petroleum Recovery Contracts and Payment Channels</h3>
+      <p>Goldpetrol operates the fields under Improved Petroleum Recovery Contracts with MOGE running through <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">April 2028</a>, delivering <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">39 percent</a> of crude production directly to MOGE as baseline payment between 2021 and 2023 plus taxes, royalties, and domestic market obligations from the remaining 61 percent shareable portion, while MOGE pays Goldpetrol in cash for its net share. MOGE paid Goldpetrol over <a href="https://www.financeuncovered.org/stories/the-singapore-listed-company-supplying-myanmars-military-with-oil">USD 11 million</a> via Myanma Foreign Trade Bank between February and May 2022. In February 2025, Interra stated that MOGE was making payments through an <a href="https://www.justiceformyanmar.org/press-releases/jfm-replies-to-interra-resources-response-to-sgx-queries-about-report-into-companys-complicity-in-war-crimes">undisclosed Myanmar bank</a> that the company believed was not subject to sanctions.</p>
+
+      <h3>Corporate Structure and Historical Links to NORINCO</h3>
+      <p>Interra holds its 60 percent stake via British Virgin Islands entities Goldwater Company Limited and Goldwater Indonesia Inc. Interra's <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf">June 2026 announcement</a> identifies North Petrol Operating Inc., formerly Geopetrol Singu Inc., as the holder of the remaining 40 percent interest in Goldpetrol. North Petrol Operating Inc. is wholly owned by Widepath Holdings Limited. <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">Previous investigations</a> documented links between Goldpetrol's Chinese co-owner, China ZhenHua Oil Co. Ltd., and <a href="https://www.financeuncovered.org/stories/the-singapore-listed-company-supplying-myanmars-military-with-oil">NORINCO</a>.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Myanma Oil and Gas Enterprise (MOGE):</strong> State oil enterprise and mandatory buyer of all crude oil under contracts valid through <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">April 2028</a>.</li>
+        <li><strong>Myanma Petrochemical Enterprise (MPE):</strong> State refining entity that processes Goldpetrol crude into <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">aviation fuel</a> and diesel at the Mann Thanbayarkan complex for military air operations.</li>
+        <li><strong>North Petrol Operating Inc. and NORINCO:</strong> Interra identifies <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf">North Petrol Operating Inc.</a> as the holder of the remaining 40 percent interest in Goldpetrol. Investigations published in January 2025 documented historical ownership links to <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">NORINCO</a>.</li>
+        <li><strong>Sinopetro Holdings Limited:</strong> British Virgin Islands company identified as the prospective purchaser in the <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf">conditional agreement</a> signed on 22 June 2026. Its shareholders are Widepath Holdings Limited, BST Petroleum Technology Limited, and Universal Energy Services Co., Ltd.</li>
+        <li><strong>Myanma Foreign Trade Bank (MFTB) and Myanma Economic Bank (MEB):</strong> State banks linked to MOGE payments. MOGE transferred over <a href="https://www.financeuncovered.org/stories/the-singapore-listed-company-supplying-myanmars-military-with-oil">USD 11 million</a> to Goldpetrol through MFTB in 2022. Justice For Myanmar subsequently identified <a href="https://www.justiceformyanmar.org/press-releases/jfm-replies-to-interra-resources-response-to-sgx-queries-about-report-into-companys-complicity-in-war-crimes">MEB as a possible alternative bank</a>, although its involvement in Goldpetrol payments remains unconfirmed.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>Interra Resources Limited</strong>
+              <span class="sd">Singapore listed petroleum company holding a 60 percent participating interest in Goldpetrol Joint Operating Company Inc.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Goldpetrol Joint Operating Company Inc.</strong>
+              <span class="sd">Panama registered operator of the Chauk and Yenangyaung oilfields in Magway Region under contracts with MOGE.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Oil and Gas Enterprise (MOGE)</strong>
+              <span class="sd">State oil enterprise controlled by the military junta subject to an EU asset freeze and a US financial services directive.</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Petrochemical Enterprise (MPE)</strong>
+              <span class="sd">State enterprise refining Goldpetrol crude into aviation fuel at the Mann Thanbayarkan complex.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Myanma Foreign Trade Bank (MFTB)</strong>
+              <span class="sd">State bank used to route over USD 11 million in MOGE oil payments to Goldpetrol in 2022.</span>
+            </td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="check">&#10003;</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong><a href="https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-285/section-sched737747.html">Myanma Economic Bank (MEB)</a></strong>
+              <span class="sd">State financial institution identified as a possible alternative bank for MOGE payments following sanctions on MFTB.</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="check">&#10003;</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>The US restriction on Myanma Oil and Gas Enterprise is a prohibition on specified financial services rather than a full blocking designation.</p>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> Neither Interra Resources Limited nor Goldpetrol Joint Operating Company Inc. is designated in the United States, United Kingdom, European Union, Canada, or Australia.</p>
+        <p>Furthermore, while the European Union imposed an asset freeze on MOGE in February 2022 and the United States issued a <a href="https://ofac.treasury.gov/recent-actions/20231031">financial services directive</a> against MOGE in October 2023, neither jurisdiction has designated MPE, which refines Goldpetrol crude into military aviation fuel. In February 2025, Interra declined to identify the Myanmar bank through which it received payments from MOGE.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>29 May 2025:</strong> International barrister Dr. Felicity Gerry KC criticized Interra's legal review for failing to address its <a href="https://www.business-humanrights.org/en/latest-news/singapore-petroleum-company-alleged-to-have-links-to-the-junta-in-breach-of-sanctions-while-myanmar-companies-are-internationally-sanctioned-co-denies-allegations/">broader international legal and human rights responsibilities</a>.</li>
+        <li><strong>24 May 2025:</strong> Justice For Myanmar published its regional report documenting that Goldpetrol supplied over <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes">three million barrels</a> of oil worth over USD 200 million since January 2021, calling for targeted sanctions and SGX delisting.</li>
+        <li><strong>12 February 2025:</strong> Justice For Myanmar published a formal rebuttal to Interra's regulatory disclosures, detailing constructive knowledge of military aviation fuel use and potential <a href="https://www.justiceformyanmar.org/press-releases/jfm-replies-to-interra-resources-response-to-sgx-queries-about-report-into-companys-complicity-in-war-crimes">criminal liability</a> for corporate leadership.</li>
+        <li><strong>29 January 2025:</strong> Justice For Myanmar and Finance Uncovered released their joint investigation and filed a <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">whistleblower submission</a> with SGX RegCo, prompting regulatory queries and a subsequent trading suspension on 6 February 2025.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Designate Interra Resources, Goldpetrol, and MPE:</strong> Governments in the United States, United Kingdom, European Union, Canada, and Australia should impose targeted sanctions on Interra Resources Limited, Goldpetrol Joint Operating Company Inc., and Myanma Petrochemical Enterprise to sever revenue and domestic refining support for the Myanmar military.</li>
+        <li><strong>Require Human Rights Safeguards for Interra's Withdrawal from Myanmar:</strong> Singapore Exchange Regulation should require Interra Resources to publicly disclose the Myanmar bank handling MOGE payments and verify that any divestment to Sinopetro Holdings Limited includes human rights due diligence rather than transferring military fuel infrastructure without safeguards.</li>
+        <li><strong>Scrutinize Transfer to Sinopetro Holdings Limited:</strong> Sanctions authorities and financial institutions should investigate the beneficial ownership and payment structures behind the proposed USD 7.75 million transfer of Interra's 60 percent interest in Goldpetrol to prevent sanctions evasion or uninterrupted crude deliveries to MOGE.</li>
+        <li><strong>Address NORINCO's Role in Arms and Fuel Supplies to the Military Junta:</strong> Governments and institutional investors should investigate the current ownership of North Petrol Operating Inc. and its historical links to NORINCO, including any continuing involvement of NORINCO in crude oil supplies to the Myanmar military junta.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>16 November 2026</td>
+            <td>Interra Resources submits its third quarter operational update to the Singapore Exchange while its shares remain suspended from trading and its proposed Myanmar divestment awaits shareholder approval.</td>
+          </tr>
+          <tr>
+            <td>22 June 2026</td>
+            <td>Goldwater Company Limited signs a <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf">conditional sale agreement</a> to sell Goldwater Indonesia Inc., which holds Interra's Myanmar oilfield contract interests and its 60 percent equity interest in Goldpetrol, to Sinopetro Holdings Limited for a total transaction value of USD 7.75 million.</td>
+          </tr>
+          <tr>
+            <td>7 January 2026</td>
+            <td>Interra <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf">transfers its entire equity interest in Goldwater Indonesia Inc.</a> to its wholly owned subsidiary Goldwater Company Limited.</td>
+          </tr>
+          <tr>
+            <td>29 May 2025</td>
+            <td>International barrister Dr. Felicity Gerry KC criticizes Interra's legal review for failing to address its <a href="https://www.business-humanrights.org/en/latest-news/singapore-petroleum-company-alleged-to-have-links-to-the-junta-in-breach-of-sanctions-while-myanmar-companies-are-internationally-sanctioned-co-denies-allegations/">broader international legal and human rights responsibilities</a>.</td>
+          </tr>
+          <tr>
+            <td>24 May 2025</td>
+            <td>Justice For Myanmar publishes updated regional findings showing Goldpetrol supplied over <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes">three million barrels</a> of crude oil worth over USD 200 million since January 2021.</td>
+          </tr>
+          <tr>
+            <td>15 May 2025</td>
+            <td>Interra announces <a href="https://www.business-humanrights.org/en/latest-news/singapore-petroleum-company-alleged-to-have-links-to-the-junta-in-breach-of-sanctions-while-myanmar-companies-are-internationally-sanctioned-co-denies-allegations/">its external legal adviser found no breach of U.S. or EU sanctions</a>, without releasing the full legal opinion.</td>
+          </tr>
+          <tr>
+            <td>12 February 2025</td>
+            <td>Justice For Myanmar publishes a <a href="https://www.justiceformyanmar.org/press-releases/jfm-replies-to-interra-resources-response-to-sgx-queries-about-report-into-companys-complicity-in-war-crimes">formal rebuttal</a> challenging Interra's SGX disclosures and detailing corporate complicity risks.</td>
+          </tr>
+          <tr>
+            <td>6 February 2025</td>
+            <td>Interra Resources <a href="https://www.justiceformyanmar.org/press-releases/jfm-replies-to-interra-resources-response-to-sgx-queries-about-report-into-companys-complicity-in-war-crimes">suspends trading</a> in its shares following SGX queries concerning its business with MOGE and compliance with international sanctions.</td>
+          </tr>
+          <tr>
+            <td>29 January 2025</td>
+            <td>Justice For Myanmar and Finance Uncovered publish their <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar">joint investigation</a> and submit a whistleblower filing to SGX RegCo.</td>
+          </tr>
+          <tr>
+            <td>21 June 2023</td>
+            <td>The United States <a href="https://ofac.treasury.gov/recent-actions/20230621">sanctions Myanma Foreign Trade Bank</a> (MFTB), which previously processed MOGE payments to Goldpetrol.</td>
+          </tr>
+          <tr>
+            <td>February to May 2022</td>
+            <td>MOGE transfers over <a href="https://www.financeuncovered.org/stories/the-singapore-listed-company-supplying-myanmars-military-with-oil">USD 11 million</a> to Goldpetrol through Myanma Foreign Trade Bank.</td>
+          </tr>
+          <tr>
+            <td>16 July 2021</td>
+            <td>Interra reaches an agreement with MOGE to <a href="https://www.justiceformyanmar.org/press-releases/jfm-replies-to-interra-resources-response-to-sgx-queries-about-report-into-companys-complicity-in-war-crimes">resume operations</a> at Chauk and Yenangyaung following a post-coup suspension during Civil Disobedience Movement protests.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Business and Human Rights Centre, <a href="https://www.business-humanrights.org/en/latest-news/myanmar-interra-sells-stake-in-oil-project-to-chinese-linked-companies-after-sanctions-pressure/"><em>Myanmar: Interra Resources Divests Its 60% Stake to Chinese Company Sinopetro Holdings, Citing an Unfavorable Operating Environment</em></a>, 3 July 2026.</li>
+        <li>Interra Resources Limited, <a href="https://interraresources.com/WP/wp-content/uploads/2026/06/2026-06-22-SG2606220THRRH3X-Entry-into-CSPA-for-the-Proposed-Disposal-of-GII.pdf"><em>Entry into Conditional Sale and Purchase Agreement for the Proposed Disposal of Goldwater Indonesia Inc.</em></a>, 22 June 2026.</li>
+        <li>Business and Human Rights Centre, <a href="https://www.business-humanrights.org/en/latest-news/singapore-petroleum-company-alleged-to-have-links-to-the-junta-in-breach-of-sanctions-while-myanmar-companies-are-internationally-sanctioned-co-denies-allegations/"><em>Singapore: Petroleum company alleged to have links with Myanmar Junta in breach of international sanctions, co. denies allegations</em></a>, 29 May 2025.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/companies-in-asean-fuelling-myanmar-juntas-international-crimes"><em>Companies in ASEAN fuelling Myanmar junta's international crimes</em></a>, 24 May 2025.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-replies-to-interra-resources-response-to-sgx-queries-about-report-into-companys-complicity-in-war-crimes"><em>JFM Replies to Interra Resources' Response to SGX Queries About Report into Company's Complicity in War Crimes</em></a>, 12 February 2025.</li>
+        <li>Finance Uncovered, <a href="https://www.financeuncovered.org/stories/the-singapore-listed-company-supplying-myanmars-military-with-oil"><em>Exposed: The Singapore Company Supplying Oil to the Myanmar Military's War Machine</em></a>, 29 January 2025.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-singapore-listed-company-fuelling-war-crimes-in-myanmar"><em>The Singapore-Listed Company Fuelling War Crimes in Myanmar</em></a>, 29 January 2025.</li>
+        <li>Interra Resources Limited, <a href="https://links.sgx.com/FileOpen/Interra%20SR%202025.ashx?App=Announcement&amp;FileID=883847"><em>Sustainability Report for the Year Ended 31 December 2025</em></a>, 2026.</li>
+        <li>Interra Resources Limited, <a href="https://links.sgx.com/FileOpen/Unaudited%20Results%20FY2025.ashx?App=Announcement&amp;FileID=876839"><em>Unaudited Results for the Financial Year Ended 31 December 2025</em></a>, 27 February 2026.</li>
+        <li>Interra Resources Limited, <a href="https://interraresources.com/businesses/"><em>Our Businesses</em></a>, accessed 5 December 2026.</li>
+        <li>Interra Resources Limited, <a href="https://interraresources.com/about/"><em>About Us</em></a>, accessed 5 December 2026.</li>
+        <li>Government of Canada, <a href="https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-285/section-sched737747.html"><em>Special Economic Measures (Myanmar) Regulations</em></a>, Schedule, Part 1, accessed 5 December 2026.</li>
+        <li>United States Department of the Treasury, Office of Foreign Assets Control, <a href="https://ofac.treasury.gov/recent-actions/20230621"><em>Burma-related Designations</em></a>, 21 June 2023.</li>
+        <li>US Department of the Treasury, Office of Foreign Assets Control, <a href="https://ofac.treasury.gov/recent-actions/20231031"><em>Burma-related Designations and Issuance of Burma-related Directive 1</em></a>, 31 October 2023.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>

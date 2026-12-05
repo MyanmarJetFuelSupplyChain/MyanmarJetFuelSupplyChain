@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile 5.4: BB Energy (Asia) Pte. Ltd.</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --amber-border: #b45309;
+    --amber-bg: #fffbeb;
+    --amber-line: #fde68a;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #e9edf2;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article.page {
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    box-shadow: 0 6px 28px rgba(11, 19, 32, 0.09);
+  }
+
+  /* Institutional Dossier Masthead */
+  header.entity-block {
+    background-color: var(--navy-deep);
+    color: #ffffff;
+    padding: 34px 52px 32px 52px;
+    border-bottom: 5px solid var(--crimson);
+  }
+
+  .taxonomy-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+
+  h1.entity-name {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+    color: #ffffff;
+  }
+
+  div.entity-aka {
+    font-size: 0.96rem;
+    color: #cbd5e1;
+    font-weight: 400;
+  }
+
+  /* Main Dossier Content Area */
+  .dossier-body {
+    padding: 40px 52px 52px 52px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Executive Summary Panel */
+  section.summary {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    border-left: 5px solid var(--crimson);
+    padding: 22px 28px;
+    margin-bottom: 34px;
+  }
+
+  section.summary h2 {
+    border-bottom: 1px solid var(--border-mid);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+  }
+
+  section.summary h2::before {
+    display: none;
+  }
+
+  section.summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--navy-deep);
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--navy-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 24px 0 8px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--border-strong);
+  }
+
+  p {
+    margin: 0 0 14px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:hover {
+    color: var(--crimson-bright);
+  }
+
+  /* Identification Specification Grid */
+  table.id-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 0.93rem;
+  }
+
+  table.id-table th,
+  table.id-table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.id-table tr:last-child th,
+  table.id-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.id-table th {
+    width: 28%;
+    background-color: var(--bg-header-tint);
+    color: var(--navy-deep);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    border-right: 1px solid var(--border-mid);
+  }
+
+  table.id-table td {
+    color: var(--slate-text);
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Data, Sanctions & Timeline Tables */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 18px 0;
+    font-size: 0.91rem;
+    border: 1px solid var(--border-strong);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.data-table thead th {
+    background-color: var(--navy);
+    color: #ffffff;
+    font-size: 0.81rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 13px;
+    border-right: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  table.data-table thead th:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border-light);
+    border-right: 1px solid var(--border-light);
+    vertical-align: top;
+  }
+
+  table.data-table tbody td:last-child {
+    border-right: none;
+  }
+
+  table.data-table tbody tr:nth-child(even) {
+    background-color: var(--bg-tint);
+  }
+
+  table.sanctions-table th:not(:first-child),
+  table.sanctions-table td:not(:first-child) {
+    text-align: center;
+    width: 10.5%;
+    vertical-align: middle;
+  }
+
+  .check {
+    color: var(--crimson-bright);
+    font-weight: 700;
+    font-size: 1.08rem;
+  }
+
+  .dash {
+    color: #94a3b8;
+    font-weight: 600;
+  }
+
+  .sd {
+    display: block;
+    font-size: 0.83rem;
+    color: var(--slate-muted);
+    font-weight: 400;
+    margin-top: 3px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  /* Bullet Lists & Sources */
+  ul {
+    margin: 0 0 14px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 11px;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  li:last-child {
+    margin-bottom: 0;
+  }
+
+  ul.sources-list {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+  }
+
+  ul.sources-list li {
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid var(--border-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Sanctions Gap Analysis Box */
+  div.gap-highlight {
+    background-color: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-left: 5px solid var(--amber-border);
+    padding: 18px 22px;
+    margin-top: 16px;
+    font-size: 0.93rem;
+  }
+
+  div.gap-highlight p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  div.gap-highlight p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Dossier Footer */
+  footer.dossier-footer {
+    background-color: var(--bg-header-tint);
+    border-top: 1px solid var(--border-mid);
+    padding: 16px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  /* Print Optimization */
+  @media print {
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    article.page {
+      border: none;
+      box-shadow: none;
+      max-width: 100%;
+    }
+    header.entity-block {
+      padding: 24px 36px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .dossier-body {
+      padding: 28px 36px;
+    }
+    section.summary,
+    div.gap-highlight,
+    table.data-table thead th,
+    table.id-table th {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section,
+    tr,
+    div.gap-highlight {
+      break-inside: avoid;
+    }
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    footer.dossier-footer {
+      padding: 12px 36px;
+    }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <header class="entity-block">
+    <div class="taxonomy-strip">
+      <span>Current as of 1 December 2026</span>
+    </div>
+    <h1 class="entity-name">BB Energy (Asia) Pte. Ltd.</h1>
+    <div class="entity-aka">Official registration: B.B. Energy (Asia) Pte. Ltd. (<a href="https://www.elitigation.sg/gd/s/2004_SGHC_63">formerly Virginia Oil Trading Pte Ltd</a>)</div>
+  </header>
+
+  <div class="dossier-body">
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>BB Energy (Asia) Pte. Ltd. is the Singapore trading subsidiary of BB Energy, a privately held energy trading group headquartered in Dubai. Amnesty International identified the company as the <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">penultimate seller</a> in 2023 in at least three of seven aviation fuel shipments that transited Viet Nam before reaching Myanmar. Amnesty International identified Hai Linh Co. Ltd., the operator of <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Cai Mep Petroleum Terminal</a>, as one of the Vietnamese companies involved in the wider aviation fuel supply chain. The specific counterparties in each BB Energy transaction remain unconfirmed. Although available records do not establish whether the company knew the fuel was bound for Myanmar, the <a href="https://www.ohchr.org/sites/default/files/GuidingPrinciplesBusinessHR_EN.pdf">United Nations Guiding Principles on Business and Human Rights</a> establish a corporate responsibility to assess and address adverse human rights impacts associated with its business relationships. BB Energy (Asia) Pte. Ltd. did not respond to requests for comment, has not been identified in subsequent published investigations into Myanmar's aviation fuel supply chain, and remains unsanctioned as of 1 December 2026.</p>
+    </section>
+
+    <section>
+      <h2>Identification</h2>
+      <table class="id-table">
+        <tbody>
+          <tr>
+            <th>Full name:</th>
+            <td>B.B. Energy (Asia) Pte. Ltd. (also styled as BB Energy (Asia) Pte. Ltd.)</td>
+          </tr>
+          <tr>
+            <th>Entity type:</th>
+            <td>Private company limited by shares, regional Asian trading subsidiary of the BB Energy group</td>
+          </tr>
+          <tr>
+            <th>Registration / HQ:</th>
+            <td>Singapore (ACRA UEN <a href="https://www.companies.sg/business/198900171E/B-B-ENERGY-ASIA-PTE-LTD">198900171E</a>, incorporated 14 January 1989), 3 Temasek Avenue, #32-02 Centennial Tower, Singapore 039190. Consolidating parent group headquartered at Unit S2102, Level 21, Emirates Financial Towers, Dubai International Financial Centre, Dubai, United Arab Emirates. BB Energy Holdings N.V. in Curaçao is the holding company for the group's international oil and gas trading subsidiaries</td>
+          </tr>
+          <tr>
+            <th>Key personnel / owners:</th>
+            <td>BB Energy identifies the Bassatne family as its ultimate owners through their respective investment vehicles. BB Energy Group Holding Ltd. is the consolidating parent entity. The group's <a href="https://www.bbenergy.com/wp-content/uploads/2026/06/BBE-Company-Profile-2026.pdf">2026 corporate profile</a> states that no individual ultimate beneficial owner holds more than 15 percent. BB Energy's 2026 corporate profile identifies Bahaeddine Bassatne as Executive Chairman and Founder and Mohamed Bassatne as Group Chief Executive Officer.</td>
+          </tr>
+          <tr>
+            <th>Designation status:</th>
+            <td>No direct Myanmar-related sanctions designation identified in the United States, United Kingdom, European Union, Canada, or Australia</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>1. Role in the Aviation Fuel Supply Chain</h2>
+      <p>BB Energy (Asia) Pte. Ltd. operated as an upstream <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">commodity trader</a> in the aviation fuel supply chain delivering fuel to Myanmar in 2023. Following the exit of direct multinational suppliers in late 2022, Myanmar importers routed aviation fuel through intermediary storage facilities in Southeast Asia to obscure cargo origin. During 2023, at least seven shipments totaling at least <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">67 kilotonnes</a> of aviation fuel transited Viet Nam before offloading at the Thilawa terminal in Yangon.</p>
+      <p>In at least three of those seven shipments, BB Energy (Asia) Pte. Ltd. acted as the <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">intermediary seller</a> immediately preceding the Vietnamese buyer. Amnesty International identified Vietnamese companies, including <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Hai Linh Co. Ltd.</a>, as participants in the wider supply chain. <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">All seven documented shipments</a> were delivered to the former Puma Energy terminal at Thilawa, which had links to companies involved in military aviation fuel distribution.</p>
+      <p>Under the United Nations Guiding Principles on Business and Human Rights, a global energy trader selling aviation fuel into a regional transit hub has a responsibility to conduct <a href="https://www.ohchr.org/sites/default/files/GuidingPrinciplesBusinessHR_EN.pdf">human rights due diligence</a> and seek to prevent or mitigate adverse human rights impacts associated with its business activities and relationships. In addition, the August 2023 United States <a href="https://home.treasury.gov/news/press-releases/jy1701">sector determination</a> under Executive Order 14014 authorizes sanctions against foreign persons determined to operate in Myanmar's jet fuel sector. BB Energy (Asia) Pte. Ltd. did not respond to human rights inquiries regarding its 2023 sales and has not been identified in subsequent published investigations into Myanmar's aviation fuel supply chain.</p>
+    </section>
+
+    <section>
+      <h2>2. Evidence</h2>
+      <h3>Subsequent Aviation Fuel Supply Chain Developments</h3>
+      <p>Further Myanmar aviation fuel transactions involving BB Energy (Asia) Pte. Ltd. after 2023 remain unconfirmed. Subsequent 2024 shipments through the Cai Mep Petroleum Terminal on 14 January and 29 February 2024 involved <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">different traders</a> as penultimate sellers. By mid 2024, Myanmar military procurement shifted to <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">shadow fleet</a> tankers linked to Iran and <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> schemes using proxy importers in Myanmar, Thailand, and the United Arab Emirates. Whether BB Energy adopted enhanced end use controls or changed its sales policies following Amnesty International's January 2024 investigation remains unconfirmed.</p>
+      <h3>2023 Viet Nam Transshipment Sales</h3>
+      <p>Amnesty International's examination of Vietnamese customs records from 2023 identified BB Energy (Asia) Pte. Ltd. as the <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">penultimate seller</a> in at least three of the seven aviation fuel shipments that transited Viet Nam before reaching Myanmar. Across April, May, June, July, August, and December 2023, seven maritime shipments totaling at least <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">67 kilotonnes</a> of aviation fuel loaded at the Cai Mep Petroleum Terminal near Ho Chi Minh City and discharged at the Thilawa terminal in Yangon.</p>
+      <p>Amnesty International identified <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Hai Linh Co. Ltd.</a> as one of the Vietnamese buyers involved in the wider supply chain. The published findings do not establish the specific buyer in each transaction involving BB Energy. Amnesty International's published findings do not identify which individual shipments involved BB Energy (Asia) Pte. Ltd. or the aggregate quantity of fuel sold by the company, and BB Energy did not respond to requests for comment prior to publication.</p>
+    </section>
+
+    <section>
+      <h2>3. Key Relationships</h2>
+      <ul>
+        <li><strong>Hai Linh Co. Ltd. (Cai Mep Petroleum Terminal):</strong> The Vietnamese company that owns and operates the <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">Cai Mep Petroleum Terminal</a> near Ho Chi Minh City. Amnesty International identified Hai Linh Co. Ltd. as a participant in the wider aviation fuel supply chain. Its specific transactions with BB Energy remain unconfirmed.</li>
+        <li><strong>Myan Oil Terminal Company Limited (Thilawa Port):</strong> The Yangon port facility where all seven 2023 Viet Nam transited shipments <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">offloaded cargo</a>. According to Amnesty International, following Puma Energy's departure in December 2022, management of the terminal was transferred to a joint venture between Shoon Energy Thilawa Terminal Co. Ltd. and state owned Myanma Petrochemical Enterprise.</li>
+        <li><strong>CNOOC Trading (Singapore) Pte. Ltd.:</strong> Commodity trader identified by Amnesty International as the penultimate seller in a <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">February 2024 aviation fuel transaction</a> involving onward supply to Myanmar.</li>
+        <li><strong>BB Energy Group Affiliates (Dubai, London, and Houston):</strong> Consolidating parent <a href="https://www.bbenergy.com/wp-content/uploads/2026/06/BBE-Company-Profile-2026.pdf">BB Energy Group Holding Ltd.</a> in the Dubai International Financial Centre oversees global trading offices including <a href="https://find-and-update.company-information.service.gov.uk/company/04511776">B.B. Energy Trading Limited</a> in London (Company Number 04511776), BB Energy (Gulf) FZCO in Dubai, and BB Energy USA LLC in Houston, establishing a corporate presence in the United Kingdom and United States. The involvement of these affiliates in the documented 2023 Myanmar aviation fuel transactions remains unconfirmed.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Designation Status</h2>
+      <table class="data-table sanctions-table">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>US</th>
+            <th>UK</th>
+            <th>EU</th>
+            <th>Canada</th>
+            <th>Australia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>BB Energy (Asia) Pte. Ltd.</strong>
+              <span class="sd">Singapore trading subsidiary of BB Energy, penultimate seller in at least three 2023 Viet Nam transited shipments</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong><a href="https://www.bbenergy.com/wp-content/uploads/2026/06/BBE-Company-Profile-2026.pdf">BB Energy Group Holding Ltd.</a></strong>
+              <span class="sd">Dubai International Financial Centre consolidating parent entity of the BB Energy group</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+          <tr>
+            <td>
+              <strong><a href="https://find-and-update.company-information.service.gov.uk/company/04511776">B.B. Energy Trading Limited</a></strong>
+              <span class="sd">London registered United Kingdom trading subsidiary (Company Number 04511776)</span>
+            </td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+            <td><span class="dash">-</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>The table records direct sanctions designations. Restrictions may also apply to companies under applicable ownership and control provisions.</p>
+      <div class="gap-highlight">
+        <p><strong>The Central Sanctions Gap:</strong> No direct Myanmar-related sanctions designation has been identified for the three BB Energy group entities listed above. Under United States Executive Order 14014 and the August 2023 <a href="https://home.treasury.gov/news/press-releases/jy1701">sector determination</a>, US authorities may designate foreign persons determined to operate in Myanmar's jet fuel sector, including those involved in indirect aviation fuel supplies. The documented transactions raise questions concerning the adequacy of corporate human rights due diligence. Amnesty International did not establish whether BB Energy knew the fuel's final destination. Although the United Kingdom announced plans on 23 November 2026 to ban <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">aviation fuel</a> exports and supply to Myanmar, comprehensive multilateral prohibitions covering third country intermediaries remain unimplemented.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Advocacy Interventions to Date</h2>
+      <ul>
+        <li><strong>30 November 2026:</strong> Amnesty International called on governments worldwide to <a href="https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/">suspend shipments</a> of aviation fuel to Myanmar following renewed deadly military air strikes against civilians.</li>
+        <li><strong>24 November 2026:</strong> <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment">Justice For Myanmar</a> welcomed the United Kingdom's commitment to introduce aviation fuel restrictions and called for additional targeted sanctions on companies involved in the military junta's aviation fuel supply chain.</li>
+        <li><strong>26 October 2026:</strong> Justice For Myanmar exposed military linked <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> networks disguising jet fuel imports as diesel and called for comprehensive international bans on the military junta's fuel supplies.</li>
+        <li><strong>8 July 2024:</strong> Amnesty International published <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">further findings</a> concerning aviation fuel supplies to Myanmar, identifying Sahara Energy and CNOOC Trading as participants in two documented transactions in early 2024 and renewing its calls for restrictions on aviation fuel supplies to Myanmar.</li>
+        <li><strong>31 January 2024:</strong> Amnesty International publicly identified BB Energy (Asia) Pte. Ltd. as the <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">penultimate seller</a> in at least three 2023 shipments transiting Viet Nam and contacted the company for comment, receiving no response.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Recommended Actions</h2>
+      <ul>
+        <li><strong>Request Public Disclosure from BB Energy:</strong> Write to BB Energy (Asia) Pte. Ltd. in Singapore and BB Energy Group Holding Ltd. in Dubai to request disclosure of their 2023 <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">due diligence</a> procedures, end use verification controls, and current policies concerning aviation fuel sales to intermediaries and measures to prevent indirect supplies to the Myanmar military junta.</li>
+        <li><strong>Submit Regulatory Referrals to US and UK Authorities:</strong> Submit the documented findings concerning BB Energy (Asia) Pte. Ltd. to the <a href="https://home.treasury.gov/news/press-releases/jy1701">United States Office of Foreign Assets Control</a> and relevant United Kingdom sanctions authorities for assessment under applicable sanctions frameworks. Request examination of any involvement by BB Energy's United States and United Kingdom affiliates.</li>
+        <li><strong>Investigate Corporate Conduct in Singapore:</strong> Singaporean authorities should investigate the documented 2023 aviation fuel transactions involving BB Energy (Asia) Pte. Ltd. and assess compliance with applicable domestic laws and regulatory requirements.</li>
+        <li><strong>Enact Comprehensive Multilateral Aviation Fuel Bans:</strong> Urge the United Kingdom, United States, European Union, Canada, and Australia to enact and enforce binding prohibitions covering direct and indirect aviation fuel sales, third country transshipments, and maritime services destined for Myanmar.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Timeline</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>30 November 2026</td>
+            <td>Amnesty International urges all states to <a href="https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/">suspend shipments</a> of aviation fuel to Myanmar following reports of deadly military air strikes against civilians.</td>
+          </tr>
+          <tr>
+            <td>23 November 2026</td>
+            <td>The United Kingdom announces plans to ban <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment">aviation fuel</a> exports and supplies to Myanmar following the International Court of Justice genocide ruling.</td>
+          </tr>
+          <tr>
+            <td>26 October 2026</td>
+            <td>Justice For Myanmar documents <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed">trade fraud</a> involving over 843,000 barrels of jet fuel disguised as diesel between December 2024 and November 2025. The published investigation does not identify BB Energy (Asia) Pte. Ltd. as a participant in these transactions.</td>
+          </tr>
+          <tr>
+            <td>25 January 2026</td>
+            <td>Amnesty International reports that Myanmar imported at least <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/">109,604 metric tonnes</a> of aviation fuel in 2025 and documents shipments with suspected links to Iran.</td>
+          </tr>
+          <tr>
+            <td>8 July 2024</td>
+            <td>Amnesty International publishes <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/">tracking data</a> on early 2024 Viet Nam transited shipments, identifying Sahara Energy and CNOOC Trading as participants in the two confirmed transactions examined.</td>
+          </tr>
+          <tr>
+            <td>31 January 2024</td>
+            <td>Amnesty International identifies BB Energy (Asia) Pte. Ltd. as the <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">penultimate seller</a> in at least three 2023 aviation fuel shipments transiting Viet Nam and notes the company did not respond to requests for comment.</td>
+          </tr>
+          <tr>
+            <td>23 August 2023</td>
+            <td>The United States Department of the Treasury issues a <a href="https://home.treasury.gov/news/press-releases/jy1701">sector determination</a> under Executive Order 14014 authorizing sanctions against foreign persons determined to operate in Myanmar's jet fuel sector.</td>
+          </tr>
+          <tr>
+            <td>2023</td>
+            <td>According to Amnesty International, BB Energy (Asia) Pte. Ltd. was the penultimate seller in at least three of seven documented aviation fuel shipments to Myanmar in 2023. The aggregate volume of the seven shipments was at least <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/">67 kilotonnes</a>.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Sources</h2>
+      <ul class="sources-list">
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/"><em>Myanmar: Wave of deadly air strikes a 'wake-up call' on ongoing military violence</em></a>, 30 November 2026.</li>
+        <li>United Kingdom Foreign, Commonwealth and Development Office, <a href="https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment"><em>UK leads global action with major new measures against Myanmar military following landmark genocide judgment</em></a>, 23 November 2026.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/stories/the-myanmar-juntas-aviation-fuel-trade-fraud-exposed"><em>The Myanmar junta's aviation fuel trade fraud exposed</em></a>, 26 October 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2026/01/myanmar-jet-fuel-used-in-deadly-air-strikes-flowing-in-on-ghost-ships-with-suspected-links-to-iran/"><em>Myanmar: Jet fuel used in deadly air strikes flowing in on 'ghost ships' with suspected links to Iran</em></a>, 25 January 2026.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/07/myanmar-reckless-shipments-of-jet-fuel-continue-as-air-strikes-multiply/"><em>Myanmar: 'Reckless' shipments of jet fuel continue as air strikes multiply</em></a>, 8 July 2024.</li>
+        <li>Amnesty International, <a href="https://www.amnesty.org/en/latest/news/2024/01/myanmar-new-data-suggests-military-still-importing-fuel-for-deadly-air-strikes-despite-sanctions/"><em>Myanmar: New data suggests military still importing fuel for deadly air strikes despite sanctions</em></a>, 31 January 2024.</li>
+        <li>US Department of the Treasury, <a href="https://home.treasury.gov/news/press-releases/jy1701"><em>Treasury Expands Burma-Related Sanctions and Designates Additional Jet Fuel Suppliers in Burma</em></a>, 23 August 2023.</li>
+        <li>Companies House, <a href="https://find-and-update.company-information.service.gov.uk/company/04511776"><em>B.B. Energy Trading Limited (Company Number 04511776)</em></a>, accessed 1 December 2026.</li>
+        <li>BB Energy, <a href="https://www.bbenergy.com/wp-content/uploads/2026/06/BBE-Company-Profile-2026.pdf"><em>Company Profile 2026</em></a>, 2026.</li>
+        <li>BB Energy, <a href="https://www.bbenergy.com/about-us/leadership/"><em>Leadership</em></a>, accessed 5 December 2026.</li>
+        <li>Companies.sg, <a href="https://www.companies.sg/business/198900171E/B-B-ENERGY-ASIA-PTE-LTD"><em>B.B. Energy (Asia) Pte Ltd, Corporate Registration Profile</em></a>, accessed 5 December 2026.</li>
+        <li>Bloomberg LEI, <a href="https://lei.bloomberg.com/leis/view/549300WI2WY2ADKAXQ87"><em>B.B. Energy (Asia) Pte Ltd, LEI 549300WI2WY2ADKAXQ87</em></a>, accessed 5 December 2026.</li>
+        <li>Singapore High Court, <a href="https://www.elitigation.sg/gd/s/2004_SGHC_63"><em>Judgment [2004] SGHC 63</em></a>, 2004.</li>
+        <li>Office of the United Nations High Commissioner for Human Rights, <a href="https://www.ohchr.org/sites/default/files/GuidingPrinciplesBusinessHR_EN.pdf"><em>Guiding Principles on Business and Human Rights</em></a>, 2011.</li>
+        <li>Justice For Myanmar, <a href="https://www.justiceformyanmar.org/press-releases/jfm-welcomes-uk-pledge-for-action-on-aviation-fuel-following-icj-genocide-judgment"><em>JFM welcomes UK pledge for action on aviation fuel following ICJ genocide judgment</em></a>, 24 November 2026.</li>
+      </ul>
+    </section>
+
+  </div>
+
+
+</article>
+</body>
+</html>
