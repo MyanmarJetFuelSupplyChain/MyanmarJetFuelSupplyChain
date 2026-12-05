@@ -1,0 +1,32 @@
+/* Shared navigation only; all selectors are scoped to the added components. */
+.mjf-nav, .mjf-nav *, .mjf-crumb, .mjf-crumb *, .mjf-pager, .mjf-pager * { box-sizing:border-box; }
+.mjf-nav, .mjf-crumb, .mjf-pager { font: 15px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; text-align:left; }
+.mjf-nav { background:#0b1320; border-bottom:4px solid #991b1b; padding:15px 32px; color:white; }
+.mjf-nav .mjf-inner { max-width:1180px; margin:auto; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; }
+.mjf-nav a { color:#cbd5e1; text-decoration:none; font-weight:600; font-size:.9rem; }
+.mjf-nav a.mjf-brand { color:white; font-size:1.05rem; font-weight:700; }
+.mjf-nav .mjf-links { display:flex; flex-wrap:wrap; gap:24px; }
+.mjf-nav a:hover,.mjf-nav a[aria-current="page"] { color:white; text-decoration:underline; text-underline-offset:4px; }
+.mjf-nav .mjf-toggle { display:none; }
+.mjf-crumb { max-width:1180px; margin:14px auto; padding:0 16px; color:#526077; display:flex; flex-wrap:wrap; align-items:center; gap:8px; font-size:.85rem; }
+.mjf-crumb a,.mjf-pager a { color:#1e40af; text-decoration:none; }
+.mjf-crumb a:hover,.mjf-pager a:hover { text-decoration:underline; }
+.mjf-crumb .mjf-back { display:inline-block; margin-left:auto; border:1px solid #cbd5e1; background:white; padding:8px 12px; font-weight:600; }
+.mjf-pager { max-width:1180px; margin:24px auto; padding:16px; background:white; border:1px solid #cbd5e1; color:#142136; }
+.mjf-pager .mjf-steps { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.mjf-pager .mjf-step { display:block; padding:10px; border:1px solid #cbd5e1; overflow-wrap:anywhere; }
+.mjf-pager .mjf-step:last-child { text-align:right; }
+.mjf-pager .mjf-return { display:block; text-align:center; margin-top:14px; padding:10px; border-top:1px solid #cbd5e1; font-weight:600; }
+.mjf-nav :focus-visible,.mjf-crumb :focus-visible,.mjf-pager :focus-visible { outline:2px solid #b91c1c; outline-offset:3px; }
+@media(max-width:768px) {
+ .mjf-nav { padding:12px 16px; }
+ .mjf-nav a.mjf-brand { flex:1; min-width:0; }
+ .mjf-nav .mjf-toggle { display:block; background:transparent; color:white; border:1px solid #94a3b8; border-radius:3px; min-height:44px; min-width:44px; font:24px/1 sans-serif; cursor:pointer; }
+ .mjf-nav .mjf-links { flex-basis:100%; flex-direction:column; gap:0; }
+ .mjf-nav .mjf-links[hidden] { display:none; }
+ .mjf-nav .mjf-links a { padding:12px 0; min-height:44px; border-top:1px solid #334155; }
+ .mjf-crumb .mjf-back { margin-left:0; flex-basis:100%; min-height:44px; }
+ .mjf-pager .mjf-steps { grid-template-columns:1fr; gap:8px; }
+ .mjf-pager .mjf-step:last-child { text-align:left; }
+}
+@media print { .mjf-nav,.mjf-crumb,.mjf-pager { display:none!important; } }
