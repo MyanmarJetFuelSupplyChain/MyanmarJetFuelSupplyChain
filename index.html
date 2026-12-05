@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Myanmar Jet Fuel Supply Chain Database</title>
+<style>
+  :root {
+    --navy-deep: #0b1320;
+    --navy: #142136;
+    --slate-dark: #1e293b;
+    --slate-text: #273449;
+    --slate-muted: #526077;
+    --crimson: #991b1b;
+    --crimson-bright: #b91c1c;
+    --border-strong: #94a3b8;
+    --border-mid: #cbd5e1;
+    --border-light: #e2e8f0;
+    --bg-canvas: #f1f5f9;
+    --bg-paper: #ffffff;
+    --bg-tint: #f8fafc;
+    --bg-header-tint: #f1f5f9;
+    --link: #1e40af;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--slate-text);
+    background-color: var(--bg-canvas);
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Top Navigation Bar */
+  nav.top-nav {
+    background-color: var(--navy-deep);
+    border-bottom: 4px solid var(--crimson);
+    padding: 15px 32px;
+  }
+
+  .nav-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .site-brand {
+    color: #ffffff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.015em;
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+
+  .nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+
+  .nav-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  /* Full-Width Editorial Header & Intro Band */
+  section.intro-band {
+    background-color: var(--bg-paper);
+    border-bottom: 1px solid var(--border-mid);
+    padding: 40px 32px 44px 32px;
+  }
+
+  .intro-inner {
+    max-width: 1040px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: 2.15rem;
+    font-weight: 700;
+    line-height: 1.15;
+    margin: 0 0 18px 0;
+    letter-spacing: -0.02em;
+    color: var(--navy-deep);
+  }
+
+  .intro-text p {
+    margin: 0 0 14px 0;
+    color: var(--slate-text);
+    font-size: 0.97rem;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  .intro-text p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Hero Image Container */
+  .hero-image-card {
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-mid);
+    padding: 8px;
+    box-shadow: 0 4px 16px rgba(11, 19, 32, 0.08);
+  }
+
+  .hero-image-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border-light);
+  }
+
+  /* Main Two-Column Database Workspace */
+  .database-workspace {
+    max-width: 1180px;
+    margin: 32px auto 56px auto;
+    padding: 0 32px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 32px;
+    align-items: start;
+  }
+
+  /* Sticky Left Sidebar Navigation */
+  aside.sidebar {
+    position: sticky;
+    top: 24px;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    padding: 18px 20px;
+  }
+
+  .sidebar-title {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--navy-deep);
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid var(--navy-deep);
+  }
+
+  ul.sidebar-nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  ul.sidebar-nav li {
+    margin-bottom: 4px;
+  }
+
+  ul.sidebar-nav li a {
+    display: block;
+    padding: 7px 10px;
+    font-size: 0.85rem;
+    line-height: 1.35;
+    color: var(--slate-text);
+    text-decoration: none;
+    border-left: 3px solid transparent;
+    font-weight: 500;
+  }
+
+  ul.sidebar-nav li a:hover {
+    background-color: var(--bg-tint);
+    color: var(--navy-deep);
+    border-left-color: var(--crimson);
+  }
+
+  ul.sidebar-nav li a span.nav-num {
+    font-weight: 700;
+    color: var(--crimson);
+    margin-right: 4px;
+  }
+
+  /* Right Main Registry Panel */
+  .registry-main {
+    min-width: 0;
+  }
+
+  .registry-toolbar {
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    padding: 16px 20px;
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .registry-toolbar h2 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--navy-deep);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
+
+  .registry-toolbar h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--crimson);
+  }
+
+  .search-box {
+    position: relative;
+    flex: 1;
+    max-width: 340px;
+    min-width: 220px;
+  }
+
+  .search-box input {
+    width: 100%;
+    padding: 8px 12px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    color: var(--navy-deep);
+    background-color: var(--bg-tint);
+    border: 1px solid var(--border-strong);
+    outline: none;
+  }
+
+  .search-box input:focus {
+    background-color: #ffffff;
+    border-color: var(--navy);
+  }
+
+  /* Group Table Blocks */
+  section.group-block {
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    margin-bottom: 26px;
+    scroll-margin-top: 24px;
+  }
+
+  .group-header {
+    padding: 18px 22px 14px 22px;
+    border-bottom: 1px solid var(--border-mid);
+    border-left: 4px solid var(--navy);
+    background-color: var(--bg-tint);
+  }
+
+  section.group-block.archive .group-header {
+    border-left-color: var(--slate-muted);
+  }
+
+  .group-header h3 {
+    font-size: 1.06rem;
+    font-weight: 700;
+    color: var(--navy-deep);
+    margin: 0 0 6px 0;
+  }
+
+  .group-header p {
+    font-size: 0.9rem;
+    color: var(--slate-muted);
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  table.entity-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.93rem;
+  }
+
+  table.entity-table thead th {
+    background-color: #ffffff;
+    color: var(--slate-muted);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 9px 22px;
+    border-bottom: 1px solid var(--border-mid);
+  }
+
+  table.entity-table thead th:first-child {
+    width: 84px;
+  }
+
+  table.entity-table tbody tr {
+    border-bottom: 1px solid var(--border-light);
+  }
+
+  table.entity-table tbody tr:last-child {
+    border-bottom: none;
+  }
+
+  table.entity-table tbody tr:hover {
+    background-color: var(--bg-tint);
+  }
+
+  table.entity-table tbody td {
+    padding: 11px 22px;
+    vertical-align: top;
+  }
+
+  table.entity-table tbody td.col-id {
+    font-weight: 700;
+    color: var(--crimson);
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.entity-table tbody td.col-name a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  table.entity-table tbody td.col-name a:hover {
+    color: var(--crimson-bright);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .no-results {
+    display: none;
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-mid);
+    padding: 28px;
+    text-align: center;
+    color: var(--slate-muted);
+    font-size: 0.95rem;
+  }
+
+  /* Footer */
+  footer.site-footer {
+    background-color: var(--bg-paper);
+    border-top: 1px solid var(--border-mid);
+    padding: 20px 32px;
+  }
+
+  .footer-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--slate-muted);
+  }
+
+  @media (max-width: 920px) {
+    .intro-inner {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    .database-workspace {
+      grid-template-columns: 1fr;
+    }
+    aside.sidebar {
+      position: static;
+    }
+  }
+
+  @media (max-width: 600px) {
+    nav.top-nav, section.intro-band, .database-workspace, footer.site-footer {
+      padding-left: 18px;
+      padding-right: 18px;
+    }
+    table.entity-table thead th,
+    table.entity-table tbody td {
+      padding-left: 14px;
+      padding-right: 14px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<nav class="top-nav">
+  <div class="nav-inner">
+    <a class="site-brand" href="index.html">Myanmar Jet Fuel Supply Chain Database</a>
+    <div class="nav-links">
+      <a href="overview.html">Overview</a>
+      <a href="shipments.html">Shipments</a>
+      <a href="sanctions.html">Sanctions</a>
+      <a href="airstrike-tracker.html">Airstrike Tracker</a>
+    </div>
+  </div>
+</nav>
+
+<section class="intro-band">
+  <div class="intro-inner">
+    <div class="hero-image-card">
+      <img src="ground-the-junta.png" alt="Ground the Junta: Myanmar Jet Fuel Supply Chain">
+    </div>
+    <div class="intro-text">
+      <h1>Myanmar Jet Fuel Supply Chain</h1>
+      <p>Since the illegal coup attempt on 1 February 2021, the Myanmar military junta has carried out thousands of indiscriminate airstrikes across the country, killing and injuring civilians and destroying schools, hospitals, religious buildings, and homes. Jet fuel is an essential military supply that enables these atrocities. Drawn from public investigations and reporting by human rights organizations, journalists, and researchers, this database exposes the corporate networks, brokers, shadow fleet tankers, ports, and financial institutions keeping the junta's military aircraft supplied.</p>
+      <p>Despite targeted sanctions, the junta's aviation fuel supply chain has continued to operate by shifting routes and using front companies to evade accountability. After public exposure in 2022 prompted major suppliers in Singapore, Thailand, and India to halt direct shipments, brokers routed fuel through storage terminals in Vietnam and offshore transfer zones in the Gulf to obscure its destination. Since mid 2024, shadow fleet vessels have delivered aviation fuel of confirmed or suspected Iranian origin to Myanmar using falsified shipping paperwork and transponder manipulation, pushing imports to a post coup high in 2025 and sustaining deliveries into 2026 alongside junta efforts to expand domestic refining.</p>
+      <p>Each profile in this database documents an entity's role in the supply chain, the open source evidence behind its involvement, its current sanctions status, advocacy interventions to date, and recommended actions for governments and financial institutions. The database is current as of 1 December 2026, and profiles are organized across eight supply chain groups.</p>
+    </div>
+  </div>
+</section>
+
+<div class="database-workspace">
+
+  <aside class="sidebar">
+    <div class="sidebar-title">Supply Chain Groups</div>
+    <ul class="sidebar-nav">
+      <li><a href="#group-1"><span class="nav-num">1.</span> Myanmar Importers, Terminals and Distributors</a></li>
+      <li><a href="#group-2"><span class="nav-num">2.</span> Front Companies, Brokers and Offshore Shells</a></li>
+      <li><a href="#group-3"><span class="nav-num">3.</span> Shadow Fleet Tankers, Owners and Ship Managers</a></li>
+      <li><a href="#group-4"><span class="nav-num">4.</span> Banks and Trade Licensing Bodies</a></li>
+      <li><a href="#group-5"><span class="nav-num">5.</span> State Oil Companies and Fuel Traders</a></li>
+      <li><a href="#group-6"><span class="nav-num">6.</span> Foreign Ports, Storage Terminals and Transfer Zones</a></li>
+      <li><a href="#group-7"><span class="nav-num">7.</span> Domestic Oilfields, Pipelines and Refineries</a></li>
+      <li><a href="#group-8"><span class="nav-num">8.</span> Former Suppliers and Shippers</a></li>
+    </ul>
+  </aside>
+
+  <main class="registry-main">
+    <div class="registry-toolbar">
+      <h2>Entity Profiles</h2>
+      <div class="search-box">
+        <input type="text" id="profileSearch" placeholder="Filter by entity name, country, vessel, or ID..." aria-label="Filter entity profiles">
+      </div>
+    </div>
+
+    <div class="no-results" id="noResults">No matching entity profiles found.</div>
+
+    <section class="group-block" id="group-1">
+      <div class="group-header">
+        <h3>Group 1: Myanmar Importers, Terminals and Distributors</h3>
+        <p>The Myanmar-based entities that import, receive, store, and distribute aviation fuel inside the country.</p>
+      </div>
+      <table class="entity-table">
+        <thead>
+          <tr>
+            <th>Profile</th>
+            <th>Entity</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-keywords="myanmar burma yangon naypyidaw ministry of energy state enterprise mpe">
+            <td class="col-id">1.1</td>
+            <td class="col-name"><a href="profile-1-1-myanma-petrochemical-enterprise.html">Myanma Petrochemical Enterprise (MPE)</a></td>
+          </tr>
+          <tr data-keywords="myanmar burma yangon nepas intraco shoon group puma energy">
+            <td class="col-id">1.2</td>
+            <td class="col-name"><a href="profile-1-2-national-energy-prime-aviation-services-intraco.html">National Energy Prime Aviation Services Co. Ltd. (NEPAS) and Intraco</a></td>
+          </tr>
+          <tr data-keywords="myanmar burma yangon thilawa port terminal puma energy shoon group">
+            <td class="col-id">1.3</td>
+            <td class="col-name"><a href="profile-1-3-myan-oil-terminal.html">Myan Oil Terminal Company Limited (Thilawa Port)</a></td>
+          </tr>
+          <tr data-keywords="myanmar burma yangon win myint aung asia sun group shoon group">
+            <td class="col-id">1.4</td>
+            <td class="col-name"><a href="profile-1-4-asia-sun-group-shoon-group.html">Asia Sun Group Company Limited (Shoon Group)</a></td>
+          </tr>
+          <tr data-keywords="myanmar burma yangon swan energy">
+            <td class="col-id">1.5</td>
+            <td class="col-name"><a href="profile-1-5-swan-energy.html">Swan Energy Company Limited</a></td>
+          </tr>
+          <tr data-keywords="myanmar burma yangon myan-oil rich ray trading">
+            <td class="col-id">1.6</td>
+            <td class="col-name"><a href="profile-1-6-myan-oil-rich-ray-trading.html">Myan-Oil Company Limited and Rich Ray Trading Company Limited</a></td>
+          </tr>
+          <tr data-keywords="myanmar burma yangon cargo link petroleum logistics">
+            <td class="col-id">1.7</td>
+            <td class="col-name"><a href="profile-1-7-cargo-link-petroleum-logistics.html">Cargo Link Company Limited and Cargo Link Petroleum Logistics Company Limited</a></td>
+          </tr>
+          <tr data-keywords="myanmar burma yangon dynamic wave pp petroleum iran">
+            <td class="col-id">1.8</td>
+            <td class="col-name"><a href="profile-1-8-dynamic-wave-pp-petroleum.html">Dynamic Wave Company Limited and PP Petroleum</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="group-block" id="group-2">
+      <div class="group-header">
+        <h3>Group 2: Front Companies, Brokers and Offshore Shells</h3>
+        <p>The Singapore, Thailand, and United Arab Emirates registered front companies, brokers, and holding shells used to own terminal assets, process payments, and disguise fuel origin.</p>
+      </div>
+      <table class="entity-table">
+        <thead>
+          <tr>
+            <th>Profile</th>
+            <th>Entity</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-keywords="singapore myanmar burma shoon group win myint aung peia p.e.i. energy shoon energy">
+            <td class="col-id">2.1</td>
+            <td class="col-name"><a href="profile-2-1-shoon-group-singapore-holding-companies.html">Shoon Group Singapore Holding Companies (PEIA Pte. Ltd., P.E.I. Energy Pte. Ltd., and Shoon Energy Pte. Ltd.)</a></td>
+          </tr>
+          <tr data-keywords="thailand thai bangkok myanmar burma cb energy">
+            <td class="col-id">2.2</td>
+            <td class="col-name"><a href="profile-2-2-cb-energy.html">CB Energy (Thailand)</a></td>
+          </tr>
+          <tr data-keywords="thailand thai bangkok myanmar burma tawan-oil trading">
+            <td class="col-id">2.3</td>
+            <td class="col-name"><a href="profile-2-3-tawan-oil-trading.html">Tawan-Oil Trading Co., Ltd. (Thailand)</a></td>
+          </tr>
+          <tr data-keywords="uae united arab emirates dubai myanmar burma nec trading">
+            <td class="col-id">2.4</td>
+            <td class="col-name"><a href="profile-2-4-nec-trading.html">NEC Trading (United Arab Emirates)</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="group-block" id="group-3">
+      <div class="group-header">
+        <h3>Group 3: Shadow Fleet Tankers, Owners and Ship Managers</h3>
+        <p>The shadow fleet tanker vessels and their owners, managers, and maritime facilitators that transported aviation fuel to Myanmar using transponder manipulation and deceptive shipping practices.</p>
+      </div>
+      <table class="entity-table">
+        <thead>
+          <tr>
+            <th>Profile</th>
+            <th>Entity</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-keywords="iran iranian myanmar burma shadow fleet tanker baraawe 1 huitong 78 imo 9236365">
+            <td class="col-id">3.1</td>
+            <td class="col-name"><a href="profile-3-1-baraawe-1.html">BARAAWE 1 (formerly HUITONG 78)</a></td>
+          </tr>
+          <tr data-keywords="iran iranian myanmar burma shadow fleet abu marine pacific light">
+            <td class="col-id">3.2</td>
+            <td class="col-name"><a href="profile-3-2-abu-marine-pacific-light.html">Abu Marine and Pacific Light</a></td>
+          </tr>
+          <tr data-keywords="iran iranian china chinese myanmar burma shadow fleet tanker ls mercury yong sheng 56 imo 9665475">
+            <td class="col-id">3.3</td>
+            <td class="col-name"><a href="profile-3-3-ls-mercury.html">LS MERCURY (formerly YONG SHENG 56)</a></td>
+          </tr>
+          <tr data-keywords="china chinese hong kong myanmar burma shadow fleet legendsea allsea management">
+            <td class="col-id">3.4</td>
+            <td class="col-name"><a href="profile-3-4-legendsea-allsea-management.html">Legendsea and Allsea Management</a></td>
+          </tr>
+          <tr data-keywords="iran iranian myanmar burma shadow fleet tanker maris reef baltic horizon imo 9263382 guinea">
+            <td class="col-id">3.5</td>
+            <td class="col-name"><a href="profile-3-5-maris.html">MARIS (formerly REEF and BALTIC HORIZON)</a></td>
+          </tr>
+          <tr data-keywords="iran iranian myanmar burma shadow fleet tanker noble astra imo 9157765">
+            <td class="col-id">3.6</td>
+            <td class="col-name"><a href="profile-3-6-noble.html">NOBLE</a></td>
+          </tr>
+          <tr data-keywords="uae united arab emirates sharjah iran iranian myanmar burma shadow fleet sea route ship management fze">
+            <td class="col-id">3.7</td>
+            <td class="col-name"><a href="profile-3-7-sea-route-ship-management.html">Sea Route Ship Management FZE</a></td>
+          </tr>
+          <tr data-keywords="panama marshall islands iran iranian myanmar burma shadow fleet amethyst maritime ventures sea hill maritime">
+            <td class="col-id">3.8</td>
+            <td class="col-name"><a href="profile-3-8-amethyst-maritime-ventures-sea-hill-maritime.html">Amethyst Maritime Ventures SA and Sea Hill Maritime SA</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="group-block" id="group-4">
+      <div class="group-header">
+        <h3>Group 4: Banks and Trade Licensing Bodies</h3>
+        <p>The commercial banks, state-owned financial institutions, and junta regulatory bodies that authorize licenses, allocate foreign currency, and process aviation fuel payments.</p>
+      </div>
+      <table class="entity-table">
+        <thead>
+          <tr>
+            <th>Profile</th>
+            <th>Entity</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-keywords="myanmar burma yangon bank united amara bank uab">
+            <td class="col-id">4.1</td>
+            <td class="col-name"><a href="profile-4-1-united-amara-bank.html">United Amara Bank (UAB)</a></td>
+          </tr>
+          <tr data-keywords="thailand thai bangkok bank krung thai bank ktb">
+            <td class="col-id">4.2</td>
+            <td class="col-name"><a href="profile-4-2-krung-thai-bank.html">Krung Thai Bank</a></td>
+          </tr>
+          <tr data-keywords="myanmar burma naypyidaw yangon state bank myanma economic bank meb">
+            <td class="col-id">4.3</td>
+            <td class="col-name"><a href="profile-4-3-myanma-economic-bank.html">Myanma Economic Bank (MEB)</a></td>
+          </tr>
+          <tr data-keywords="myanmar burma yangon state bank myanma foreign trade bank mftb myanma investment and commercial bank micb">
+            <td class="col-id">4.4</td>
+            <td class="col-name"><a href="profile-4-4-myanma-foreign-trade-bank-micb.html">Myanma Foreign Trade Bank (MFTB) and Myanma Investment and Commercial Bank (MICB)</a></td>
+          </tr>
+          <tr data-keywords="thailand thai bangkok bank kasikorn bank kbank">
+            <td class="col-id">4.5</td>
+            <td class="col-name"><a href="profile-4-5-kasikorn-bank.html">Kasikorn Bank</a></td>
+          </tr>
+          <tr data-keywords="thailand thai bangkok bank siam commercial bank scb">
+            <td class="col-id">4.6</td>
+            <td class="col-name"><a href="profile-4-6-siam-commercial-bank.html">Siam Commercial Bank (SCB)</a></td>
+          </tr>
+          <tr data-keywords="myanmar burma naypyidaw junta foreign exchange supervisory committee fesc nyo saw">
+            <td class="col-id">4.7</td>
+            <td class="col-name"><a href="profile-4-7-foreign-exchange-supervisory-committee-nyo-saw.html">Foreign Exchange Supervisory Committee (FESC) and Nyo Saw</a></td>
+          </tr>
+          <tr data-keywords="myanmar burma naypyidaw yangon junta ministry of commerce department of trade myanmar port authority">
+            <td class="col-id">4.8</td>
+            <td class="col-name"><a href="profile-4-8-junta-ministry-of-commerce-myanmar-port-authority.html">Junta Ministry of Commerce (Department of Trade) and Myanmar Port Authority</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="group-block" id="group-5">
+      <div class="group-header">
+        <h3>Group 5: State Oil Companies and Fuel Traders</h3>
+        <p>The active state-owned oil companies and international commodity traders supplying aviation fuel at the origin end of the supply chain.</p>
+      </div>
+      <table class="entity-table">
+        <thead>
+          <tr>
+            <th>Profile</th>
+            <th>Entity</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-keywords="iran iranian tehran bandar abbas national iranian oil refining and distribution company niordc national iranian oil company nioc">
+            <td class="col-id">5.1</td>
+            <td class="col-name"><a href="profile-5-1-niordc-nioc.html">National Iranian Oil Refining and Distribution Company (NIORDC) and National Iranian Oil Company (NIOC)</a></td>
+          </tr>
+          <tr data-keywords="china chinese beijing hong kong singapore cnooc trading">
+            <td class="col-id">5.2</td>
+            <td class="col-name"><a href="profile-5-2-cnooc-trading.html">CNOOC Trading</a></td>
+          </tr>
+          <tr data-keywords="uae united arab emirates dubai nigeria nigerian singapore sahara energy">
+            <td class="col-id">5.3</td>
+            <td class="col-name"><a href="profile-5-3-sahara-energy.html">Sahara Energy</a></td>
+          </tr>
+          <tr data-keywords="uae united arab emirates dubai uk united kingdom london lebanon singapore bb energy">
+            <td class="col-id">5.4</td>
+            <td class="col-name"><a href="profile-5-4-bb-energy.html">BB Energy</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="group-block" id="group-6">
+      <div class="group-header">
+        <h3>Group 6: Foreign Ports, Storage Terminals and Transfer Zones</h3>
+        <p>The ports, storage terminals, and offshore ship-to-ship transfer anchorages outside Myanmar where aviation fuel was loaded, blended, or staged before delivery to Thilawa.</p>
+      </div>
+      <table class="entity-table">
+        <thead>
+          <tr>
+            <th>Profile</th>
+            <th>Entity</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-keywords="vietnam vietnamese hai linh cai mep terminal ba ria vung tau">
+            <td class="col-id">6.1</td>
+            <td class="col-name"><a href="profile-6-1-hai-linh-cai-mep-terminal.html">Hai Linh Co. Ltd. and Cai Mep Terminal (Vietnam)</a></td>
+          </tr>
+          <tr data-keywords="uae united arab emirates fujairah offshore anchorage area foaa hamriyah port sharjah">
+            <td class="col-id">6.2</td>
+            <td class="col-name"><a href="profile-6-2-fujairah-offshore-anchorage-hamriyah-port.html">Fujairah Offshore Anchorage Area (FOAA) and Hamriyah Port (UAE)</a></td>
+          </tr>
+          <tr data-keywords="netherlands dutch rotterdam eu european union malaysia malaysian johor singapore jurong royal vopak pengerang independent terminals banyan terminal">
+            <td class="col-id">6.3</td>
+            <td class="col-name"><a href="profile-6-3-royal-vopak-pengerang-banyan-terminal.html">Royal Vopak, Pengerang Independent Terminals, and Banyan Terminal</a></td>
+          </tr>
+          <tr data-keywords="china chinese uk united kingdom bp hua dong terminal zhejiang">
+            <td class="col-id">6.4</td>
+            <td class="col-name"><a href="profile-6-4-bp-hua-dong-terminal.html">BP Hua Dong Terminal</a></td>
+          </tr>
+          <tr data-keywords="china chinese guangdong cnooc terminal huizhou">
+            <td class="col-id">6.5</td>
+            <td class="col-name"><a href="profile-6-5-cnooc-terminal-huizhou.html">CNOOC Terminal Huizhou</a></td>
+          </tr>
+          <tr data-keywords="iran iranian hormozgan persian gulf strait of hormuz shahid rajaee tidewater middle east bandar abbas">
+            <td class="col-id">6.6</td>
+            <td class="col-name"><a href="profile-6-6-bandar-abbas-port-persian-gulf-terminals.html">Bandar Abbas Port and Persian Gulf Loading Terminals (Iran)</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="group-block" id="group-7">
+      <div class="group-header">
+        <h3>Group 7: Domestic Oilfields, Pipelines and Refineries</h3>
+        <p>The domestic oilfields, pipelines, refineries, state enterprises, and foreign engineering contractors involved in extracting crude oil and refining domestic aviation fuel for the junta.</p>
+      </div>
+      <table class="entity-table">
+        <thead>
+          <tr>
+            <th>Profile</th>
+            <th>Entity</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-keywords="singapore myanmar burma chauk yenangyaung oilfield interra resources goldpetrol">
+            <td class="col-id">7.1</td>
+            <td class="col-name"><a href="profile-7-1-interra-resources-goldpetrol.html">Interra Resources Limited and Goldpetrol Joint Operating Company Inc.</a></td>
+          </tr>
+          <tr data-keywords="myanmar burma naypyidaw state enterprise myanma oil and gas enterprise moge">
+            <td class="col-id">7.2</td>
+            <td class="col-name"><a href="profile-7-2-myanma-oil-and-gas-enterprise.html">Myanma Oil and Gas Enterprise (MOGE)</a></td>
+          </tr>
+          <tr data-keywords="china chinese beijing myanmar burma north petroleum international norinco">
+            <td class="col-id">7.3</td>
+            <td class="col-name"><a href="profile-7-3-north-petroleum-international-norinco.html">North Petroleum International Co. Ltd. and NORINCO</a></td>
+          </tr>
+          <tr data-keywords="myanmar burma magway minhla refinery mann thanbayarkan petrochemical complex">
+            <td class="col-id">7.4</td>
+            <td class="col-name"><a href="profile-7-4-mann-thanbayarkan-petrochemical-complex.html">Mann Thanbayarkan Petrochemical Complex</a></td>
+          </tr>
+          <tr data-keywords="myanmar burma yangon refinery thanlyin petrochemical refinery no. 1 refinery">
+            <td class="col-id">7.5</td>
+            <td class="col-name"><a href="profile-7-5-thanlyin-petrochemical-refinery.html">Thanlyin Petrochemical Company Limited and Thanlyin Refinery Company Limited (No. 1 Refinery, Thanlyin)</a></td>
+          </tr>
+          <tr data-keywords="china chinese tianjin myanmar burma refinery peiyang chemical engineering service corporation pccs peiyang chemical equipment">
+            <td class="col-id">7.6</td>
+            <td class="col-name"><a href="profile-7-6-peiyang-chemical-engineering-service-corporation.html">Peiyang Chemical Engineering Service Corporation (PCCS) and Peiyang Chemical Equipment</a></td>
+          </tr>
+          <tr data-keywords="china chinese beijing myanmar burma pipeline maday island china national petroleum corporation cnpc sino-pipeline international spi">
+            <td class="col-id">7.7</td>
+            <td class="col-name"><a href="profile-7-7-cnpc-sino-pipeline-international.html">China National Petroleum Corporation (CNPC) and Sino-Pipeline International (SPI)</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="group-block archive" id="group-8">
+      <div class="group-header">
+        <h3>Group 8: Former Suppliers and Shippers</h3>
+        <p>The commercial refiners, fuel traders, and shipping companies that supplied or transported aviation fuel to Myanmar during earlier post-coup phases before exiting the trade.</p>
+      </div>
+      <table class="entity-table">
+        <thead>
+          <tr>
+            <th>Profile</th>
+            <th>Entity</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-keywords="singapore switzerland swiss geneva puma energy trafigura">
+            <td class="col-id">8.1</td>
+            <td class="col-name"><a href="profile-8-1-puma-energy-trafigura.html">Puma Energy and Trafigura</a></td>
+          </tr>
+          <tr data-keywords="singapore china chinese petrochina singapore petroleum company spc singapore refining company src">
+            <td class="col-id">8.2</td>
+            <td class="col-name"><a href="profile-8-2-singapore-petroleum-company-src.html">Singapore Petroleum Company (SPC) and Singapore Refining Company (SRC)</a></td>
+          </tr>
+          <tr data-keywords="russia russian moscow rosneft">
+            <td class="col-id">8.3</td>
+            <td class="col-name"><a href="profile-8-3-rosneft.html">Rosneft</a></td>
+          </tr>
+          <tr data-keywords="usa us u.s. united states american california singapore chevron">
+            <td class="col-id">8.4</td>
+            <td class="col-name"><a href="profile-8-4-chevron.html">Chevron</a></td>
+          </tr>
+          <tr data-keywords="thailand thai bangkok sriracha thai oil">
+            <td class="col-id">8.5</td>
+            <td class="col-name"><a href="profile-8-5-thai-oil.html">Thai Oil</a></td>
+          </tr>
+          <tr data-keywords="usa us u.s. united states american texas singapore exxonmobil">
+            <td class="col-id">8.6</td>
+            <td class="col-name"><a href="profile-8-6-exxonmobil.html">ExxonMobil</a></td>
+          </tr>
+          <tr data-keywords="india indian new delhi indian oil corporation iocl">
+            <td class="col-id">8.7</td>
+            <td class="col-name"><a href="profile-8-7-indian-oil-corporation.html">Indian Oil Corporation Limited (IOCL)</a></td>
+          </tr>
+          <tr data-keywords="india indian mumbai jamnagar reliance industries">
+            <td class="col-id">8.8</td>
+            <td class="col-name"><a href="profile-8-8-reliance-industries.html">Reliance Industries</a></td>
+          </tr>
+          <tr data-keywords="thailand thai bangkok bangchak corporation">
+            <td class="col-id">8.9</td>
+            <td class="col-name"><a href="profile-8-9-bangchak-corporation.html">Bangchak Corporation</a></td>
+          </tr>
+          <tr data-keywords="norway norwegian oslo shipping wilhelmsen">
+            <td class="col-id">8.10</td>
+            <td class="col-name"><a href="profile-8-10-wilhelmsen.html">Wilhelmsen</a></td>
+          </tr>
+          <tr data-keywords="south korea korean seoul shipping pan ocean">
+            <td class="col-id">8.11</td>
+            <td class="col-name"><a href="profile-8-11-pan-ocean.html">Pan Ocean</a></td>
+          </tr>
+          <tr data-keywords="thailand thai bangkok shipping prima marine">
+            <td class="col-id">8.12</td>
+            <td class="col-name"><a href="profile-8-12-prima-marine.html">Prima Marine</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Myanmar Jet Fuel Supply Chain Database &bull; Status current to 1 December 2026</span>
+    <span>Sanctions data verified against official government sources</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    const input = document.getElementById('profileSearch');
+    const groups = document.querySelectorAll('section.group-block');
+    const noResults = document.getElementById('noResults');
+
+    const euTerms = [
+      'eu', 'european union',
+      'austria', 'austrian', 'belgium', 'belgian', 'bulgaria', 'bulgarian',
+      'croatia', 'croatian', 'cyprus', 'cypriot', 'czechia', 'czech', 'czech republic',
+      'denmark', 'danish', 'estonia', 'estonian', 'finland', 'finnish',
+      'france', 'french', 'germany', 'german', 'greece', 'greek',
+      'hungary', 'hungarian', 'ireland', 'irish', 'italy', 'italian',
+      'latvia', 'latvian', 'lithuania', 'lithuanian', 'luxembourg',
+      'malta', 'maltese', 'netherlands', 'dutch', 'holland', 'rotterdam',
+      'poland', 'polish', 'portugal', 'portuguese', 'romania', 'romanian',
+      'slovakia', 'slovak', 'slovenia', 'slovenian', 'spain', 'spanish',
+      'sweden', 'swedish'
+    ];
+
+    const europeTerms = euTerms.concat([
+      'europe', 'european', 'switzerland', 'swiss', 'geneva', 'norway', 'norwegian', 'oslo'
+    ]);
+
+    const synonymMap = {
+      'usa': ['usa', 'us', 'u.s.', 'united states', 'american'],
+      'us': ['usa', 'us', 'u.s.', 'united states', 'american'],
+      'u.s.': ['usa', 'us', 'u.s.', 'united states', 'american'],
+      'united states': ['usa', 'us', 'u.s.', 'united states', 'american'],
+      'american': ['usa', 'us', 'u.s.', 'united states', 'american'],
+      'thai': ['thailand', 'thai'],
+      'thailand': ['thailand', 'thai'],
+      'uae': ['uae', 'united arab emirates', 'dubai', 'fujairah', 'hamriyah', 'sharjah'],
+      'united arab emirates': ['uae', 'united arab emirates', 'dubai', 'fujairah', 'hamriyah', 'sharjah'],
+      'uk': ['uk', 'united kingdom', 'british', 'britain'],
+      'united kingdom': ['uk', 'united kingdom', 'british', 'britain'],
+      'eu': euTerms,
+      'european union': euTerms,
+      'europe': europeTerms,
+      'european': europeTerms
+    };
+
+    function escapeRegex(str) {
+      return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    }
+
+    function matchesTerm(haystack, term, exactWord) {
+      if (exactWord || term.length <= 3) {
+        const pattern = new RegExp('(^|[^a-z0-9])' + escapeRegex(term) + '($|[^a-z0-9])', 'i');
+        return pattern.test(haystack);
+      }
+      return haystack.includes(term);
+    }
+
+    input.addEventListener('input', function () {
+      const q = this.value.trim().toLowerCase();
+      const isSynonymQuery = Object.prototype.hasOwnProperty.call(synonymMap, q);
+      const terms = isSynonymQuery ? synonymMap[q] : (q ? [q] : []);
+      let totalVisible = 0;
+
+      groups.forEach(function (group) {
+        const rows = group.querySelectorAll('tbody tr');
+        let groupVisible = 0;
+
+        rows.forEach(function (row) {
+          const keywords = (row.getAttribute('data-keywords') || '').toLowerCase();
+          const haystack = (row.textContent + ' ' + keywords).toLowerCase();
+          const match = terms.length === 0 || terms.some(function (term) {
+            return matchesTerm(haystack, term, isSynonymQuery);
+          });
+
+          if (match) {
+            row.style.display = '';
+            groupVisible++;
+            totalVisible++;
+          } else {
+            row.style.display = 'none';
+          }
+        });
+
+        group.style.display = groupVisible > 0 ? '' : 'none';
+      });
+
+      noResults.style.display = totalVisible === 0 ? 'block' : 'none';
+    });
+  })();
+</script>
+
+</body>
+</html>
